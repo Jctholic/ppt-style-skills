@@ -25,7 +25,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 撕纸露出画面（Rowing Journey） | ppt-torn-paper-reveal | Art/painting or story cover pages |
 | 国风门楣+花窗序号（丝路目录） | ppt-chinese-lintel-contents | Chinese-style contents pages |
 | 半屏虚化+胶片颗粒（Golden Hour） | ppt-half-blur-film-grain | Photo-led English title/intro pages |
-| 7x7 表格透明度错落（盛夏始） | ppt-grid-transparency-table | Nature/season pages, text + photo |
+| 7x7 表格透明度错落（盛夏始／秋林揽闲意） | ppt-grid-transparency-table | Nature/season pages, text + photo |
 | 胶片框（Cinematic Light） | ppt-film-strip-frame | Film, memories, 3-photo stories |
 | 平行四边形四图（故都之秋） | ppt-parallelogram-panels | 4 parallel points with photos |
 | 翻页卷角目录（香港目录） | ppt-page-curl-contents | Modern contents pages |
