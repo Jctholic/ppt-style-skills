@@ -84,6 +84,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 吊灯聚光展陈（四大名著打灯） | ppt-pendant-spotlight-reveal | Four-column displays revealed one spotlight at a time |
 | 旋转圆环章节目录 | ppt-rotating-ring-agenda | Four-part agenda with a rotating wheel and photo window |
 | 弧形标题横向滚动相册（成都 5 大景点） | ppt-horizontal-photo-strip-morph | Travel and photo albums with a sliding strip under a fixed title |
+| 高架桥金线时间轴（公司发展历程） | ppt-viaduct-timeline | Company histories with a route traced over a photo and staggered milestones |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
