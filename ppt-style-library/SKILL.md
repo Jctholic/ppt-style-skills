@@ -80,6 +80,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 椭圆夹切人像墙（近代先驱） | ppt-ellipse-pinched-portrait-wall | 20-person portrait walls |
 | 金色弧带叠放照片（颐和园） | ppt-gold-arc-cascade-photos | Places with 5 photos |
 | 黑金粒子波浪人物时间轴 | ppt-black-gold-wave-person-timeline | Person profile with timeline |
+| 缺角圆旋转人物介绍（人物轮盘） | ppt-rotating-quadrant-morph | Four portraits revealed by a clockwise PowerPoint Morph |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
