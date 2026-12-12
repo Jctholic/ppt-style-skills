@@ -82,6 +82,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 黑金粒子波浪人物时间轴 | ppt-black-gold-wave-person-timeline | Person profile with timeline |
 | 缺角圆旋转人物介绍（人物轮盘） | ppt-rotating-quadrant-morph | Four portraits revealed by a clockwise PowerPoint Morph |
 | 吊灯聚光展陈（四大名著打灯） | ppt-pendant-spotlight-reveal | Four-column displays revealed one spotlight at a time |
+| 旋转圆环章节目录 | ppt-rotating-ring-agenda | Four-part agenda with a rotating wheel and photo window |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
