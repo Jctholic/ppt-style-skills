@@ -86,6 +86,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 弧形标题横向滚动相册（成都 5 大景点） | ppt-horizontal-photo-strip-morph | Travel and photo albums with a sliding strip under a fixed title |
 | 高架桥金线时间轴（公司发展历程） | ppt-viaduct-timeline | Company histories with a route traced over a photo and staggered milestones |
 | 卷纸开窗（荷塘月色） | ppt-lotus-paper-window | Photo-led covers with curled folds and a sliding photo |
+| 曲线开幕（牛大来与峨眉山） | ppt-curved-mask-reveal | Character and landmark introductions with opposing masks and synchronized entrances |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
