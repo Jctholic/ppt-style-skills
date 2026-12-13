@@ -88,6 +88,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 卷纸开窗（荷塘月色） | ppt-lotus-paper-window | Photo-led covers with curled folds and a sliding photo |
 | 曲线开幕（牛大来与峨眉山） | ppt-curved-mask-reveal | Character and landmark introductions with opposing masks and synchronized entrances |
 | 趣味字谜点牌揭晓（WPS） | ppt-riddle-reveal-cards | Eight classroom riddles revealed in any order while preserving earlier answers |
+| 四季工作计划（照片镂空编号与立方体翻页） | ppt-seasonal-number-cube | Seasonal and quarterly section dividers with photo-filled numerals and upward cube transitions |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
