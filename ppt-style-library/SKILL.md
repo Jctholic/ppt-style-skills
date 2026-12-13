@@ -85,7 +85,10 @@ Pick the style that fits the content (or the one the user names), then load that
 | 旋转圆环章节目录 | ppt-rotating-ring-agenda | Four-part agenda with a rotating wheel and photo window |
 | 弧形标题横向滚动相册（成都 5 大景点） | ppt-horizontal-photo-strip-morph | Travel and photo albums with a sliding strip under a fixed title |
 | 高架桥金线时间轴（公司发展历程） | ppt-viaduct-timeline | Company histories with a route traced over a photo and staggered milestones |
+| 卷纸开窗（荷塘月色） | ppt-lotus-paper-window | Photo-led covers with curled folds and a sliding photo |
 
 When a new tutorial style is saved as its own skill, add a row here.
+
+复刻录屏动效时，先逐帧核对成品片段的起止位置、时长和速度，再设置动画。
 
 User defaults for every style: 16:9, English in Times New Roman, text >= 24pt, varied topic-matched images, offer an English classroom variant, show renders in chat, email the pptx (draft card, each attachment < 10 MB) since chat downloads fail for them.
