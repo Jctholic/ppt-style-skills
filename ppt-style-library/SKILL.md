@@ -90,6 +90,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 趣味字谜点牌揭晓（WPS） | ppt-riddle-reveal-cards | Eight classroom riddles revealed in any order while preserving earlier answers |
 | 四季工作计划（照片镂空编号与立方体翻页） | ppt-seasonal-number-cube | Seasonal and quarterly section dividers with photo-filled numerals and upward cube transitions |
 | 春野油画四款目录（WPS 快节奏版） | ppt-spring-landscape-agendas | Four landscape agenda layouts with timed advances and click-to-continue holds |
+| 暗夜丛林毛玻璃卡片（WPS 快节奏版） | ppt-jungle-frosted-glass-cards | Staggered agenda icons and a frosted content card rising behind foreground leaves |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
