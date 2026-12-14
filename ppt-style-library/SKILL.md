@@ -98,6 +98,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 红楼梦·四人画卷（竖幅展开） | ppt-portrait-scroll-morph | Four portraits expanding in turn with native Morph, vertical biographies and floral name seals |
 | 四季字窗（春夏秋冬·汉字透景） | ppt-seasonal-glyph-window | Bilingual seasonal covers with a looping native zoom behind fixed Chinese character cutouts |
 | 五朝山河画卷（横向翻牌） | ppt-dynasty-card-flip | A highlighted portrait card flips across five fixed positions with native Morph as the landscape changes |
+| 携手并进 共创辉煌（照片循环飞出） | ppt-radial-photo-zoom | Team photos zoom out from the center in staggered loops on one slide using native PowerPoint animations |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
