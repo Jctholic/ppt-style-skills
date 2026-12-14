@@ -93,9 +93,12 @@ Pick the style that fits the content (or the one the user names), then load that
 | 暗夜丛林毛玻璃卡片（WPS 快节奏版） | ppt-jungle-frosted-glass-cards | Staggered agenda icons and a frosted content card rising behind foreground leaves |
 | 丝绸之路·撕纸长卷（WPS） | ppt-torn-paper-panorama | Panoramic covers with a fixed torn-paper edge and calligraphy cutouts |
 | 东方美学与敦煌·双折扇开场（WPS） | ppt-dual-folding-fan | Two corner fans unfolding around fixed pivots with embedded 60 fps video |
+| 在姥姥家的夏天·胶片相册 | ppt-summer-filmstrip-morph | Vertical filmstrip with thumbnail-to-full-slide Morph and synchronized scrolling |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
 复刻录屏动效时，先逐帧核对成品片段的起止位置、时长和速度，再设置动画。
+
+默认用 PPT 原生对象动画和平滑切换制作动效。仅在用户明确要求时嵌入视频。
 
 User defaults for every style: 16:9, English in Times New Roman, text >= 24pt, varied topic-matched images, offer an English classroom variant, show renders in chat, email the pptx (draft card, each attachment < 10 MB) since chat downloads fail for them.
