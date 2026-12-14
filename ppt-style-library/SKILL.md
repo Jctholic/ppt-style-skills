@@ -96,6 +96,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 在姥姥家的夏天·胶片相册 | ppt-summer-filmstrip-morph | Vertical filmstrip with thumbnail-to-full-slide Morph and synchronized scrolling |
 | 双圆弧平滑切换（舟行荷塘·云上秘境·青绿水境） | ppt-double-arc-vehicle-morph | Scenic openings with a boat, plane or car moving in sync with a double-arc mask |
 | 红楼梦·四人画卷（竖幅展开） | ppt-portrait-scroll-morph | Four portraits expanding in turn with native Morph, vertical biographies and floral name seals |
+| 四季字窗（春夏秋冬·汉字透景） | ppt-seasonal-glyph-window | Bilingual seasonal covers with a looping native zoom behind fixed Chinese character cutouts |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
