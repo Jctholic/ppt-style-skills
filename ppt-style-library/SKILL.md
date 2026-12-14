@@ -92,6 +92,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 春野油画四款目录（WPS 快节奏版） | ppt-spring-landscape-agendas | Four landscape agenda layouts with timed advances and click-to-continue holds |
 | 暗夜丛林毛玻璃卡片（WPS 快节奏版） | ppt-jungle-frosted-glass-cards | Staggered agenda icons and a frosted content card rising behind foreground leaves |
 | 丝绸之路·撕纸长卷（WPS） | ppt-torn-paper-panorama | Panoramic covers with a fixed torn-paper edge and calligraphy cutouts |
+| 东方美学与敦煌·双折扇开场（WPS） | ppt-dual-folding-fan | Two corner fans unfolding around fixed pivots with embedded 60 fps video |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
