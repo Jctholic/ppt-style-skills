@@ -95,6 +95,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 东方美学与敦煌·双折扇开场（原生旋转动画） | ppt-dual-folding-fan | Two corner fans unfolding around fixed pivots with native PowerPoint spin effects |
 | 在姥姥家的夏天·胶片相册 | ppt-summer-filmstrip-morph | Vertical filmstrip with thumbnail-to-full-slide Morph and synchronized scrolling |
 | 双圆弧平滑切换（舟行荷塘·云上秘境·青绿水境） | ppt-double-arc-vehicle-morph | Scenic openings with a boat, plane or car moving in sync with a double-arc mask |
+| 红楼梦·四人画卷（竖幅展开） | ppt-portrait-scroll-morph | Four portraits expanding in turn with native Morph, vertical biographies and floral name seals |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
