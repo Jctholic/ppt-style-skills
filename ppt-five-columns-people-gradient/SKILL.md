@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a character/people slide of five equal shadowed
   columns with cut-out people and a bottom gradient plus big title (沉默的荣耀 样式一).
 ---
-# 五等分人物竖条
+# 沉默的荣耀·群像｜五栏人物竖条
+
+**内容展示**
 
 1. Five equal full-height columns, theme colour, right outer shadow.
 2. Upper-body cut-out person per column, bottom-aligned; name + role at top.

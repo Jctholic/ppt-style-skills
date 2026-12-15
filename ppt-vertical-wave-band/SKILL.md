@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a PPT slide with a tilted vertical double-wave colour
   band, cut-paper shadows and a cut-out flower branch (熙熙PPT 共赴一场春日浪漫 tutorial).
 ---
-# 竖向双波形带
+# 共赴一场春日浪漫｜竖向双波带
+
+**封面**
 Reference build: /workspace/tut19/src/s18.py.
 1. Wave edges as dense polylines along a tilted axis: ±1.1in offset, ~0.33in amplitude, ~2.9in period, same phase.
 2. Three custGeom pieces: coloured middle band, white left/right pieces off-slide.

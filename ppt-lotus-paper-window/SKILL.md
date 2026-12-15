@@ -5,7 +5,9 @@ description: >-
   matching blurred photo behind the title, and a sharp photo sliding left
   beneath the opening. Use for photo-led covers like 荷塘月色.
 ---
-# 卷纸开窗封面（荷塘月色）
+# 荷塘月色｜卷纸开窗
+
+**封面**
 
 ## 搭建画面
 

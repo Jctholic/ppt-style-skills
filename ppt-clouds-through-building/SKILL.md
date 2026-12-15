@@ -4,7 +4,9 @@ description: >-
   Use when the user wants an institution/company intro slide with a cut-out
   building wrapped in clouds over a fading sky (腾讯公司简介 tutorial).
 ---
-# 云朵穿楼简介页
+# 腾讯｜云朵穿楼简介
+
+**内容展示**
 
 1. Sky photo; white top-down gradient at 43/79/100% opacity, stops 0/27/100%; light left fade.
 2. PIL cloud behind, rembg building cut-out right, 3 clouds over it.

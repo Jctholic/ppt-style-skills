@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a PPT city/travel collage slide with torn-paper strips
   and white-bordered cut-out landmarks (熙熙PPT 天津 tutorial).
 ---
-# 撕纸拼贴 + 抠图白边
+# 天津｜撕纸地标拼贴
+
+**内容展示**
 Reference build: /workspace/tut19/src/a1/s06.py, s06_assets.py.
 1. Solid dark-blue background.
 2. Torn strips drawn in PIL: edges = slanted line + multi-octave noise (22/8/3/1.5px), off-white with crease and fibres, blurred offset shadow.

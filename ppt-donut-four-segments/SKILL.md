@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a PPT slide with a large donut split into 4
   picture-filled segments around a centred title (敦煌环梦 tutorial).
 ---
-# 圆环四分图
+# 敦煌环梦｜圆环四分图
+
+**封面**
 
 1. Rice-paper slide background.
 2. Shapely: donut (outer minus inner circle) minus a cross of gap bars = 4 segments; rotate 45°, centre near top (ring may run off the slide).

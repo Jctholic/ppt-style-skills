@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a slide with a donut split into photo sectors joined
   to a bar of rectangle photo frames on a 30% backing plate (山河已秋 tutorial).
 ---
-# 圆环加横条图片框
+# 山河已秋｜圆环横条相框
+
+**内容展示**
 
 1. Ring split into ~8 wedges (shapely), drop the 2 lower-left wedges; add 3-4 rectangles forming a bar into the ring.
 2. Fill each piece with a photo; small gaps between.

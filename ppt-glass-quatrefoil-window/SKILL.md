@@ -5,7 +5,9 @@ description: >-
   band and a sharp quatrefoil window using slide-background fill (熙熙PPT 非遗之美
   tutorial).
 ---
-# 玻璃效果 + 四叶花窗
+# 非遗之美｜玻璃四叶花窗
+
+**封面**
 Reference build: /workspace/tut19/src/s17.py.
 1. Sharp photo as slide background; full-slide copy on top with glass baked in OpenCV (two remap passes, small cells 8px/3px, slight highlights, 1.2px blur).
 2. Rice-paper picture band ~3.6in tall with shadow.

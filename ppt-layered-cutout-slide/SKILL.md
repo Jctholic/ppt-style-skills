@@ -5,7 +5,9 @@ description: >-
   cutouts + subject pop-out layer' style (熙熙PPT 向上生长的绿意 tutorial), on any topic
   or photo.
 ---
-# Layered cutout slide (蒙版 + 圆角条带镂空 + 主体抠图叠层)
+# 向上生长的绿意｜圆角条带与主体叠层
+
+**封面**
 
 Delegate the build to a knowledgeWork subagent with these steps. Build with python-pptx; 16:9 (13.333x7.5 in).
 

@@ -5,7 +5,9 @@ description: >-
   picture-filled sectors from a corner (熙熙PPT A Letter From the Starry Sky
   tutorial).
 ---
-# 圆弧扇区放图
+# 星空来信｜圆弧扇区组图
+
+**封面**
 Reference build: /workspace/tut19/src/a1/s05.py.
 1. With shapely: ring (r1≈9.75in, r2≈15in) centred off-slide bottom-right, intersected with the slide rect.
 2. Cut with 4 thin radial bars at equal angles (difference) → 5 sectors; export each to custGeom.

@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a contents slide with a photo cut by a large ellipse
   edge.
 ---
-# 椭圆切图目录
+# 弧光掠影｜椭圆切图目录
+
+**目录**
 
 1. Photo filling a large partly off-slide ellipse on one side.
 2. Numbered contents list on the other side, >=24pt.

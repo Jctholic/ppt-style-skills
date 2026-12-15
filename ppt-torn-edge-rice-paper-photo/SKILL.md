@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a PPT slide with a photo on one side and a torn
   rice-paper edge holding the text (故宫 tutorial).
 ---
-# 撕边宣纸+右图
+# 故宫｜撕边宣纸与右侧大图
+
+**内容展示**
 
 1. Photo on the right side (full height).
 2. Shapely jagged tear polygon intersected with the slide; fill with rice-paper texture (pre-cropped) as custGeom.

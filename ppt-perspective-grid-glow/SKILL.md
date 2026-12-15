@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a dark tech-style PPT slide with a glowing perspective
   grid floor, light streak and a framed photo (透视网格 tutorial).
 ---
-# 透视网格光效
+# 未来之境｜发光透视网格
+
+**封面**
 
 1. Black slide background.
 2. Perspective grid: compute vanishing-point lines and horizontals in Python, emit as one custGeom path of thin lines; fill random cells as custGeom quads with white/accent at alpha 15/35/60/90%.

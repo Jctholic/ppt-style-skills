@@ -2,7 +2,9 @@
 name: ppt-cross-frame
 description: Use when the user wants a PPT slide with a cross-shaped photo frame.
 ---
-# 十字形相框
+# 一景四说｜十字相框
+
+**内容展示**
 
 1. Shapely cross polygon (union of two bars), filled with the photo as custGeom.
 2. Plain/texture background, shadow on the cross.

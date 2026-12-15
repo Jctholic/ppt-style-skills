@@ -5,7 +5,9 @@ description: >-
   curving in an arc and an arched gold-framed hero painting on a damask
   background (油画墙 tutorial).
 ---
-# 油画弧形墙
+# 画廊漫步｜弧形油画墙
+
+**内容展示**
 
 1. Damask-pattern background.
 2. Columns of painting thumbnails, perspective-baked (warpPerspective) into an arc.

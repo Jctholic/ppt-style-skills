@@ -6,7 +6,9 @@ description: >-
   animations. Use for company histories, development roadmaps, and anniversary
   slides that have a strong landscape photo.
 ---
-# 高架桥金线时间轴
+# 公司发展历程｜高架桥金线时间轴
+
+**内容展示**
 
 适合用一张有纵深的照片串起数个里程碑。把道路的走向用作阅读顺序，在近处放最早年份，在远处放最新年份。
 

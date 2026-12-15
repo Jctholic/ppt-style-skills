@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a contents slide split into four quarters, each with a
   big number and photo.
 ---
-# 四分大数字目录
+# 四幕序章｜四分大数字目录
+
+**目录**
 
 1. Four quadrants, photo + overlay each.
 2. Huge semi-transparent number plus item title per quadrant, >=24pt.

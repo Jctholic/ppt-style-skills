@@ -7,105 +7,122 @@ description: >-
 ---
 # PPT 美化风格库
 
-Pick the style that fits the content (or the one the user names), then load that skill with Skill and follow it. If unsure, suggest 1-2 styles with a one-line reason.
+用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
-| Style | Skill | Best for |
-|---|---|---|
-| 绿意叠层（蒙版+圆角条带镂空+主体突破） | ppt-layered-cutout-slide | Cover slides with one strong photo subject |
-| 波浪宣纸时间轴 | ppt-wave-cutout-timeline | Timelines, history, classical topics |
-| 斜排照片墙+渐变蒙版（我的阿勒泰） | ppt-tilted-photo-wall | Places/travel with many photos and key numbers |
-| 背景填充矩形拼贴+镂空标题（Spring Blooms） | ppt-bgfill-mosaic-knockout-title | Bright cover pages, seasonal themes |
-| 1x10 表格透明度渐变（企业介绍） | ppt-gradient-table-overlay | Organisation/school intros with stats |
-| 白色渐变+镂空文字（夏至） | ppt-white-fade-knockout-text | Solar terms, festivals, one-word themes |
-| 圆弧扇区放图（Starry Sky） | ppt-ring-arc-sectors | Literary/poetic topics with 4-6 images |
-| 撕纸拼贴+抠图白边（天津） | ppt-torn-paper-cutout-collage | City/travel landmarks |
-| 虚化竖图+清晰叠加（人间四季） | ppt-blurred-cards-sharp-overlay | 3-5 parallel items (seasons, stages) |
-| 鱼鳞拼图（非遗文化） | ppt-fish-scale-mosaic | Heritage/culture with many images |
-| 花窗放图+纹理带（东方之美） | ppt-flower-window-frame | Chinese aesthetics, one hero image |
-| 撕纸露出画面（Rowing Journey） | ppt-torn-paper-reveal | Art/painting or story cover pages |
-| 国风门楣+花窗序号（丝路目录） | ppt-chinese-lintel-contents | Chinese-style contents pages |
-| 半屏虚化+胶片颗粒（Golden Hour） | ppt-half-blur-film-grain | Photo-led English title/intro pages |
-| 7x7 表格透明度错落（盛夏始／秋林揽闲意） | ppt-grid-transparency-table | Nature/season pages, text + photo |
-| 胶片框（Cinematic Light） | ppt-film-strip-frame | Film, memories, 3-photo stories |
-| 平行四边形四图（故都之秋） | ppt-parallelogram-panels | 4 parallel points with photos |
-| 翻页卷角目录（香港目录） | ppt-page-curl-contents | Modern contents pages |
-| 玻璃效果+四叶花窗（非遗之美） | ppt-glass-quatrefoil-window | Elegant Chinese cover pages |
-| 竖向双波形带（春日浪漫） | ppt-vertical-wave-band | Soft, romantic/spring themes |
-| 前后对比+翻页（浦东35年） | ppt-before-after-curl | Then-vs-now, change over time |
-| 玻璃梯形人物介绍（人物介绍） | ppt-glass-trapezoid-people | Team/people introductions |
-| 透视网格光效（透视网格） | ppt-perspective-grid-glow | Tech, future, data topics |
-| 旋转圆角矩形目录（夏日目录） | ppt-rotated-roundrect-contents | Fresh, light contents pages |
-| 正弦波带+宣纸人物（林黛玉） | ppt-sine-band-rice-paper-figure | Classical characters, literature |
-| 圆环四分图（敦煌环梦） | ppt-donut-four-segments | 4 images around one theme title |
-| 证书弧形墙（证书墙） | ppt-certificate-arc-wall | Awards, honours, achievements |
-| 撕边宣纸+右图（故宫） | ppt-torn-edge-rice-paper-photo | Chinese landmarks, culture intros |
-| 虚化背景+错落清晰块（Heavenly Fortress） | ppt-blur-bgfill-staggered-blocks | English cover pages with one photo |
-| 半环扇区+圆相目录（京华目录） | ppt-half-ring-enso-contents | Chinese-style 4-part contents |
-| 油画弧形墙（油画墙） | ppt-oil-painting-arc-wall | Art, gallery, painting topics |
-| 玻璃背景+三圆角框 | ppt-glass-teal-triple-frame | Elegant photo intro, 3 highlights |
-| 扇形镂空 | ppt-fan-cutout | Chinese poetry/culture covers |
-| 十字形相框 | ppt-cross-frame | One photo with 4 short points |
-| 海棠窗+白光晕 | ppt-quatrefoil-white-halo | Soft Chinese-style feature pages |
-| 撕纸卷边封面（题瑞鹤图） | ppt-torn-paper-curl-cover | Painting/art cover pages |
-| 撕纸条目录（题瑞鹤图） | ppt-torn-band-contents | Art-themed contents pages |
-| 撕洞章节页（题瑞鹤图） | ppt-torn-hole-section | Section/transition pages |
-| 竖向撕边内容页（题瑞鹤图） | ppt-vertical-torn-content | Painting + text content pages |
-| 3D 地面+绿色平行四边形 | ppt-3d-floor-green-parallelograms | Rural/green topics with stats |
-| 模糊背景+清晰条目录 | ppt-blur-sharp-strip-contents | Photo-led contents pages |
-| 椭圆弧时间轴目录 | ppt-ellipse-arc-timeline-contents | Contents in sequence, timelines |
-| 三栏渐变介绍页 | ppt-three-gradient-columns-intro | 3 parallel items with photos |
-| 嵌套菱形章节页 | ppt-nested-diamonds-section | Section/transition pages |
-| 错落画作倒影 | ppt-staggered-paintings-reflection | Art/gallery showcases |
-| 空心弧四块 | ppt-block-arc-four-tiles | 4 images around a theme |
-| 内凹弧带五块 | ppt-concave-band-five-tiles | 5 parallel images |
-| 梯形 2×4 照片墙 | ppt-trapezoid-2x4-wall | 8-photo showcases |
-| 等轴海报墙 | ppt-isometric-poster-wall | Film/book/poster collections with stats |
-| 椭圆切图目录 | ppt-ellipse-cut-photo-contents | Clean modern contents pages |
-| 四分大数字目录 | ppt-quartered-big-number-contents | Bold 4-part contents pages |
-| 笔刷形照片目录 | ppt-brush-stroke-photo-contents | Ink/Chinese-style contents pages |
-| 磨砂面板目录 | ppt-frosted-panel-contents | Modern photo contents pages |
-| 弧面照片墙（彩云之南） | ppt-curved-photo-wall | Travel/places with ~21 photos |
-| 黑金斜切人物页（画中仙） | ppt-black-gold-person | Author/figure introductions |
-| 云朵穿楼简介页（腾讯） | ppt-clouds-through-building | University/institution intros |
-| 侧向白渐变介绍页（绿动未来） | ppt-side-white-fade-intro | Organisation intros with icon stats |
-| 宣纸曲线层叠（天坛） | ppt-curved-rice-paper-layers | Chinese culture/landmark intros |
-| 渐变卡片大数字（乡村人才） | ppt-gradient-cards-big-numbers | 3 key statistics |
-| 圆环加横条图片框（山河已秋） | ppt-donut-hook-photo-frames | Seasonal/poetry photo collections |
-| 撕纸色带白边拼贴（西藏） | ppt-torn-band-white-outline-collage | Travel/region covers |
-| 弧面 logo 墙（COOPERATIVE） | ppt-curved-logo-wall | Partners/logos showcases |
-| 五等分人物竖条（沉默的荣耀一） | ppt-five-columns-people-gradient | 5-person character intros |
-| 3D 透视错落人物卡（沉默的荣耀二） | ppt-staggered-3d-cards-reflection | Dramatic character intros |
-| 胶囊人像错落（沉默的荣耀三） | ppt-capsule-portraits-rice-paper | Character intro with synopsis |
-| 透明度递进平行四边形（胡杨） | ppt-stepped-parallelograms-knockout-number | Section slides |
-| 椭圆夹切人像墙（近代先驱） | ppt-ellipse-pinched-portrait-wall | 20-person portrait walls |
-| 金色弧带叠放照片（颐和园） | ppt-gold-arc-cascade-photos | Places with 5 photos |
-| 黑金粒子波浪人物时间轴 | ppt-black-gold-wave-person-timeline | Person profile with timeline |
-| 缺角圆旋转人物介绍（人物轮盘） | ppt-rotating-quadrant-morph | Four portraits revealed by a clockwise PowerPoint Morph |
-| 吊灯聚光展陈（四大名著打灯） | ppt-pendant-spotlight-reveal | Four-column displays revealed one spotlight at a time |
-| 旋转圆环章节目录 | ppt-rotating-ring-agenda | Four-part agenda with a rotating wheel and photo window |
-| 弧形标题横向滚动相册（成都 5 大景点） | ppt-horizontal-photo-strip-morph | Travel and photo albums with a sliding strip under a fixed title |
-| 高架桥金线时间轴（公司发展历程） | ppt-viaduct-timeline | Company histories with a route traced over a photo and staggered milestones |
-| 卷纸开窗（荷塘月色） | ppt-lotus-paper-window | Photo-led covers with curled folds and a sliding photo |
-| 曲线开幕（牛大来与峨眉山） | ppt-curved-mask-reveal | Character and landmark introductions with opposing masks and synchronized entrances |
-| 趣味字谜点牌揭晓（WPS） | ppt-riddle-reveal-cards | Eight classroom riddles revealed in any order while preserving earlier answers |
-| 四季工作计划（照片镂空编号与立方体翻页） | ppt-seasonal-number-cube | Seasonal and quarterly section dividers with photo-filled numerals and upward cube transitions |
-| 春野油画四款目录（WPS 快节奏版） | ppt-spring-landscape-agendas | Four landscape agenda layouts with timed advances and click-to-continue holds |
-| 暗夜丛林毛玻璃卡片（WPS 快节奏版） | ppt-jungle-frosted-glass-cards | Staggered agenda icons and a frosted content card rising behind foreground leaves |
-| 丝绸之路·撕纸长卷（WPS） | ppt-torn-paper-panorama | Panoramic covers with a fixed torn-paper edge and calligraphy cutouts |
-| 东方美学与敦煌·双折扇开场（原生旋转动画） | ppt-dual-folding-fan | Two corner fans unfolding around fixed pivots with native PowerPoint spin effects |
-| 在姥姥家的夏天·胶片相册 | ppt-summer-filmstrip-morph | Vertical filmstrip with thumbnail-to-full-slide Morph and synchronized scrolling |
-| 双圆弧平滑切换（舟行荷塘·云上秘境·青绿水境） | ppt-double-arc-vehicle-morph | Scenic openings with a boat, plane or car moving in sync with a double-arc mask |
-| 红楼梦·四人画卷（竖幅展开） | ppt-portrait-scroll-morph | Four portraits expanding in turn with native Morph, vertical biographies and floral name seals |
-| 四季字窗（春夏秋冬·汉字透景） | ppt-seasonal-glyph-window | Bilingual seasonal covers with a looping native zoom behind fixed Chinese character cutouts |
-| 五朝山河画卷（横向翻牌） | ppt-dynasty-card-flip | A highlighted portrait card flips across five fixed positions with native Morph as the landscape changes |
-| 携手并进 共创辉煌（照片循环飞出） | ppt-radial-photo-zoom | Team photos zoom out from the center in staggered loops on one slide using native PowerPoint animations |
-| 小熊邀请函（单击开信） | ppt-envelope-invitation | A wax-sealed flap opens on click and an editable letter rises behind the envelope pocket using native animations |
-| 奔赴山海，不负热爱（山巅视差开场） | ppt-mountain-parallax-morph | Mountain openings with layered clouds, opposing foreground and background motion, and a calligraphic title revealed by Morph |
-| 竹影映月（五幅交错飞入） | ppt-bamboo-moon-panels | Five sharp crops enter from alternating directions over a blurred landscape as the title slides in from the left |
-| 唐代诗人（双扇翻牌） | ppt-twin-panel-flip | Paired portraits flip around a fixed central seal using staggered native WPS animations or 3D Morph |
-| 中华神话故事（国风折页） | ppt-myth-accordion | Vertical tabs slide as paired text and illustration panels fold and unfold using native WPS animations or 3D Morph |
+共 94 个风格 Skill，按主要用途归类。章节封面和过渡页归入封面，带导航的多页模板归入目录，图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-When a new tutorial style is saved as its own skill, add a row here.
+[封面（26）](#封面) · [目录（14）](#目录) · [内容展示（54）](#内容展示)
+
+## 封面
+
+| 风格 | 版式与动效 | Skill 调用名 |
+| --- | --- | --- |
+| [向上生长的绿意](../ppt-layered-cutout-slide/SKILL.md) | 圆角条带与主体叠层 | `ppt-layered-cutout-slide` |
+| [Spring Blooms](../ppt-bgfill-mosaic-knockout-title/SKILL.md) | 拼贴镂空标题 | `ppt-bgfill-mosaic-knockout-title` |
+| [夏至](../ppt-white-fade-knockout-text/SKILL.md) | 白色渐变镂空字 | `ppt-white-fade-knockout-text` |
+| [星空来信](../ppt-ring-arc-sectors/SKILL.md) | 圆弧扇区组图 | `ppt-ring-arc-sectors` |
+| [东方之美](../ppt-flower-window-frame/SKILL.md) | 花窗与纹理带 | `ppt-flower-window-frame` |
+| [Rowing Journey](../ppt-torn-paper-reveal/SKILL.md) | 撕纸揭幕 | `ppt-torn-paper-reveal` |
+| [Golden Hour](../ppt-half-blur-film-grain/SKILL.md) | 半屏虚化与胶片颗粒 | `ppt-half-blur-film-grain` |
+| [非遗之美](../ppt-glass-quatrefoil-window/SKILL.md) | 玻璃四叶花窗 | `ppt-glass-quatrefoil-window` |
+| [共赴一场春日浪漫](../ppt-vertical-wave-band/SKILL.md) | 竖向双波带 | `ppt-vertical-wave-band` |
+| [未来之境](../ppt-perspective-grid-glow/SKILL.md) | 发光透视网格 | `ppt-perspective-grid-glow` |
+| [敦煌环梦](../ppt-donut-four-segments/SKILL.md) | 圆环四分图 | `ppt-donut-four-segments` |
+| [Heavenly Fortress](../ppt-blur-bgfill-staggered-blocks/SKILL.md) | 虚化背景与错落清晰块 | `ppt-blur-bgfill-staggered-blocks` |
+| [扇里山河](../ppt-fan-cutout/SKILL.md) | 折扇镂空 | `ppt-fan-cutout` |
+| [题瑞鹤图](../ppt-torn-paper-curl-cover/SKILL.md) | 撕纸卷边封面 | `ppt-torn-paper-curl-cover` |
+| [题瑞鹤图](../ppt-torn-hole-section/SKILL.md) | 撕洞章节页 | `ppt-torn-hole-section` |
+| [菱镜启章](../ppt-nested-diamonds-section/SKILL.md) | 嵌套菱形章节页 | `ppt-nested-diamonds-section` |
+| [西藏](../ppt-torn-band-white-outline-collage/SKILL.md) | 撕纸色带白边拼贴 | `ppt-torn-band-white-outline-collage` |
+| [胡杨](../ppt-stepped-parallelograms-knockout-number/SKILL.md) | 渐变斜切章节页 | `ppt-stepped-parallelograms-knockout-number` |
+| [荷塘月色](../ppt-lotus-paper-window/SKILL.md) | 卷纸开窗 | `ppt-lotus-paper-window` |
+| [四季工作计划](../ppt-seasonal-number-cube/SKILL.md) | 镂空编号与立方体翻页 | `ppt-seasonal-number-cube` |
+| [丝绸之路](../ppt-torn-paper-panorama/SKILL.md) | 撕纸长卷 | `ppt-torn-paper-panorama` |
+| [东方美学与敦煌](../ppt-dual-folding-fan/SKILL.md) | 双折扇开场 | `ppt-dual-folding-fan` |
+| [舟行荷塘、云上秘境与青绿水境](../ppt-double-arc-vehicle-morph/SKILL.md) | 双圆弧平滑切换 | `ppt-double-arc-vehicle-morph` |
+| [四季字窗](../ppt-seasonal-glyph-window/SKILL.md) | 春夏秋冬汉字透景 | `ppt-seasonal-glyph-window` |
+| [携手并进 共创辉煌](../ppt-radial-photo-zoom/SKILL.md) | 照片循环飞出 | `ppt-radial-photo-zoom` |
+| [奔赴山海，不负热爱](../ppt-mountain-parallax-morph/SKILL.md) | 山巅视差开场 | `ppt-mountain-parallax-morph` |
+
+## 目录
+
+| 风格 | 版式与动效 | Skill 调用名 |
+| --- | --- | --- |
+| [丝路目录](../ppt-chinese-lintel-contents/SKILL.md) | 门楣与花窗序号 | `ppt-chinese-lintel-contents` |
+| [香港目录](../ppt-page-curl-contents/SKILL.md) | 翻页卷角与立体序号 | `ppt-page-curl-contents` |
+| [夏日目录](../ppt-rotated-roundrect-contents/SKILL.md) | 旋转圆角矩形 | `ppt-rotated-roundrect-contents` |
+| [京华目录](../ppt-half-ring-enso-contents/SKILL.md) | 半环扇区与圆相 | `ppt-half-ring-enso-contents` |
+| [题瑞鹤图](../ppt-torn-band-contents/SKILL.md) | 撕纸条目录 | `ppt-torn-band-contents` |
+| [一线风景](../ppt-blur-sharp-strip-contents/SKILL.md) | 虚化背景与清晰条带目录 | `ppt-blur-sharp-strip-contents` |
+| [时光轨迹](../ppt-ellipse-arc-timeline-contents/SKILL.md) | 椭圆弧时间轴目录 | `ppt-ellipse-arc-timeline-contents` |
+| [弧光掠影](../ppt-ellipse-cut-photo-contents/SKILL.md) | 椭圆切图目录 | `ppt-ellipse-cut-photo-contents` |
+| [四幕序章](../ppt-quartered-big-number-contents/SKILL.md) | 四分大数字目录 | `ppt-quartered-big-number-contents` |
+| [墨迹留影](../ppt-brush-stroke-photo-contents/SKILL.md) | 笔刷照片目录 | `ppt-brush-stroke-photo-contents` |
+| [雾面视窗](../ppt-frosted-panel-contents/SKILL.md) | 磨砂面板目录 | `ppt-frosted-panel-contents` |
+| [环游四章](../ppt-rotating-ring-agenda/SKILL.md) | 旋转圆环目录 | `ppt-rotating-ring-agenda` |
+| [春野油画](../ppt-spring-landscape-agendas/SKILL.md) | 四款动态目录 | `ppt-spring-landscape-agendas` |
+| [暗夜丛林](../ppt-jungle-frosted-glass-cards/SKILL.md) | 毛玻璃目录与正文卡片 | `ppt-jungle-frosted-glass-cards` |
+
+## 内容展示
+
+| 风格 | 版式与动效 | Skill 调用名 |
+| --- | --- | --- |
+| [唐朝发展史](../ppt-wave-cutout-timeline/SKILL.md) | 波浪宣纸时间轴 | `ppt-wave-cutout-timeline` |
+| [我的阿勒泰](../ppt-tilted-photo-wall/SKILL.md) | 斜排照片墙与渐变蒙版 | `ppt-tilted-photo-wall` |
+| [企业介绍](../ppt-gradient-table-overlay/SKILL.md) | 十列渐变数据页 | `ppt-gradient-table-overlay` |
+| [天津](../ppt-torn-paper-cutout-collage/SKILL.md) | 撕纸地标拼贴 | `ppt-torn-paper-cutout-collage` |
+| [人间四季](../ppt-blurred-cards-sharp-overlay/SKILL.md) | 虚实竖卡与倒影 | `ppt-blurred-cards-sharp-overlay` |
+| [非遗文化](../ppt-fish-scale-mosaic/SKILL.md) | 鱼鳞拼图 | `ppt-fish-scale-mosaic` |
+| [盛夏始与秋林揽闲意](../ppt-grid-transparency-table/SKILL.md) | 七乘七渐变方格 | `ppt-grid-transparency-table` |
+| [Cinematic Light](../ppt-film-strip-frame/SKILL.md) | 胶片三连画 | `ppt-film-strip-frame` |
+| [故都之秋](../ppt-parallelogram-panels/SKILL.md) | 平行四边形四图 | `ppt-parallelogram-panels` |
+| [浦东三十五年](../ppt-before-after-curl/SKILL.md) | 新旧翻页对比 | `ppt-before-after-curl` |
+| [团队初见](../ppt-glass-trapezoid-people/SKILL.md) | 玻璃梯形人物卡 | `ppt-glass-trapezoid-people` |
+| [林黛玉](../ppt-sine-band-rice-paper-figure/SKILL.md) | 曲线宣纸人物 | `ppt-sine-band-rice-paper-figure` |
+| [荣誉长廊](../ppt-certificate-arc-wall/SKILL.md) | 弧形证书墙 | `ppt-certificate-arc-wall` |
+| [故宫](../ppt-torn-edge-rice-paper-photo/SKILL.md) | 撕边宣纸与右侧大图 | `ppt-torn-edge-rice-paper-photo` |
+| [画廊漫步](../ppt-oil-painting-arc-wall/SKILL.md) | 弧形油画墙 | `ppt-oil-painting-arc-wall` |
+| [青碧三景](../ppt-glass-teal-triple-frame/SKILL.md) | 毛玻璃三联画 | `ppt-glass-teal-triple-frame` |
+| [一景四说](../ppt-cross-frame/SKILL.md) | 十字相框 | `ppt-cross-frame` |
+| [海棠映月](../ppt-quatrefoil-white-halo/SKILL.md) | 柔光花窗 | `ppt-quatrefoil-white-halo` |
+| [题瑞鹤图](../ppt-vertical-torn-content/SKILL.md) | 竖向撕边图文 | `ppt-vertical-torn-content` |
+| [绿野新貌](../ppt-3d-floor-green-parallelograms/SKILL.md) | 透视地面与斜切数据板 | `ppt-3d-floor-green-parallelograms` |
+| [三色印象](../ppt-three-gradient-columns-intro/SKILL.md) | 渐变三栏图文 | `ppt-three-gradient-columns-intro` |
+| [画映水光](../ppt-staggered-paintings-reflection/SKILL.md) | 错落画作与倒影 | `ppt-staggered-paintings-reflection` |
+| [四景成环](../ppt-block-arc-four-tiles/SKILL.md) | 弧形四图 | `ppt-block-arc-four-tiles` |
+| [五景连波](../ppt-concave-band-five-tiles/SKILL.md) | 内凹弧带五图 | `ppt-concave-band-five-tiles` |
+| [光影八景](../ppt-trapezoid-2x4-wall/SKILL.md) | 双排梯形照片墙 | `ppt-trapezoid-2x4-wall` |
+| [海报展厅](../ppt-isometric-poster-wall/SKILL.md) | 等轴透视海报墙 | `ppt-isometric-poster-wall` |
+| [彩云之南](../ppt-curved-photo-wall/SKILL.md) | 弧面照片墙 | `ppt-curved-photo-wall` |
+| [画中仙](../ppt-black-gold-person/SKILL.md) | 黑金斜切人物 | `ppt-black-gold-person` |
+| [腾讯](../ppt-clouds-through-building/SKILL.md) | 云朵穿楼简介 | `ppt-clouds-through-building` |
+| [绿动未来](../ppt-side-white-fade-intro/SKILL.md) | 侧向白渐变介绍 | `ppt-side-white-fade-intro` |
+| [天坛·曲纸叠影](../ppt-curved-rice-paper-layers/SKILL.md) | 书法题签与装饰图标 | `ppt-curved-rice-paper-layers` |
+| [乡村人才](../ppt-gradient-cards-big-numbers/SKILL.md) | 渐变大数字卡片 | `ppt-gradient-cards-big-numbers` |
+| [山河已秋](../ppt-donut-hook-photo-frames/SKILL.md) | 圆环横条相框 | `ppt-donut-hook-photo-frames` |
+| [COOPERATIVE](../ppt-curved-logo-wall/SKILL.md) | 弧面标志墙 | `ppt-curved-logo-wall` |
+| [沉默的荣耀·群像](../ppt-five-columns-people-gradient/SKILL.md) | 五栏人物竖条 | `ppt-five-columns-people-gradient` |
+| [沉默的荣耀·列阵](../ppt-staggered-3d-cards-reflection/SKILL.md) | 透视人物卡与倒影 | `ppt-staggered-3d-cards-reflection` |
+| [沉默的荣耀·剪影](../ppt-capsule-portraits-rice-paper/SKILL.md) | 错落胶囊人像 | `ppt-capsule-portraits-rice-paper` |
+| [近代先驱](../ppt-ellipse-pinched-portrait-wall/SKILL.md) | 椭圆夹切人像墙 | `ppt-ellipse-pinched-portrait-wall` |
+| [颐和园](../ppt-gold-arc-cascade-photos/SKILL.md) | 金色弧带叠放照片 | `ppt-gold-arc-cascade-photos` |
+| [人物年谱](../ppt-black-gold-wave-person-timeline/SKILL.md) | 黑金粒子波浪时间轴 | `ppt-black-gold-wave-person-timeline` |
+| [人物轮盘](../ppt-rotating-quadrant-morph/SKILL.md) | 缺角圆旋转介绍 | `ppt-rotating-quadrant-morph` |
+| [四大名著](../ppt-pendant-spotlight-reveal/SKILL.md) | 吊灯聚光展陈 | `ppt-pendant-spotlight-reveal` |
+| [成都五大景点](../ppt-horizontal-photo-strip-morph/SKILL.md) | 弧形标题与横向相册 | `ppt-horizontal-photo-strip-morph` |
+| [公司发展历程](../ppt-viaduct-timeline/SKILL.md) | 高架桥金线时间轴 | `ppt-viaduct-timeline` |
+| [牛大来与峨眉山](../ppt-curved-mask-reveal/SKILL.md) | 曲线开幕 | `ppt-curved-mask-reveal` |
+| [趣味字谜](../ppt-riddle-reveal-cards/SKILL.md) | 单击翻牌揭晓 | `ppt-riddle-reveal-cards` |
+| [在姥姥家的夏天](../ppt-summer-filmstrip-morph/SKILL.md) | 胶片相册 | `ppt-summer-filmstrip-morph` |
+| [红楼梦](../ppt-portrait-scroll-morph/SKILL.md) | 四人画卷竖幅展开 | `ppt-portrait-scroll-morph` |
+| [五朝山河画卷](../ppt-dynasty-card-flip/SKILL.md) | 横向翻牌 | `ppt-dynasty-card-flip` |
+| [小熊邀请函](../ppt-envelope-invitation/SKILL.md) | 单击开信 | `ppt-envelope-invitation` |
+| [竹影映月](../ppt-bamboo-moon-panels/SKILL.md) | 五幅交错飞入 | `ppt-bamboo-moon-panels` |
+| [唐代诗人](../ppt-twin-panel-flip/SKILL.md) | 双扇翻牌 | `ppt-twin-panel-flip` |
+| [中华神话故事](../ppt-myth-accordion/SKILL.md) | 国风折页 | `ppt-myth-accordion` |
+| [天坛·红墙银杏](../ppt-layered-rice-paper-curve/SKILL.md) | 朱红标题与圆角标签 | `ppt-layered-rice-paper-curve` |
+
+新增风格时，在本索引和仓库 README 的对应分类中各添加一行，同步更新数量。每个风格只列一次。
 
 复刻录屏动效时，先逐帧核对成品片段的起止位置、时长和速度，再设置动画。
 

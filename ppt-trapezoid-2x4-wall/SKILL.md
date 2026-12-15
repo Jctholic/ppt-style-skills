@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a photo wall of 2 rows x 4 trapezoid tiles in
   perspective.
 ---
-# 梯形 2×4 照片墙
+# 光影八景｜双排梯形照片墙
+
+**内容展示**
 
 1. 8 trapezoid tiles (2x4) whose slant increases toward the edges, photo-filled custGeom.
 2. Title and caption >=24pt.

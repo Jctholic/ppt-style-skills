@@ -5,7 +5,9 @@ description: >-
   soft-edged images on top and reflections, e.g. four seasons/four items (熙熙PPT
   人间四季 tutorial).
 ---
-# 虚化竖图 + 清晰图叠加 + 倒影
+# 人间四季｜虚实竖卡与倒影
+
+**内容展示**
 Reference build: /workspace/tut19/src/a1/s07.py.
 1. Watercolour background + painterly band across the top.
 2. 3-5 portrait cards (~1.95x3.9in) at alternating heights; blur pre-baked (PIL GaussianBlur) — stands in for art-effect blur; white 0.75pt line + shadow.

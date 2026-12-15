@@ -5,7 +5,9 @@ description: >-
   sine-wave teal band between rice-paper pieces, a cut-out figure and vertical
   calligraphy (林黛玉 tutorial).
 ---
-# 正弦波带+宣纸人物
+# 林黛玉｜曲线宣纸人物
+
+**内容展示**
 
 1. Teal background.
 2. Build a band as union of sine-wave strips with shapely; full slide rectangle minus band gives left and right pieces; emit as custGeom filled with rice-paper texture (pre-cropped image, since srcRect is ignored on custGeom), with outerShdw.

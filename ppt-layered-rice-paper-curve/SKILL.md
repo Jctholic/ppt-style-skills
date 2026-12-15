@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a Chinese-style slide with 3 curved rice-paper layers
   over a red-wall photo and a cut-out building (天坛 tutorial).
 ---
-# 宣纸曲线层叠（天坛）
+# 天坛·红墙银杏｜朱红标题与圆角标签
+
+**内容展示**
 
 1. Red wall / ginkgo photo as full or right-side background.
 2. Three rice-paper layers on the left with a sine-curved right edge, each offset further left and lighter (front layer paper texture, back two tinted from photo ~60% alpha), soft baked shadow.

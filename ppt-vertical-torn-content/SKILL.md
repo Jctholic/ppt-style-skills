@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a content slide with a vertical torn-paper edge
   splitting painting and text (题瑞鹤图 tutorial set).
 ---
-# 竖向撕边内容页
+# 题瑞鹤图｜竖向撕边图文
+
+**内容展示**
 
 1. Painting on one side; paper on the other with a vertical torn edge + shadow (PIL).
 2. Body text on the paper, >=24pt.

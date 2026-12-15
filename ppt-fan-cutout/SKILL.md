@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a PPT slide with a Chinese folding-fan shaped photo
   cut-out.
 ---
-# 扇形镂空
+# 扇里山河｜折扇镂空
+
+**封面**
 
 1. Build a fan (annular sector) shape with shapely, optionally ribbed.
 2. Fill it with the photo (pre-cropped) as custGeom, add shadow; rice-paper or plain background.

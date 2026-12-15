@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a slide with posters arranged on an isometric/3D
   tilted wall.
 ---
-# 等轴海报墙
+# 海报展厅｜等轴透视海报墙
+
+**内容展示**
 
 1. Warp poster images (OpenCV affine/perspective) onto an isometric grid; shadows.
 2. Stats/title on the free side, >=24pt; mark invented numbers as samples.

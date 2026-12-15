@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a character slide with staggered capsule-shaped
   portraits on rice paper (沉默的荣耀 样式三).
 ---
-# 胶囊人像错落
+# 沉默的荣耀·剪影｜错落胶囊人像
+
+**内容展示**
 
 1. Rice-paper background.
 2. Per person: capsule (full rounded rect) in theme colour, person clipped to capsule (intersect), capsule gradient overlay fading to theme colour at bottom.

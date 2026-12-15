@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a section (过渡页) slide where a torn hole in paper
   reveals a painting (题瑞鹤图 tutorial set).
 ---
-# 撕洞章节页
+# 题瑞鹤图｜撕洞章节页
+
+**封面**
 
 1. Paper layer with an irregular torn hole (PIL), painting underneath.
 2. Large section number and title beside the hole, >=24pt.

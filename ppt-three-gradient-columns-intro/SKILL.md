@@ -4,7 +4,9 @@ description: >-
   Use when the user wants an intro slide with three tall photo columns topped by
   colour gradient masks.
 ---
-# 三栏渐变介绍页
+# 三色印象｜渐变三栏图文
+
+**内容展示**
 
 1. Three tall photo columns side by side.
 2. Each has a vertical gradient mask (colour to transparent) holding a heading and short text, >=24pt.

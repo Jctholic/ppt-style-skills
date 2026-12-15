@@ -5,7 +5,9 @@ description: >-
   at the left edge, a bright semicircular photo window, and chapter text
   sliding on the right using PowerPoint Morph (平滑).
 ---
-# 旋转圆环章节目录
+# 环游四章｜旋转圆环目录
+
+**目录**
 
 每页突出一个章节。左侧半露的蓝色转盘带动中英文标签转动，中心「目录／CONTENTS」保持固定。右侧章节文案随翻页上下进出，背景与原亮度的半圆窗口同时换图。
 

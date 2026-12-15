@@ -5,7 +5,9 @@ description: >-
   horizontally under a fixed white arched heading using PowerPoint Morph (平滑).
   Use for travel, venue or portfolio sequences like 成都 5 大景点.
 ---
-# 弧形标题横向滚动相册
+# 成都五大景点｜弧形标题与横向相册
+
+**内容展示**
 
 排一条连续照片带，每页让一张主图停在指定位置。照片从同一条水平轨道移入移出，上方白色弧形区和标题的位置固定。
 

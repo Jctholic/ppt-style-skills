@@ -5,7 +5,9 @@ description: >-
   (四大名著打灯). A fixed four-column display is revealed one column at a time
   by a soft-edged opening in a dark overlay and a crossfade between slides.
 ---
-# 吊灯聚光展陈
+# 四大名著｜吊灯聚光展陈
+
+**内容展示**
 
 用同一张四列展陈依次介绍四本书、四件展品或四位人物。每页保留全部展品与吊灯，只有当前列被照亮。按用户的主题选用可使用的封面、简介和透明底吊灯素材。
 

@@ -4,7 +4,9 @@ description: >-
   Use when the user wants an English cover slide where staggered sharp blocks
   cut through a blurred photo (Heavenly Fortress tutorial).
 ---
-# 虚化背景+错落清晰块
+# Heavenly Fortress｜虚化背景与错落清晰块
+
+**封面**
 
 1. Sharp photo as slide background (p:bg blipFill).
 2. Blurred copy (PIL GaussianBlur) as a full-slide picture on top.

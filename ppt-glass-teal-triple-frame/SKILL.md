@@ -5,7 +5,9 @@ description: >-
   and three rounded-rectangle frames filled from the slide background
   (useBgFill).
 ---
-# 玻璃背景三圆角框
+# 青碧三景｜毛玻璃三联画
+
+**内容展示**
 
 1. Bake a glass/frosted version of the photo (blur + light noise) as slide background.
 2. Overlay a teal semi-transparent gradient mask.

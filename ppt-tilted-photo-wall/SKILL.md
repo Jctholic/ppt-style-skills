@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a PPT slide in the tilted photo-wall (3-5-5-5-3 rows)
   + gradient mask style (熙熙PPT 我的阿勒泰 tutorial).
 ---
-# 斜排照片墙 + 渐变蒙版
+# 我的阿勒泰｜斜排照片墙与渐变蒙版
+
+**内容展示**
 Reference build: /workspace/tut19/src/a1/s01.py (helpers lib.py).
 1. Solid dark background. Tiles = rects with picture fill, ~2.75x1.55in, 0.1in gap, rows of 3/5/5/5/3.
 2. Each row its own grpSp; all rows in a parent grpSp with rot ≈ -20° (chOff/chExt = off/ext). Stagger rows along their axis (±0.25-0.75in). Make the wall bigger than the slide (~14x8in) so it overflows.

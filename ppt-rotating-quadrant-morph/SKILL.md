@@ -5,7 +5,9 @@ description: >-
   rotating quadrant tutorial (人物轮盘). Four fixed portraits are revealed in
   clockwise order by a 270-degree mask using PowerPoint Morph (平滑).
 ---
-# 缺角圆旋转人物介绍
+# 人物轮盘｜缺角圆旋转介绍
+
+**内容展示**
 
 适合四位人物或四个对象依次亮相。交付 4 页宽屏 PPTX，每页一位人物，切换时同一个缺角圆顺时针转 90°。用用户提供或授权使用的图片、姓名和介绍替换示例题材。
 

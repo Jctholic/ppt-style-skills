@@ -5,7 +5,9 @@ description: >-
   colour new photo split by a slanted seam with a page curl (熙熙PPT 浦东35年
   tutorial).
 ---
-# 前后对比 + 翻页
+# 浦东三十五年｜新旧翻页对比
+
+**内容展示**
 Reference build: /workspace/tut19/src/s19.py, curl.py.
 1. Slanted seam across the slide; page-curl PNG rotated by atan(dx/H) with its top on the seam.
 2. Map the curl cut curve through the rotation; left piece = left of curve, right piece = complement, both custGeom picture fills.

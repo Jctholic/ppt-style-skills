@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a travel slide with a dark-red torn-paper band over a
   landscape and white-outlined cut-outs (西藏 tutorial).
 ---
-# 撕纸色带拼贴（西藏）
+# 西藏｜撕纸色带白边拼贴
+
+**封面**
 
 1. Landscape photo as slide background.
 2. Wide band with jagged torn top/bottom edges, white paper edge underneath, dark theme colour, shadow.

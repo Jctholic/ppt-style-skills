@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a contents slide with items placed along a large
   ellipse arc like a timeline.
 ---
-# 椭圆弧时间轴目录
+# 时光轨迹｜椭圆弧时间轴目录
+
+**目录**
 
 1. Large ellipse arc line (partly off-slide) over a photo/soft background.
 2. Dots and numbered items placed at points on the arc, >=24pt.

@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a black-and-gold person introduction slide with
   diagonal gold blocks and a cut-out portrait (画中仙 tutorial).
 ---
-# 黑金斜切人物页
+# 画中仙｜黑金斜切人物
+
+**内容展示**
 
 1. Background: grayscale mirrored portrait at ~55% brightness on near-black; black gradient mask 35%->100% left to right + bottom fade.
 2. Thin gold parallelogram + large gold trapezoid on right (F6E3A1 -> D4A93F -> 9C7224).

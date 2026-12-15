@@ -5,7 +5,9 @@ description: >-
   rectangle mosaic using slide-background fill and a knockout title (熙熙PPT
   Spring Blooms tutorial).
 ---
-# 背景填充矩形拼贴 + 镂空标题
+# Spring Blooms｜拼贴镂空标题
+
+**封面**
 Reference build: /workspace/tut19/src/a1/s02.py.
 1. Put the photo in as the slide background (p:bg/bgPr/blipFill), not a picture shape.
 2. Full-slide white rect, alpha 80% (transparency 20%).

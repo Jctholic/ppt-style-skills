@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a partners/logo slide with a curved 5x3 white grid
   (朝鲜鼓 warp) over a tinted photo (COOPERATIVE tutorial).
 ---
-# 弧面 logo 墙（朝鲜鼓）
+# COOPERATIVE｜弧面标志墙
+
+**内容展示**
 
 1. Background photo + full-screen theme-colour rectangle at 40% transparency.
 2. 5×3 freeform cells whose top/bottom edges follow a parabola (outer columns taller), white 20% transparency, small gaps, shadow.

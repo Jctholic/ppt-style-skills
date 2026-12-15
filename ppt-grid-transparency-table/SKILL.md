@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a PPT slide where a 7x7 table of white cells with
   varied transparency dissolves a photo into a white text area, including the 盛夏始 and 秋林揽闲意 layouts.
 ---
-# 7x7 表格透明度错落
+# 盛夏始与秋林揽闲意｜七乘七渐变方格
+
+**内容展示**
 Reference build: /workspace/tut19/w/s13.py.
 1. Photo covers the right ~2/3, full height.
 2. 7x7 table over it, style removed, equal cells, 1.5pt white borders.

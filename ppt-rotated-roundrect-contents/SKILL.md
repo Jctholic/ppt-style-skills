@@ -5,7 +5,9 @@ description: >-
   rectangles (one green gradient, one slide-background fill) and dot markers
   (夏日目录 tutorial).
 ---
-# 旋转圆角矩形目录
+# 夏日目录｜旋转圆角矩形
+
+**目录**
 
 1. Background image as p:bg blipFill; add a texture picture overlay with alphaModFix 90%.
 2. Big rotated roundRect with green gradient fill; small rotated roundRect over it using useBgFill (shows background through, card-cut look) with soft shadow.

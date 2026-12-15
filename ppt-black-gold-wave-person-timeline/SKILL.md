@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a black-gold person profile slide with a gold particle
   wave, gradient halo circle, cut-out person and timeline.
 ---
-# 黑金粒子波浪人物时间轴
+# 人物年谱｜黑金粒子波浪时间轴
+
+**内容展示**
 
 1. Black background with gold particle wave image (procedural dotted sine bands, slight blur).
 2. Large circle, gold gradient (≈63% transparency), behind cut-out person on left.

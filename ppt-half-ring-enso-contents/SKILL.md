@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a Chinese-style contents slide with a half-ring of 4
   picture sectors and ink ensō number rings (京华目录 tutorial).
 ---
-# 半环扇区+圆相目录
+# 京华目录｜半环扇区与圆相
+
+**目录**
 
 1. Half-annulus split into 4 sectors (shapely) with pre-cropped picture fills.
 2. Duplicate sector set on top with dark-red gradient overlay (semi-transparent).

@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a slide with four photo tiles cut from a thick block
   arc.
 ---
-# 空心弧四块
+# 四景成环｜弧形四图
+
+**内容展示**
 
 1. Thick arc (shapely annulus segment) split into 4 tiles with gaps, each photo-filled custGeom with shadow.
 2. Labels per tile and a title, >=24pt.

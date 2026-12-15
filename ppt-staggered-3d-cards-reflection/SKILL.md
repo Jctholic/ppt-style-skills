@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a character slide on black with staggered cards in
   left 3D perspective and floor reflections (沉默的荣耀 样式二).
 ---
-# 3D 透视错落人物卡
+# 沉默的荣耀·列阵｜透视人物卡与倒影
+
+**内容展示**
 
 1. Black background; five equal cards at alternating heights, theme colour.
 2. Cut-out person + name on each card; group.

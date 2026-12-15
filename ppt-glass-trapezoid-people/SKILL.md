@@ -5,7 +5,9 @@ description: >-
   trapezoid panels, cut-out portraits with reflections on a brown gradient band
   (人物介绍 tutorial).
 ---
-# 玻璃梯形人物介绍
+# 团队初见｜玻璃梯形人物卡
+
+**内容展示**
 
 Build with python-pptx + raw XML; render with LibreOffice (own -env:UserInstallation profile) to check.
 

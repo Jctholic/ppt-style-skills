@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a contents slide on a blurred photo with one sharp
   strip of the same photo.
 ---
-# 模糊背景清晰条目录
+# 一线风景｜虚化背景与清晰条带目录
+
+**目录**
 
 1. Blurred photo as background; a strip (useBgFill over sharp p:bg, or pre-cropped sharp image) with shadow.
 2. Contents items with numbers on/next to the strip, >=24pt.

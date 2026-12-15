@@ -5,7 +5,9 @@ description: >-
   step in transparency over a photo, e.g. company or institution intro (熙熙PPT
   企业介绍 tutorial).
 ---
-# 1x10 表格透明度渐变
+# 企业介绍｜十列渐变数据页
+
+**内容展示**
 Reference build: /workspace/tut19/src/a1/s03.py.
 1. Full-page photo as bottom layer.
 2. graphicFrame table, 1 row = slide height, 10 equal columns; no tableStyleId, firstRow/bandRow=0, margins 0.

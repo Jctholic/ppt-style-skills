@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a slide with a gold gradient arc band and five
   cascading white-bordered photos with reflections (颐和园 tutorial).
 ---
-# 金色弧带叠放照片
+# 颐和园｜金色弧带叠放照片
+
+**内容展示**
 
 1. Two ellipses subtracted into a thick arc from top-left to bottom-right; gradient fill gold → transparent at 0°.
 2. Five equal photos, white border, reflection + shadow, cascading diagonally along the arc; small caption above each.

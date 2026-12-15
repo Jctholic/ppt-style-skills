@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a PPT cover slide with torn paper and a page curl over
   a painting (题瑞鹤图 tutorial set, cover).
 ---
-# 撕纸卷边封面
+# 题瑞鹤图｜撕纸卷边封面
+
+**封面**
 
 1. Painting/photo full-bleed.
 2. PIL torn-paper layer (jagged noisy edge + fibre edge + shadow) covering part of the slide, with a baked page-curl corner.

@@ -5,7 +5,9 @@ description: >-
   and three white-gradient one-side-rounded cards with big numbers (乡村人才
   tutorial).
 ---
-# 渐变卡片大数字页
+# 乡村人才｜渐变大数字卡片
+
+**内容展示**
 
 1. Full-bleed photo; rectangle with top-down theme-colour gradient (≈18% → 100% transparency).
 2. Three round2SameRect cards, white gradient (0/29/66% transparency), outer shadow; thin theme-colour bar on top.

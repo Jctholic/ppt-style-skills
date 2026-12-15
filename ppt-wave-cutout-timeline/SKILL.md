@@ -5,7 +5,9 @@ description: >-
   a painting through a textured paper frame (唐朝发展史 tutorial style), on any
   topic.
 ---
-# Wave cutout timeline (矩形剪除波浪 + 发光 + 纸纹填充 + 时间轴)
+# 唐朝发展史｜波浪宣纸时间轴
+
+**内容展示**
 
 Delegate to a knowledgeWork subagent. python-pptx, 13.333x7.5 in, blank layout.
 

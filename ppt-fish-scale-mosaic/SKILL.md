@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a PPT slide with a fish-scale (鱼鳞) tiled photo mosaic
   on rice paper, e.g. heritage/culture topics (熙熙PPT 非遗文化 tutorial).
 ---
-# 鱼鳞形拼图
+# 非遗文化｜鱼鳞拼图
+
+**内容展示**
 Reference build: /workspace/tut19/w/s08.py (helpers H.py).
 1. Rice-paper texture as slide background (procedural noise/fibres) + faint calligraphy watermark.
 2. Scale shape custGeom in a 2r box: moveTo(0,R), arcTo st180 sw+180 (top semicircle), arcTo st270 sw-90, arcTo st0 sw-90, close (= 3 circles 拆分, keep top piece).

@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a concave curved photo wall slide of 7x3 perspective
   tiles (彩云之南 tutorial).
 ---
-# 弧面照片墙
+# 彩云之南｜弧面照片墙
+
+**内容展示**
 
 1. 7x3 grid, column widths ~1.55/1.62/1.68/1.74/1.68/1.62/1.55in, 0.1in gaps.
 2. Column top edge 1.95-0.75*d^2, bottom 5.6+0.6*d^2, d=(x-centre)/6 (outer columns taller = concave).

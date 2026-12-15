@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a PPT slide with quatrefoil (海棠) photo windows
   surrounded by soft white halos.
 ---
-# 海棠窗白光晕
+# 海棠映月｜柔光花窗
+
+**内容展示**
 
 1. Quatrefoil polygon (union of 4 circles + square) via shapely, photo-filled custGeom.
 2. White soft glow behind (blurred PNG or soft-edge shape).

@@ -4,7 +4,9 @@ description: >-
   Use when the user wants a gallery slide of paintings at staggered heights with
   floor reflections.
 ---
-# 错落画作倒影
+# 画映水光｜错落画作与倒影
+
+**内容展示**
 
 1. Several framed paintings at staggered heights/sizes.
 2. Bake mirrored, fading reflections below each (PIL) on a dark/glossy floor.

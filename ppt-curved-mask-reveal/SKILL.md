@@ -5,7 +5,9 @@ description: >-
   along a shared curved edge while a cutout rises and the caption descends.
   Use for introductions like 牛大来 or 峨眉山.
 ---
-# 曲线开幕人物与景点介绍
+# 牛大来与峨眉山｜曲线开幕
+
+**内容展示**
 
 先排开幕后的定格页，再反推开幕前的位置。整页从纯色逐渐展开，曲线之间露出风景，主体从下方升起，右侧标题与正文同时落入。
 

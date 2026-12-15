@@ -5,7 +5,9 @@ description: >-
   photo on the right fading to white on the left, plus icon stats (绿动未来
   tutorial).
 ---
-# 侧向白渐变介绍页
+# 绿动未来｜侧向白渐变介绍
+
+**内容展示**
 
 1. Building photo on right ~9.3in, full height (mirror if needed).
 2. Full-screen white gradient: opaque 0-38%, 55% at 62%, transparent 100%.
