@@ -102,6 +102,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 小熊邀请函（单击开信） | ppt-envelope-invitation | A wax-sealed flap opens on click and an editable letter rises behind the envelope pocket using native animations |
 | 奔赴山海，不负热爱（山巅视差开场） | ppt-mountain-parallax-morph | Mountain openings with layered clouds, opposing foreground and background motion, and a calligraphic title revealed by Morph |
 | 竹影映月（五幅交错飞入） | ppt-bamboo-moon-panels | Five sharp crops enter from alternating directions over a blurred landscape as the title slides in from the left |
+| 唐代诗人（双扇翻牌） | ppt-twin-panel-flip | Paired portraits flip around a fixed central seal using staggered native WPS animations or 3D Morph |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
