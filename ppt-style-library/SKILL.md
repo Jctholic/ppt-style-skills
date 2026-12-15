@@ -101,6 +101,7 @@ Pick the style that fits the content (or the one the user names), then load that
 | 携手并进 共创辉煌（照片循环飞出） | ppt-radial-photo-zoom | Team photos zoom out from the center in staggered loops on one slide using native PowerPoint animations |
 | 小熊邀请函（单击开信） | ppt-envelope-invitation | A wax-sealed flap opens on click and an editable letter rises behind the envelope pocket using native animations |
 | 奔赴山海，不负热爱（山巅视差开场） | ppt-mountain-parallax-morph | Mountain openings with layered clouds, opposing foreground and background motion, and a calligraphic title revealed by Morph |
+| 竹影映月（五幅交错飞入） | ppt-bamboo-moon-panels | Five sharp crops enter from alternating directions over a blurred landscape as the title slides in from the left |
 
 When a new tutorial style is saved as its own skill, add a row here.
 
