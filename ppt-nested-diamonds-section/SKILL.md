@@ -4,9 +4,9 @@ description: >-
   Use when the user wants a section slide with nested diamond (rotated square)
   photo frames.
 ---
-# 菱镜启章｜嵌套菱形章节页
+# 菱镜启章｜嵌套菱形分章目录页
 
-**封面**
+**目录**（分章目录）
 
 1. Concentric diamonds: outer outline(s), inner photo-filled diamond with shadow.
 2. Section number and title beside, >=24pt.

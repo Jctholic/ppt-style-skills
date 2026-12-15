@@ -5,9 +5,9 @@ description: >-
   80/60/40/0% transparency over a photo and a knocked-out section number (胡杨
   tutorial).
 ---
-# 胡杨｜渐变斜切章节页
+# 胡杨｜渐变斜切分章目录页
 
-**封面**
+**目录**（分章目录）
 
 1. Photo as slide background.
 2. Four white parallelograms, no line, left-to-right transparency 80/60/40/0%, shadow offset left; last one covers the right side.

@@ -9,9 +9,9 @@ description: >-
 
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
-共 94 个风格 Skill，按主要用途归类。章节封面和过渡页归入封面，带导航的多页模板归入目录，图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 94 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（26）](#封面) · [目录（14）](#目录) · [内容展示（54）](#内容展示)
+[封面（22）](#封面) · [目录（18）](#目录) · [内容展示（54）](#内容展示)
 
 ## 封面
 
@@ -31,12 +31,8 @@ description: >-
 | [Heavenly Fortress](../ppt-blur-bgfill-staggered-blocks/SKILL.md) | 虚化背景与错落清晰块 | `ppt-blur-bgfill-staggered-blocks` |
 | [扇里山河](../ppt-fan-cutout/SKILL.md) | 折扇镂空 | `ppt-fan-cutout` |
 | [题瑞鹤图](../ppt-torn-paper-curl-cover/SKILL.md) | 撕纸卷边封面 | `ppt-torn-paper-curl-cover` |
-| [题瑞鹤图](../ppt-torn-hole-section/SKILL.md) | 撕洞章节页 | `ppt-torn-hole-section` |
-| [菱镜启章](../ppt-nested-diamonds-section/SKILL.md) | 嵌套菱形章节页 | `ppt-nested-diamonds-section` |
 | [西藏](../ppt-torn-band-white-outline-collage/SKILL.md) | 撕纸色带白边拼贴 | `ppt-torn-band-white-outline-collage` |
-| [胡杨](../ppt-stepped-parallelograms-knockout-number/SKILL.md) | 渐变斜切章节页 | `ppt-stepped-parallelograms-knockout-number` |
 | [荷塘月色](../ppt-lotus-paper-window/SKILL.md) | 卷纸开窗 | `ppt-lotus-paper-window` |
-| [四季工作计划](../ppt-seasonal-number-cube/SKILL.md) | 镂空编号与立方体翻页 | `ppt-seasonal-number-cube` |
 | [丝绸之路](../ppt-torn-paper-panorama/SKILL.md) | 撕纸长卷 | `ppt-torn-paper-panorama` |
 | [东方美学与敦煌](../ppt-dual-folding-fan/SKILL.md) | 双折扇开场 | `ppt-dual-folding-fan` |
 | [舟行荷塘、云上秘境与青绿水境](../ppt-double-arc-vehicle-morph/SKILL.md) | 双圆弧平滑切换 | `ppt-double-arc-vehicle-morph` |
@@ -62,6 +58,10 @@ description: >-
 | [环游四章](../ppt-rotating-ring-agenda/SKILL.md) | 旋转圆环目录 | `ppt-rotating-ring-agenda` |
 | [春野油画](../ppt-spring-landscape-agendas/SKILL.md) | 四款动态目录 | `ppt-spring-landscape-agendas` |
 | [暗夜丛林](../ppt-jungle-frosted-glass-cards/SKILL.md) | 毛玻璃目录与正文卡片 | `ppt-jungle-frosted-glass-cards` |
+| [题瑞鹤图](../ppt-torn-hole-section/SKILL.md) | 撕洞章节页 | `ppt-torn-hole-section` |
+| [菱镜启章](../ppt-nested-diamonds-section/SKILL.md) | 嵌套菱形章节页 | `ppt-nested-diamonds-section` |
+| [胡杨](../ppt-stepped-parallelograms-knockout-number/SKILL.md) | 渐变斜切章节页 | `ppt-stepped-parallelograms-knockout-number` |
+| [四季工作计划](../ppt-seasonal-number-cube/SKILL.md) | 镂空编号与立方体翻页 | `ppt-seasonal-number-cube` |
 
 ## 内容展示
 
