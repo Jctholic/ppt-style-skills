@@ -9,9 +9,9 @@ description: >-
 
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
-共 98 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 99 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（22）](#封面) · [目录（18）](#目录) · [内容展示（58）](#内容展示)
+[封面（23）](#封面) · [目录（18）](#目录) · [内容展示（58）](#内容展示)
 
 ## 封面
 
@@ -30,6 +30,7 @@ description: >-
 | [敦煌环梦](../ppt-donut-four-segments/SKILL.md) | 圆环四分图 | `ppt-donut-four-segments` |
 | [Heavenly Fortress](../ppt-blur-bgfill-staggered-blocks/SKILL.md) | 虚化背景与错落清晰块 | `ppt-blur-bgfill-staggered-blocks` |
 | [扇里山河](../ppt-fan-cutout/SKILL.md) | 折扇镂空 | `ppt-fan-cutout` |
+| [赋美东方](../ppt-gold-notched-windows/SKILL.md) | 缺角金边窗与底图推近 | `ppt-gold-notched-windows` |
 | [题瑞鹤图](../ppt-torn-paper-curl-cover/SKILL.md) | 撕纸卷边封面 | `ppt-torn-paper-curl-cover` |
 | [西藏](../ppt-torn-band-white-outline-collage/SKILL.md) | 撕纸色带白边拼贴 | `ppt-torn-band-white-outline-collage` |
 | [荷塘月色](../ppt-lotus-paper-window/SKILL.md) | 卷纸开窗 | `ppt-lotus-paper-window` |
