@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 96 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 97 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（22）](#封面) · [目录（18）](#目录) · [内容展示（56）](#内容展示)
+[封面（22）](#封面) · [目录（18）](#目录) · [内容展示（57）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -115,4 +115,5 @@
 | [中华神话故事](./ppt-myth-accordion/SKILL.md) | 国风折页 | `ppt-myth-accordion` |
 | [AI 发展历程·全景推进](./ppt-panoramic-push-timeline/SKILL.md) | 跨页全景时间轴 | `ppt-panoramic-push-timeline` |
 | [AI 发展历程·星空波浪](./ppt-starry-wave-timeline/SKILL.md) | 星空匀速右移与节点淡入 | `ppt-starry-wave-timeline` |
+| [世界杯球星图鉴](./ppt-stadium-player-rise/SKILL.md) | 单页人物起落与简介淡入 | `ppt-stadium-player-rise` |
 | [天坛·红墙银杏](./ppt-layered-rice-paper-curve/SKILL.md) | 朱红标题与圆角标签 | `ppt-layered-rice-paper-curve` |
