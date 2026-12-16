@@ -82,17 +82,27 @@ def validate(z):
         closes = digit[1].findall("p:spPr/a:custGeom/a:pathLst/a:path/a:close", N)
         need(len(closes) >= (3 if digit[2] == "8" else 2 if digit[2] in "0469" else 1), f"{part}: open path or lost counter")
         events = [e for e in tree.findall("p:timing//p:cTn", N) if e.get("presetClass") == "entr"]
-        need(len(events) == 2, f"{part}: expected two entrances")
+        need(len(events) == 3, f"{part}: expected three entrances")
         targets = set()
-        for event in events:
+        digit_id = digit[1].find("p:nvSpPr/p:cNvPr", N).get("id")
+        begins = tree.findall("p:timing/p:tnLst/p:par/p:cTn/p:childTnLst/p:seq/p:cTn/p:childTnLst/p:par/p:cTn", N)
+        need(len(begins) == 1 and begins[0].find("p:stCondLst/p:cond", N).get("delay") == "0",
+             f"{part}: expected automatic playback")
+        wrappers = begins[0].findall("p:childTnLst/p:par/p:cTn", N)
+        need(len(wrappers) == 3, f"{part}: unexpected animation sequence")
+        for index, (event, wrapper) in enumerate(zip(events, wrappers)):
+            delay = wrapper.find("p:stCondLst/p:cond", N).get("delay")
+            need(delay == ("0" if index == 0 else "380"), f"{part}: unexpected delay")
             need((event.get("presetID"), event.get("presetSubtype")) == ("2", "8"), f"{part}: not a left fly-in")
             moves = event.findall("p:childTnLst/p:anim/p:cBhvr", N)
             spids = {m.find("p:tgtEl/p:spTgt", N).get("spid") for m in moves}
             axes = {m.findtext("p:attrNameLst/p:attrName", namespaces=N) for m in moves}
             need(len(moves) == 2 and axes == {"ppt_x", "ppt_y"} and len(spids) == 1 and
-                 all(m.find("p:cTn", N).get("dur") == "500" for m in moves), f"{part}: invalid fly-in")
+                 all(m.find("p:cTn", N).get("dur") == ("480" if index == 0 else "440") for m in moves), f"{part}: invalid fly-in")
+            need((spids == {digit_id}) if index == 0 else spids.issubset(title.values()),
+                 f"{part}: number must enter before both titles")
             targets.update(spids)
-        need(targets == set(title.values()) and tree.find("p:transition", N) is None, f"{part}: unexpected animation target or transition")
+        need(targets == {digit_id, *title.values()} and tree.find("p:transition", N) is None, f"{part}: unexpected animation target or transition")
         result.append(source)
     return result
 
@@ -127,7 +137,7 @@ def main():
                         out.writestr(f, blob.getvalue() if f == path else source.read(f))
                 with ZipFile(args.out) as output:
                     validate(output)
-        print(f"OK: {len(pages)} slide(s); registered editable digits and 0.50s title fly-ins.")
+        print(f"OK: {len(pages)} slide(s); registered editable digits, native left fly-ins at 0ms/380ms.")
     except (ValueError, OSError, KeyError, AttributeError, ET.ParseError) as e:
         parser.exit(1, f"{e}\n")
 
