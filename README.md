@@ -1,6 +1,6 @@
 # PPT 美化风格库
 
-共 98 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 99 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
 [封面（22）](#封面) · [目录（18）](#目录) · [内容展示（58）](#内容展示)
 
@@ -67,6 +67,7 @@
 | [人间四季](./ppt-blurred-cards-sharp-overlay/SKILL.md) | 虚实竖卡与倒影 | `ppt-blurred-cards-sharp-overlay` |
 | [非遗文化](./ppt-fish-scale-mosaic/SKILL.md) | 鱼鳞拼图 | `ppt-fish-scale-mosaic` |
 | [盛夏始与秋林揽闲意](./ppt-grid-transparency-table/SKILL.md) | 七乘七渐变方格 | `ppt-grid-transparency-table` |
+| [像素留白｜棋盘切换](./ppt-pixel-grid-checker/SKILL.md) | 7×5 取色方格与跨页棋盘 | `ppt-pixel-grid-checker` |
 | [Cinematic Light](./ppt-film-strip-frame/SKILL.md) | 胶片三连画 | `ppt-film-strip-frame` |
 | [故都之秋](./ppt-parallelogram-panels/SKILL.md) | 平行四边形四图 | `ppt-parallelogram-panels` |
 | [浦东三十五年](./ppt-before-after-curl/SKILL.md) | 新旧翻页对比 | `ppt-before-after-curl` |
