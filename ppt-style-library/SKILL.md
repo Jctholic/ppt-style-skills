@@ -138,6 +138,7 @@ description: >-
 | [像素留白｜棋盘切换](../ppt-pixel-grid-checker/SKILL.md) | 7×5 取色方格与跨页棋盘 | `ppt-pixel-grid-checker` |
 | [不负春光](../ppt-drawer-reveal/SKILL.md) | 双页抽拉介绍与曲面遮片 | `ppt-drawer-reveal` |
 | [青春不散场](../ppt-curved-photo-wall-fly-in/SKILL.md) | 5×6 弧面照片墙飞入 | `ppt-curved-photo-wall-fly-in` |
+| [我们的旅行画布](../ppt-isometric-gallery-zoom/SKILL.md) | 立体图卡点选放大与文字上浮 | `ppt-isometric-gallery-zoom` |
 | [湖岸流光发展时间轴](../ppt-lakeside-light-trail-timeline/SKILL.md) | 沿湖岸公路移动的白色拖尾与八组里程碑淡入 | `ppt-lakeside-light-trail-timeline` |
 | [千里江山图·撕纸山水](../ppt-torn-paper-blue-green-landscape/SKILL.md) | 卷边封面、横向目录、开窗分章目录与竖向撕纸正文 | `ppt-torn-paper-blue-green-landscape` |
 | [季度增长·立体柱状图](../ppt-quarter-prism-reveal/SKILL.md) | 单页四组立体柱与数据卡同步擦入 | `ppt-quarter-prism-reveal` |
