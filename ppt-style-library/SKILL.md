@@ -9,9 +9,9 @@ description: >-
 
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
-共 99 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 102 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（23）](#封面) · [目录（18）](#目录) · [内容展示（58）](#内容展示)
+[封面（24）](#封面) · [目录（18）](#目录) · [内容展示（60）](#内容展示)
 
 ## 封面
 
@@ -30,7 +30,6 @@ description: >-
 | [敦煌环梦](../ppt-donut-four-segments/SKILL.md) | 圆环四分图 | `ppt-donut-four-segments` |
 | [Heavenly Fortress](../ppt-blur-bgfill-staggered-blocks/SKILL.md) | 虚化背景与错落清晰块 | `ppt-blur-bgfill-staggered-blocks` |
 | [扇里山河](../ppt-fan-cutout/SKILL.md) | 折扇镂空 | `ppt-fan-cutout` |
-| [赋美东方](../ppt-gold-notched-windows/SKILL.md) | 缺角金边窗与底图推近 | `ppt-gold-notched-windows` |
 | [题瑞鹤图](../ppt-torn-paper-curl-cover/SKILL.md) | 撕纸卷边封面 | `ppt-torn-paper-curl-cover` |
 | [西藏](../ppt-torn-band-white-outline-collage/SKILL.md) | 撕纸色带白边拼贴 | `ppt-torn-band-white-outline-collage` |
 | [荷塘月色](../ppt-lotus-paper-window/SKILL.md) | 卷纸开窗 | `ppt-lotus-paper-window` |
@@ -40,6 +39,8 @@ description: >-
 | [四季字窗](../ppt-seasonal-glyph-window/SKILL.md) | 春夏秋冬汉字透景 | `ppt-seasonal-glyph-window` |
 | [携手并进 共创辉煌](../ppt-radial-photo-zoom/SKILL.md) | 照片循环飞出 | `ppt-radial-photo-zoom` |
 | [奔赴山海，不负热爱](../ppt-mountain-parallax-morph/SKILL.md) | 山巅视差开场 | `ppt-mountain-parallax-morph` |
+| [荷塘清趣](../ppt-folding-fan-morph/SKILL.md) | 单折扇同轴展开 | `ppt-folding-fan-morph` |
+| [赋美东方](../ppt-gold-notched-windows/SKILL.md) | 缺角金边窗与底图推近 | `ppt-gold-notched-windows` |
 
 ## 目录
 
@@ -126,6 +127,8 @@ description: >-
 | [世界杯球星图鉴](../ppt-stadium-player-rise/SKILL.md) | 单页人物起落与简介淡入 | `ppt-stadium-player-rise` |
 | [世界共书·墨韵飘香](../ppt-golden-scroll-gallery/SKILL.md) | 国风滚动长卷与单图匀速横移 | `ppt-golden-scroll-gallery` |
 | [天坛·红墙银杏](../ppt-layered-rice-paper-curve/SKILL.md) | 朱红标题与圆角标签 | `ppt-layered-rice-paper-curve` |
+| [像素留白｜棋盘切换](../ppt-pixel-grid-checker/SKILL.md) | 7×5 取色方格与跨页棋盘 | `ppt-pixel-grid-checker` |
+| [不负春光](../ppt-drawer-reveal/SKILL.md) | 双页抽拉介绍与曲面遮片 | `ppt-drawer-reveal` |
 
 新增风格时，在本索引和仓库 README 的对应分类中各添加一行，同步更新数量。每个风格只列一次。
 
