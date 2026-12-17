@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 115 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 116 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（28）](#封面) · [目录（20）](#目录) · [内容展示（67）](#内容展示)
+[封面（28）](#封面) · [目录（21）](#目录) · [内容展示（67）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -63,6 +63,7 @@
 | [四季工作计划](./ppt-seasonal-number-cube/SKILL.md) | 镂空编号与立方体翻页 | `ppt-seasonal-number-cube` |
 | [数字镂空](./ppt-number-cutout-transition/SKILL.md) | 同图配准镂空大数字章节页 | `ppt-number-cutout-transition` |
 | [四幕章节·数字抽拉](./ppt-number-drawer-morph/SKILL.md) | 数字轨道抽拉、正文垂直换位与背景平滑淡换 | `ppt-number-drawer-morph` |
+| [匠心传承·非遗之美](./ppt-ink-scroll-agenda/SKILL.md) | 山景双轴展卷，书法封面平滑切换至五列竖排目录 | `ppt-ink-scroll-agenda` |
 
 ## 内容展示
 
