@@ -82,6 +82,7 @@
 | [团队初见](./ppt-glass-trapezoid-people/SKILL.md) | 玻璃梯形人物卡 | `ppt-glass-trapezoid-people` |
 | [林黛玉](./ppt-sine-band-rice-paper-figure/SKILL.md) | 曲线宣纸人物 | `ppt-sine-band-rice-paper-figure` |
 | [荣誉长廊](./ppt-certificate-arc-wall/SKILL.md) | 弧形证书墙 | `ppt-certificate-arc-wall` |
+| [企业荣誉](./ppt-certificate-shelf-scroll/SKILL.md) | 双层证书展台反向滚动 | `ppt-certificate-shelf-scroll` |
 | [故宫](./ppt-torn-edge-rice-paper-photo/SKILL.md) | 撕边宣纸与右侧大图 | `ppt-torn-edge-rice-paper-photo` |
 | [画廊漫步](./ppt-oil-painting-arc-wall/SKILL.md) | 弧形油画墙 | `ppt-oil-painting-arc-wall` |
 | [青碧三景](./ppt-glass-teal-triple-frame/SKILL.md) | 毛玻璃三联画 | `ppt-glass-teal-triple-frame` |
