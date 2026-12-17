@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 111 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 112 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（25）](#封面) · [目录（20）](#目录) · [内容展示（66）](#内容展示)
+[封面（25）](#封面) · [目录（21）](#目录) · [内容展示（66）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -52,6 +52,7 @@
 | [墨迹留影](./ppt-brush-stroke-photo-contents/SKILL.md) | 笔刷照片目录 | `ppt-brush-stroke-photo-contents` |
 | [雾面视窗](./ppt-frosted-panel-contents/SKILL.md) | 磨砂面板目录 | `ppt-frosted-panel-contents` |
 | [环游四章](./ppt-rotating-ring-agenda/SKILL.md) | 旋转圆环目录 | `ppt-rotating-ring-agenda` |
+| [轨道滚动目录](./ppt-orbit-roll-agenda/SKILL.md) | 四分转盘与轨道章节条平滑上滚 | `ppt-orbit-roll-agenda` |
 | [春野油画](./ppt-spring-landscape-agendas/SKILL.md) | 四款动态目录 | `ppt-spring-landscape-agendas` |
 | [暗夜丛林](./ppt-jungle-frosted-glass-cards/SKILL.md) | 毛玻璃目录与正文卡片 | `ppt-jungle-frosted-glass-cards` |
 | [题瑞鹤图](./ppt-torn-hole-section/SKILL.md) | 撕洞章节页 | `ppt-torn-hole-section` |
