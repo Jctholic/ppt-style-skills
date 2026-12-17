@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 107 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 110 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（24）](#封面) · [目录（19）](#目录) · [内容展示（63）](#内容展示)
+[封面（24）](#封面) · [目录（20）](#目录) · [内容展示（66）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -92,6 +92,7 @@
 | [海报展厅](./ppt-isometric-poster-wall/SKILL.md) | 等轴透视海报墙 | `ppt-isometric-poster-wall` |
 | [彩云之南](./ppt-curved-photo-wall/SKILL.md) | 弧面照片墙 | `ppt-curved-photo-wall` |
 | [画中仙](./ppt-black-gold-person/SKILL.md) | 黑金斜切人物 | `ppt-black-gold-person` |
+| [热血逐梦](./ppt-chevron-portrait-popout/SKILL.md) | V 型人物破框与分层入场 | `ppt-chevron-portrait-popout` |
 | [腾讯](./ppt-clouds-through-building/SKILL.md) | 云朵穿楼简介 | `ppt-clouds-through-building` |
 | [绿动未来](./ppt-side-white-fade-intro/SKILL.md) | 侧向白渐变介绍 | `ppt-side-white-fade-intro` |
 | [天坛·曲纸叠影](./ppt-curved-rice-paper-layers/SKILL.md) | 书法题签与装饰图标 | `ppt-curved-rice-paper-layers` |
@@ -120,6 +121,7 @@
 | [AI 发展历程·全景推进](./ppt-panoramic-push-timeline/SKILL.md) | 跨页全景时间轴 | `ppt-panoramic-push-timeline` |
 | [AI 发展历程·星空波浪](./ppt-starry-wave-timeline/SKILL.md) | 星空匀速右移与节点淡入 | `ppt-starry-wave-timeline` |
 | [世界杯球星图鉴](./ppt-stadium-player-rise/SKILL.md) | 单页人物起落与简介淡入 | `ppt-stadium-player-rise` |
+| [人物登场·聚光阵容](./ppt-player-spotlight-fade/SKILL.md) | 固定站位、逐人点亮与资料淡入 | `ppt-player-spotlight-fade` |
 | [世界共书·墨韵飘香](./ppt-golden-scroll-gallery/SKILL.md) | 国风滚动长卷与单图匀速横移 | `ppt-golden-scroll-gallery` |
 | [天坛·红墙银杏](./ppt-layered-rice-paper-curve/SKILL.md) | 朱红标题与圆角标签 | `ppt-layered-rice-paper-curve` |
 | [像素留白｜棋盘切换](./ppt-pixel-grid-checker/SKILL.md) | 7×5 取色方格与跨页棋盘 | `ppt-pixel-grid-checker` |
@@ -127,3 +129,4 @@
 | [青春不散场](./ppt-curved-photo-wall-fly-in/SKILL.md) | 5×6 弧面照片墙飞入 | `ppt-curved-photo-wall-fly-in` |
 | [湖岸流光发展时间轴](./ppt-lakeside-light-trail-timeline/SKILL.md) | 沿湖岸公路移动的白色拖尾与八组里程碑淡入 | `ppt-lakeside-light-trail-timeline` |
 | [千里江山图·撕纸山水](./ppt-torn-paper-blue-green-landscape/SKILL.md) | 卷边封面、横向目录、开窗分章目录与竖向撕纸正文 | `ppt-torn-paper-blue-green-landscape` |
+| [季度增长·立体柱状图](./ppt-quarter-prism-reveal/SKILL.md) | 单页四组立体柱与数据卡同步擦入 | `ppt-quarter-prism-reveal` |
