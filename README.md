@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 99 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 100 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（22）](#封面) · [目录（18）](#目录) · [内容展示（59）](#内容展示)
+[封面（22）](#封面) · [目录（18）](#目录) · [内容展示（60）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -60,7 +60,6 @@
 
 | 风格 | 版式与动效 | Skill 调用名 |
 | --- | --- | --- |
-| [不负春光](./ppt-drawer-reveal/SKILL.md) | 双页抽拉介绍与曲面遮片 | `ppt-drawer-reveal` |
 | [唐朝发展史](./ppt-wave-cutout-timeline/SKILL.md) | 波浪宣纸时间轴 | `ppt-wave-cutout-timeline` |
 | [我的阿勒泰](./ppt-tilted-photo-wall/SKILL.md) | 斜排照片墙与渐变蒙版 | `ppt-tilted-photo-wall` |
 | [企业介绍](./ppt-gradient-table-overlay/SKILL.md) | 十列渐变数据页 | `ppt-gradient-table-overlay` |
@@ -119,3 +118,5 @@
 | [世界杯球星图鉴](./ppt-stadium-player-rise/SKILL.md) | 单页人物起落与简介淡入 | `ppt-stadium-player-rise` |
 | [世界共书·墨韵飘香](./ppt-golden-scroll-gallery/SKILL.md) | 国风滚动长卷与单图匀速横移 | `ppt-golden-scroll-gallery` |
 | [天坛·红墙银杏](./ppt-layered-rice-paper-curve/SKILL.md) | 朱红标题与圆角标签 | `ppt-layered-rice-paper-curve` |
+| [像素留白｜棋盘切换](./ppt-pixel-grid-checker/SKILL.md) | 7×5 取色方格与跨页棋盘 | `ppt-pixel-grid-checker` |
+| [不负春光](./ppt-drawer-reveal/SKILL.md) | 双页抽拉介绍与曲面遮片 | `ppt-drawer-reveal` |
