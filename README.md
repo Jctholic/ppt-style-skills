@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 113 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 114 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（27）](#封面) · [目录（20）](#目录) · [内容展示（66）](#内容展示)
+[封面（27）](#封面) · [目录（20）](#目录) · [内容展示（67）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -133,3 +133,4 @@
 | [湖岸流光发展时间轴](./ppt-lakeside-light-trail-timeline/SKILL.md) | 沿湖岸公路移动的白色拖尾与八组里程碑淡入 | `ppt-lakeside-light-trail-timeline` |
 | [千里江山图·撕纸山水](./ppt-torn-paper-blue-green-landscape/SKILL.md) | 卷边封面、横向目录、开窗分章目录与竖向撕纸正文 | `ppt-torn-paper-blue-green-landscape` |
 | [季度增长·立体柱状图](./ppt-quarter-prism-reveal/SKILL.md) | 单页四组立体柱与数据卡同步擦入 | `ppt-quarter-prism-reveal` |
+| [帕特农神庙](./ppt-parthenon-knockout-float/SKILL.md) | 固定建筑全景，渐变镂空标题与说明同步浮入 | `ppt-parthenon-knockout-float` |
