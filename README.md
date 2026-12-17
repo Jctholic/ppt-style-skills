@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 107 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 108 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（24）](#封面) · [目录（19）](#目录) · [内容展示（64）](#内容展示)
+[封面（24）](#封面) · [目录（19）](#目录) · [内容展示（65）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -91,6 +91,7 @@
 | [海报展厅](./ppt-isometric-poster-wall/SKILL.md) | 等轴透视海报墙 | `ppt-isometric-poster-wall` |
 | [彩云之南](./ppt-curved-photo-wall/SKILL.md) | 弧面照片墙 | `ppt-curved-photo-wall` |
 | [画中仙](./ppt-black-gold-person/SKILL.md) | 黑金斜切人物 | `ppt-black-gold-person` |
+| [热血逐梦](./ppt-chevron-portrait-popout/SKILL.md) | V 型人物破框与分层入场 | `ppt-chevron-portrait-popout` |
 | [腾讯](./ppt-clouds-through-building/SKILL.md) | 云朵穿楼简介 | `ppt-clouds-through-building` |
 | [绿动未来](./ppt-side-white-fade-intro/SKILL.md) | 侧向白渐变介绍 | `ppt-side-white-fade-intro` |
 | [天坛·曲纸叠影](./ppt-curved-rice-paper-layers/SKILL.md) | 书法题签与装饰图标 | `ppt-curved-rice-paper-layers` |
