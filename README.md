@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 99 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 101 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（23）](#封面) · [目录（18）](#目录) · [内容展示（58）](#内容展示)
+[封面（23）](#封面) · [目录（18）](#目录) · [内容展示（60）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -28,11 +28,11 @@
 | [荷塘月色](./ppt-lotus-paper-window/SKILL.md) | 卷纸开窗 | `ppt-lotus-paper-window` |
 | [丝绸之路](./ppt-torn-paper-panorama/SKILL.md) | 撕纸长卷 | `ppt-torn-paper-panorama` |
 | [东方美学与敦煌](./ppt-dual-folding-fan/SKILL.md) | 双折扇开场 | `ppt-dual-folding-fan` |
-| [荷塘清趣](./ppt-folding-fan-morph/SKILL.md) | 单折扇同轴展开 | `ppt-folding-fan-morph` |
 | [舟行荷塘、云上秘境与青绿水境](./ppt-double-arc-vehicle-morph/SKILL.md) | 双圆弧平滑切换 | `ppt-double-arc-vehicle-morph` |
 | [四季字窗](./ppt-seasonal-glyph-window/SKILL.md) | 春夏秋冬汉字透景 | `ppt-seasonal-glyph-window` |
 | [携手并进 共创辉煌](./ppt-radial-photo-zoom/SKILL.md) | 照片循环飞出 | `ppt-radial-photo-zoom` |
 | [奔赴山海，不负热爱](./ppt-mountain-parallax-morph/SKILL.md) | 山巅视差开场 | `ppt-mountain-parallax-morph` |
+| [荷塘清趣](./ppt-folding-fan-morph/SKILL.md) | 单折扇同轴展开 | `ppt-folding-fan-morph` |
 
 ## 目录
 
@@ -119,3 +119,5 @@
 | [世界杯球星图鉴](./ppt-stadium-player-rise/SKILL.md) | 单页人物起落与简介淡入 | `ppt-stadium-player-rise` |
 | [世界共书·墨韵飘香](./ppt-golden-scroll-gallery/SKILL.md) | 国风滚动长卷与单图匀速横移 | `ppt-golden-scroll-gallery` |
 | [天坛·红墙银杏](./ppt-layered-rice-paper-curve/SKILL.md) | 朱红标题与圆角标签 | `ppt-layered-rice-paper-curve` |
+| [像素留白｜棋盘切换](./ppt-pixel-grid-checker/SKILL.md) | 7×5 取色方格与跨页棋盘 | `ppt-pixel-grid-checker` |
+| [不负春光](./ppt-drawer-reveal/SKILL.md) | 双页抽拉介绍与曲面遮片 | `ppt-drawer-reveal` |
