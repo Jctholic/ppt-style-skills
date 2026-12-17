@@ -62,6 +62,7 @@
 | [胡杨](./ppt-stepped-parallelograms-knockout-number/SKILL.md) | 渐变斜切章节页 | `ppt-stepped-parallelograms-knockout-number` |
 | [四季工作计划](./ppt-seasonal-number-cube/SKILL.md) | 镂空编号与立方体翻页 | `ppt-seasonal-number-cube` |
 | [数字镂空](./ppt-number-cutout-transition/SKILL.md) | 同图配准镂空大数字章节页 | `ppt-number-cutout-transition` |
+| [奔赴山海](./ppt-two-panel-curtain-reveal/SKILL.md) | 白色双片幕布随数字退场 | `ppt-two-panel-curtain-reveal` |
 | [四幕章节·数字抽拉](./ppt-number-drawer-morph/SKILL.md) | 数字轨道抽拉、正文垂直换位与背景平滑淡换 | `ppt-number-drawer-morph` |
 | [匠心传承·非遗之美](./ppt-ink-scroll-agenda/SKILL.md) | 山景双轴展卷，书法封面平滑切换至五列竖排目录 | `ppt-ink-scroll-agenda` |
 
