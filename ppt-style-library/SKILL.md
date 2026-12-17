@@ -9,9 +9,9 @@ description: >-
 
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
-共 112 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 113 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（26）](#封面) · [目录（20）](#目录) · [内容展示（66）](#内容展示)
+[封面（26）](#封面) · [目录（21）](#目录) · [内容展示（66）](#内容展示)
 
 ## 封面
 
@@ -60,6 +60,7 @@ description: >-
 | [墨迹留影](../ppt-brush-stroke-photo-contents/SKILL.md) | 笔刷照片目录 | `ppt-brush-stroke-photo-contents` |
 | [雾面视窗](../ppt-frosted-panel-contents/SKILL.md) | 磨砂面板目录 | `ppt-frosted-panel-contents` |
 | [环游四章](../ppt-rotating-ring-agenda/SKILL.md) | 旋转圆环目录 | `ppt-rotating-ring-agenda` |
+| [渐变抽拉目录](../ppt-blue-tab-drawer-morph/SKILL.md) | 五层蓝色章节卡、整卡右抽与侧签留位 | `ppt-blue-tab-drawer-morph` |
 | [春野油画](../ppt-spring-landscape-agendas/SKILL.md) | 四款动态目录 | `ppt-spring-landscape-agendas` |
 | [暗夜丛林](../ppt-jungle-frosted-glass-cards/SKILL.md) | 毛玻璃目录与正文卡片 | `ppt-jungle-frosted-glass-cards` |
 | [题瑞鹤图](../ppt-torn-hole-section/SKILL.md) | 撕洞章节页 | `ppt-torn-hole-section` |
