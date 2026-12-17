@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 103 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 104 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（24）](#封面) · [目录（19）](#目录) · [内容展示（60）](#内容展示)
+[封面（24）](#封面) · [目录（19）](#目录) · [内容展示（61）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -123,3 +123,4 @@
 | [天坛·红墙银杏](./ppt-layered-rice-paper-curve/SKILL.md) | 朱红标题与圆角标签 | `ppt-layered-rice-paper-curve` |
 | [像素留白｜棋盘切换](./ppt-pixel-grid-checker/SKILL.md) | 7×5 取色方格与跨页棋盘 | `ppt-pixel-grid-checker` |
 | [不负春光](./ppt-drawer-reveal/SKILL.md) | 双页抽拉介绍与曲面遮片 | `ppt-drawer-reveal` |
+| [青春不散场](./ppt-curved-photo-wall-fly-in/SKILL.md) | 5×6 弧面照片墙飞入 | `ppt-curved-photo-wall-fly-in` |
