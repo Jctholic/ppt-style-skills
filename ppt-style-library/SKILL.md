@@ -132,6 +132,7 @@ description: >-
 | [AI 发展历程·星空波浪](../ppt-starry-wave-timeline/SKILL.md) | 星空匀速右移与节点淡入 | `ppt-starry-wave-timeline` |
 | [世界杯球星图鉴](../ppt-stadium-player-rise/SKILL.md) | 单页人物起落与简介淡入 | `ppt-stadium-player-rise` |
 | [人物登场·聚光阵容](../ppt-player-spotlight-fade/SKILL.md) | 固定站位、逐人点亮与资料淡入 | `ppt-player-spotlight-fade` |
+| [合照聚光·逐人介绍](../ppt-team-spotlight-morph/SKILL.md) | 固定合照与圆角亮窗平滑横移 | `ppt-team-spotlight-morph` |
 | [世界共书·墨韵飘香](../ppt-golden-scroll-gallery/SKILL.md) | 国风滚动长卷与单图匀速横移 | `ppt-golden-scroll-gallery` |
 | [天坛·红墙银杏](../ppt-layered-rice-paper-curve/SKILL.md) | 朱红标题与圆角标签 | `ppt-layered-rice-paper-curve` |
 | [像素留白｜棋盘切换](../ppt-pixel-grid-checker/SKILL.md) | 7×5 取色方格与跨页棋盘 | `ppt-pixel-grid-checker` |
