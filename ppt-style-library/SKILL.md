@@ -9,9 +9,9 @@ description: >-
 
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
-共 114 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 115 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（27）](#封面) · [目录（20）](#目录) · [内容展示（67）](#内容展示)
+[封面（28）](#封面) · [目录（20）](#目录) · [内容展示（67）](#内容展示)
 
 ## 封面
 
@@ -44,6 +44,7 @@ description: >-
 | [知寒栖花](../ppt-quatrefoil-pan-cover/SKILL.md) | 四叶镂空花窗与底图匀速右移 | `ppt-quatrefoil-pan-cover` |
 | [花影琉璃](../ppt-bloomlight-glass-cover/SKILL.md) | 五条玻璃上下交错飞入，拼成连续花影 | `ppt-bloomlight-glass-cover` |
 | [逆光而行，蓄力成长](../ppt-split-knockout-cover/SKILL.md) | 镂空英文左右拼合，再上下打开露出山景 | `ppt-split-knockout-cover` |
+| [乡村振兴](../ppt-harvest-diagonal-reveal/SKILL.md) | 黑白全景上斜窗显色，金色书法与说明同步滑入 | `ppt-harvest-diagonal-reveal` |
 
 ## 目录
 
