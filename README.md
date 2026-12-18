@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 141 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 142 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（29）](#目录) · [内容展示（83）](#内容展示)
+[封面（29）](#封面) · [目录（29）](#目录) · [内容展示（84）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -161,3 +161,4 @@
 | [曲线团队介绍](./ppt-curved-team-rise/SKILL.md) | 黑白六栏弧面肖像与红色渐变图文卡逐人飞入 | `ppt-curved-team-rise` |
 | [念奴娇·动态古卷](./ppt-poetry-scroll-unroll/SKILL.md) | 双轴由中央展开、卷面倾落与竖排诗词悬浮 | `ppt-poetry-scroll-unroll` |
 | [2024—2031 转盘时间轴](./ppt-turntable-timeline/SKILL.md) | 旋转刻度盘、固定指针、文字竖滚与背景横移 | `ppt-turntable-timeline` |
+| [共度时光·双向胶片滚动](./ppt-dual-filmstrip-scroll/SKILL.md) | 上下双排照片反向匀速滚动、固定胶片孔与书法逐字渐显 | `ppt-dual-filmstrip-scroll` |
