@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 131 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 132 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（26）](#目录) · [内容展示（76）](#内容展示)
+[封面（29）](#封面) · [目录（26）](#目录) · [内容展示（77）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -151,3 +151,4 @@
 | [搜索框逐行显现](./ppt-search-bar-line-reveal/SKILL.md) | 标题栏淡入、半透明面板向下展开，正文逐行擦入 | `ppt-search-bar-line-reveal` |
 | [世界历史时间轴](./ppt-counter-slide-timeline/SKILL.md) | 五个时间节点，背景与文字沿原生路径反向滑动 | `ppt-counter-slide-timeline` |
 | [三矩形产品展示](./ppt-three-panel-accordion-morph/SKILL.md) | 三栏手风琴平滑切换、标题旋转及图片缩放 | `ppt-three-panel-accordion-morph` |
+| [文化寻宝·课堂闯关](./ppt-classroom-quest-map/SKILL.md) | 国风五关地图、角色移动、纸笺任务与盖章宝石奖励 | `ppt-classroom-quest-map` |
