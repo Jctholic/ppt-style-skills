@@ -134,6 +134,7 @@
 | [天坛·红墙银杏](./ppt-layered-rice-paper-curve/SKILL.md) | 朱红标题与圆角标签 | `ppt-layered-rice-paper-curve` |
 | [像素留白｜棋盘切换](./ppt-pixel-grid-checker/SKILL.md) | 7×5 取色方格与跨页棋盘 | `ppt-pixel-grid-checker` |
 | [不负春光](./ppt-drawer-reveal/SKILL.md) | 双页抽拉介绍与曲面遮片 | `ppt-drawer-reveal` |
+| [三矩形产品展示](./ppt-three-panel-accordion-morph/SKILL.md) | 三栏手风琴平滑切换、标题旋转及图片缩放 | `ppt-three-panel-accordion-morph` |
 | [青春不散场](./ppt-curved-photo-wall-fly-in/SKILL.md) | 5×6 弧面照片墙飞入 | `ppt-curved-photo-wall-fly-in` |
 | [湖岸流光发展时间轴](./ppt-lakeside-light-trail-timeline/SKILL.md) | 沿湖岸公路移动的白色拖尾与八组里程碑淡入 | `ppt-lakeside-light-trail-timeline` |
 | [千里江山图·撕纸山水](./ppt-torn-paper-blue-green-landscape/SKILL.md) | 卷边封面、横向目录、开窗分章目录与竖向撕纸正文 | `ppt-torn-paper-blue-green-landscape` |
