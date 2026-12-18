@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 169 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 170 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（108）](#内容展示)
+[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（109）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -189,3 +189,4 @@
 | [国风斜切·极限平滑换位](./ppt-diagonal-triple-panel-morph/SKILL.md) | 三块斜切面板展开与镜像反向换位，题名图文联动 | `ppt-diagonal-triple-panel-morph` |
 | [乡村振兴·人物立体站起](./ppt-editor-plane-person-popout/SKILL.md) | 演示编辑器平面下沉、透明人物站起放大、左侧图文显现 | `ppt-editor-plane-person-popout` |
 | [舞台聚光灯·人物轮播](./ppt-stage-spotlight-character-carousel/SKILL.md) | 候场人物逐一放大变亮进入固定聚光圈，资料同步切换 | `ppt-stage-spotlight-character-carousel` |
+| [年度荣誉·透视图文滚动轮播](./ppt-perspective-awards-scroll/SKILL.md) | 倾斜白边照片与倒影、图文同步20秒匀速左移 | `ppt-perspective-awards-scroll` |
