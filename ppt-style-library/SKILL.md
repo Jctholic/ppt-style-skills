@@ -9,9 +9,9 @@ description: >-
 
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
-共 141 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 142 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（29）](#目录) · [内容展示（83）](#内容展示)
+[封面（29）](#封面) · [目录（29）](#目录) · [内容展示（84）](#内容展示)
 
 ## 封面
 
@@ -151,6 +151,7 @@ description: >-
 | [湖岸流光发展时间轴](../ppt-lakeside-light-trail-timeline/SKILL.md) | 沿湖岸公路移动的白色拖尾与八组里程碑淡入 | `ppt-lakeside-light-trail-timeline` |
 | [千里江山图·撕纸山水](../ppt-torn-paper-blue-green-landscape/SKILL.md) | 卷边封面、横向目录、开窗分章目录与竖向撕纸正文 | `ppt-torn-paper-blue-green-landscape` |
 | [季度增长·立体柱状图](../ppt-quarter-prism-reveal/SKILL.md) | 单页四组立体柱与数据卡同步擦入 | `ppt-quarter-prism-reveal` |
+| [年度营收·高级圆柱数据对比](../ppt-native-cylinder-comparison/SKILL.md) | 原生蓝绿圆柱簇状图、圆角面板与自动同步 KPI | `ppt-native-cylinder-comparison` |
 | [帕特农神庙](../ppt-parthenon-knockout-float/SKILL.md) | 固定建筑全景，渐变镂空标题与说明同步浮入 | `ppt-parthenon-knockout-float` |
 | [唐代诗人翻页册](../ppt-poet-book-page-curl/SKILL.md) | 左页画像、右页生平与代表作，单击双页卷曲翻书 | `ppt-poet-book-page-curl` |
 | [年度风景点](../ppt-isometric-photo-conveyor/SKILL.md) | 三排等距浮板反向斜滚与返程 | `ppt-isometric-photo-conveyor` |
