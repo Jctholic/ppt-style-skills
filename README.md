@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 156 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 157 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（31）](#目录) · [内容展示（96）](#内容展示)
+[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（96）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -39,6 +39,7 @@
 | [逆光而行，蓄力成长](./ppt-split-knockout-cover/SKILL.md) | 镂空英文左右拼合，再上下打开露出山景 | `ppt-split-knockout-cover` |
 | [乡村振兴](./ppt-harvest-diagonal-reveal/SKILL.md) | 黑白全景上斜窗显色，金色书法与说明同步滑入 | `ppt-harvest-diagonal-reveal` |
 | [奔赴山海](./ppt-two-panel-curtain-reveal/SKILL.md) | 白色双片幕布随数字退场 | `ppt-two-panel-curtain-reveal` |
+| [乡村振兴·未来可期](./ppt-rural-wave-cover/SKILL.md) | 航拍照片曲线裁切、交叉黄绿渐变丝带、淡绿村落剪影 | `ppt-rural-wave-cover` |
 
 ## 目录
 
