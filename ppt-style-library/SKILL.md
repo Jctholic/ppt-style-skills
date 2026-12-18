@@ -9,9 +9,9 @@ description: >-
 
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
-共 165 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 166 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（104）](#内容展示)
+[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（105）](#内容展示)
 
 ## 封面
 
@@ -192,6 +192,7 @@ description: >-
 | [裸眼3D·主体突破笔记本屏幕](../ppt-laptop-screen-popout/SKILL.md) | 固定电脑屏框与景色，透明主体放大越框、图文显现 | `ppt-laptop-screen-popout` |
 | [活页绘本·双页卷曲翻页](../ppt-ringbinder-calendar-pagecurl/SKILL.md) | 金属环扣、绘本日历及原生双页卷曲转场 | `ppt-ringbinder-calendar-pagecurl` |
 | [古风曲面·华丽人物出场](../ppt-ancient-curve-character-reveal/SKILL.md) | 双曲面遮罩分离、古画渐显、人物与片名联动入场 | `ppt-ancient-curve-character-reveal` |
+| [团队人物·放大聚光轮播](../ppt-team-spotlight-scale-morph/SKILL.md) | 当前全彩人物等比放大，其余灰化缩小，资料同步切换 | `ppt-team-spotlight-scale-morph` |
 
 新增风格时，在本索引和仓库 README 的对应分类中各添加一行，同步更新数量。每个风格只列一次。
 
