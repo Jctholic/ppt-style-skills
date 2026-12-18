@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 155 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 156 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（31）](#目录) · [内容展示（95）](#内容展示)
+[封面（29）](#封面) · [目录（31）](#目录) · [内容展示（96）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -175,3 +175,4 @@
 | [六一儿童节·复古电视轮播](./ppt-retro-tv-photo-carousel/SKILL.md) | 照片旋转退出、缩略图放大入电视，背景随图变色 | `ppt-retro-tv-photo-carousel` |
 | [宋风街市·动态放大镜](./ppt-moving-magnifier/SKILL.md) | 可移动镜框、真实局部放大与说明卡切换 | `ppt-moving-magnifier` |
 | [二十四节气·四季书签抽拉](./ppt-season-bookmark-pullout/SKILL.md) | 渐变凹口书签固定，四张圆角图片逐条向右抽出 | `ppt-season-bookmark-pullout` |
+| [非遗四川·四分圆环](./ppt-four-sector-heritage-wheel/SKILL.md) | 黑底圆环放大、四扇区逆时针轮转、背景换色与图文横移 | `ppt-four-sector-heritage-wheel` |
