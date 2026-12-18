@@ -9,9 +9,9 @@ description: >-
 
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
-共 159 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 160 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（98）](#内容展示)
+[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（99）](#内容展示)
 
 ## 封面
 
@@ -186,6 +186,7 @@ description: >-
 | [动物奇遇城·互动抽屉](../ppt-interactive-character-drawer/SKILL.md) | 四色标签任意点选、字窗与人物抽拉和原路返回 | `ppt-interactive-character-drawer` |
 | [李白·将进酒曲面长卷](../ppt-poetry-highlight-scroll/SKILL.md) | 上下宣纸弧形遮罩、竖排诗词匀速滚过固定高亮窗 | `ppt-poetry-highlight-scroll` |
 | [非遗四川·四分圆环](../ppt-four-sector-heritage-wheel/SKILL.md) | 黑底圆环放大、四扇区逆时针轮转、背景换色与图文横移 | `ppt-four-sector-heritage-wheel` |
+| [裸眼3D·主体突破笔记本屏幕](../ppt-laptop-screen-popout/SKILL.md) | 固定电脑屏框与景色，透明主体放大越框、图文显现 | `ppt-laptop-screen-popout` |
 
 新增风格时，在本索引和仓库 README 的对应分类中各添加一行，同步更新数量。每个风格只列一次。
 
