@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 152 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 153 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（31）](#目录) · [内容展示（92）](#内容展示)
+[封面（29）](#封面) · [目录（31）](#目录) · [内容展示（93）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -172,3 +172,4 @@
 | [中国四城·罗盘变形过渡](./ppt-compass-city-morph/SKILL.md) | 半屏图片条横移、同色半圆遮罩与罗盘逆时针转动、文字淡换 | `ppt-compass-city-morph` |
 | [共度时光·双向胶片滚动](./ppt-dual-filmstrip-scroll/SKILL.md) | 上下双排照片反向匀速滚动、固定胶片孔与书法逐字渐显 | `ppt-dual-filmstrip-scroll` |
 | [珍稀鸟类·四色卡片抽拉](./ppt-gradient-card-pullout/SKILL.md) | 四栏渐变卡逐张向上抽拉，标签固定与透明主体同步升起 | `ppt-gradient-card-pullout` |
+| [六一儿童节·复古电视轮播](./ppt-retro-tv-photo-carousel/SKILL.md) | 照片旋转退出、缩略图放大入电视，背景随图变色 | `ppt-retro-tv-photo-carousel` |
