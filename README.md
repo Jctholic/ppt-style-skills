@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 163 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 164 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（102）](#内容展示)
+[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（103）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -183,3 +183,4 @@
 | [人物介绍·姓名镂空抽拉](./ppt-knockout-name-panel-morph/SKILL.md) | 固定全幅人物照，黑板真镂空姓名与资料整体滑入收回 | `ppt-knockout-name-panel-morph` |
 | [哪吒·火轮指针人物轮播](./ppt-flame-pointer-character-carousel/SKILL.md) | 指针顺时针转动、选中头像放大、人物及文字纵向同步切换 | `ppt-flame-pointer-character-carousel` |
 | [裸眼3D·主体突破笔记本屏幕](./ppt-laptop-screen-popout/SKILL.md) | 固定电脑屏框与景色，透明主体放大越框、图文显现 | `ppt-laptop-screen-popout` |
+| [活页绘本·双页卷曲翻页](./ppt-ringbinder-calendar-pagecurl/SKILL.md) | 金属环扣、绘本日历及原生双页卷曲转场 | `ppt-ringbinder-calendar-pagecurl` |
