@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 129 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 130 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（25）](#目录) · [内容展示（75）](#内容展示)
+[封面（29）](#封面) · [目录（26）](#目录) · [内容展示（75）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -69,6 +69,7 @@
 | [渐变抽拉目录](./ppt-blue-tab-drawer-morph/SKILL.md) | 五层蓝色章节卡、整卡右抽与侧签留位 | `ppt-blue-tab-drawer-morph` |
 | [月漫云桥](./ppt-moonbridge-agenda/SKILL.md) | 四个编号依次右滑，文字同步擦入，云桥全景匀速横移 | `ppt-moonbridge-agenda` |
 | [马年灯笼弹出目录](./ppt-lantern-pop-agenda/SKILL.md) | 四条缺角纸签逐次单击右滑，末端轻微回弹 | `ppt-lantern-pop-agenda` |
+| [蓝橙滑动目录](./ppt-blue-orange-slide-agenda/SKILL.md) | 两行两列蓝色胶囊条，橙色编号逐次单击右滑，文字跟随擦入 | `ppt-blue-orange-slide-agenda` |
 
 ## 内容展示
 
