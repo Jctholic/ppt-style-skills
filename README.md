@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 161 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 162 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（100）](#内容展示)
+[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（101）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -181,3 +181,4 @@
 | [非遗四川·四分圆环](./ppt-four-sector-heritage-wheel/SKILL.md) | 黑底圆环放大、四扇区逆时针轮转、背景换色与图文横移 | `ppt-four-sector-heritage-wheel` |
 | [杜甫·开口自我介绍微课](./ppt-speaking-poet-microclass/SKILL.md) | 仅在明确要求嵌入视频时使用，人物口型与竖排字幕同步 | `ppt-speaking-poet-microclass` |
 | [人物介绍·姓名镂空抽拉](./ppt-knockout-name-panel-morph/SKILL.md) | 固定全幅人物照，黑板真镂空姓名与资料整体滑入收回 | `ppt-knockout-name-panel-morph` |
+| [哪吒·火轮指针人物轮播](./ppt-flame-pointer-character-carousel/SKILL.md) | 指针顺时针转动、选中头像放大、人物及文字纵向同步切换 | `ppt-flame-pointer-character-carousel` |
