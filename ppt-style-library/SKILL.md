@@ -9,9 +9,9 @@ description: >-
 
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
-共 117 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 125 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（28）](#封面) · [目录（21）](#目录) · [内容展示（68）](#内容展示)
+[封面（29）](#封面) · [目录（23）](#目录) · [内容展示（73）](#内容展示)
 
 ## 封面
 
@@ -45,6 +45,7 @@ description: >-
 | [花影琉璃](../ppt-bloomlight-glass-cover/SKILL.md) | 五条玻璃上下交错飞入，拼成连续花影 | `ppt-bloomlight-glass-cover` |
 | [逆光而行，蓄力成长](../ppt-split-knockout-cover/SKILL.md) | 镂空英文左右拼合，再上下打开露出山景 | `ppt-split-knockout-cover` |
 | [乡村振兴](../ppt-harvest-diagonal-reveal/SKILL.md) | 黑白全景上斜窗显色，金色书法与说明同步滑入 | `ppt-harvest-diagonal-reveal` |
+| [奔赴山海](../ppt-two-panel-curtain-reveal/SKILL.md) | 白色双片幕布随数字退场 | `ppt-two-panel-curtain-reveal` |
 
 ## 目录
 
@@ -71,6 +72,8 @@ description: >-
 | [数字镂空](../ppt-number-cutout-transition/SKILL.md) | 同图配准镂空大数字章节页 | `ppt-number-cutout-transition` |
 | [四幕章节·数字抽拉](../ppt-number-drawer-morph/SKILL.md) | 数字轨道抽拉、正文垂直换位与背景平滑淡换 | `ppt-number-drawer-morph` |
 | [匠心传承·非遗之美](../ppt-ink-scroll-agenda/SKILL.md) | 山景双轴展卷，书法封面平滑切换至五列竖排目录 | `ppt-ink-scroll-agenda` |
+| [轨道滚动目录](../ppt-orbit-roll-agenda/SKILL.md) | 四分转盘与轨道章节条平滑上滚 | `ppt-orbit-roll-agenda` |
+| [渐变抽拉目录](../ppt-blue-tab-drawer-morph/SKILL.md) | 五层蓝色章节卡、整卡右抽与侧签留位 | `ppt-blue-tab-drawer-morph` |
 
 ## 内容展示
 
@@ -144,6 +147,11 @@ description: >-
 | [季度增长·立体柱状图](../ppt-quarter-prism-reveal/SKILL.md) | 单页四组立体柱与数据卡同步擦入 | `ppt-quarter-prism-reveal` |
 | [帕特农神庙](../ppt-parthenon-knockout-float/SKILL.md) | 固定建筑全景，渐变镂空标题与说明同步浮入 | `ppt-parthenon-knockout-float` |
 | [唐代诗人翻页册](../ppt-poet-book-page-curl/SKILL.md) | 左页画像、右页生平与代表作，单击双页卷曲翻书 | `ppt-poet-book-page-curl` |
+| [年度风景点](../ppt-isometric-photo-conveyor/SKILL.md) | 三排等距浮板反向斜滚与返程 | `ppt-isometric-photo-conveyor` |
+| [长安夜话](../ppt-hexagon-gallery-morph/SKILL.md) | 六面透视图卡、环绕转场与自动归位 | `ppt-hexagon-gallery-morph` |
+| [合照聚光·逐人介绍](../ppt-team-spotlight-morph/SKILL.md) | 固定合照与圆角亮窗平滑横移 | `ppt-team-spotlight-morph` |
+| [我们的旅行画布](../ppt-isometric-gallery-zoom/SKILL.md) | 立体图卡点选放大与文字上浮 | `ppt-isometric-gallery-zoom` |
+| [企业荣誉](../ppt-certificate-shelf-scroll/SKILL.md) | 双层证书展台反向滚动 | `ppt-certificate-shelf-scroll` |
 
 新增风格时，在本索引和仓库 README 的对应分类中各添加一行，同步更新数量。每个风格只列一次。
 
