@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 141 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 142 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（29）](#目录) · [内容展示（83）](#内容展示)
+[封面（29）](#封面) · [目录（29）](#目录) · [内容展示（84）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -148,6 +148,7 @@
 | [唐代诗人翻页册](./ppt-poet-book-page-curl/SKILL.md) | 左页画像、右页生平与代表作，单击双页卷曲翻书 | `ppt-poet-book-page-curl` |
 | [年度风景点](./ppt-isometric-photo-conveyor/SKILL.md) | 三排等距浮板反向斜滚与返程 | `ppt-isometric-photo-conveyor` |
 | [长安夜话](./ppt-hexagon-gallery-morph/SKILL.md) | 六面透视图卡、环绕转场与自动归位 | `ppt-hexagon-gallery-morph` |
+| [山河六站·网页式交互轮播](./ppt-web-card-carousel/SKILL.md) | 竖向节点与左右箭头任意选图、圆角图卡滑动放大与首尾循环 | `ppt-web-card-carousel` |
 | [合照聚光·逐人介绍](./ppt-team-spotlight-morph/SKILL.md) | 固定合照与圆角亮窗平滑横移 | `ppt-team-spotlight-morph` |
 | [我们的旅行画布](./ppt-isometric-gallery-zoom/SKILL.md) | 立体图卡点选放大与文字上浮 | `ppt-isometric-gallery-zoom` |
 | [企业荣誉](./ppt-certificate-shelf-scroll/SKILL.md) | 双层证书展台反向滚动 | `ppt-certificate-shelf-scroll` |
