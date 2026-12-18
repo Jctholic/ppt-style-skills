@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 126 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 127 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（23）](#目录) · [内容展示（74）](#内容展示)
+[封面（29）](#封面) · [目录（23）](#目录) · [内容展示（75）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -146,3 +146,4 @@
 | [我们的旅行画布](./ppt-isometric-gallery-zoom/SKILL.md) | 立体图卡点选放大与文字上浮 | `ppt-isometric-gallery-zoom` |
 | [企业荣誉](./ppt-certificate-shelf-scroll/SKILL.md) | 双层证书展台反向滚动 | `ppt-certificate-shelf-scroll` |
 | [搜索框逐行显现](./ppt-search-bar-line-reveal/SKILL.md) | 标题栏淡入、半透明面板向下展开，正文逐行擦入 | `ppt-search-bar-line-reveal` |
+| [四季山色·流体图文切换](./ppt-fluid-capsule-morph/SKILL.md) | 同图取样浮雕胶囊错落升降、背景淡换及文字上滚 | `ppt-fluid-capsule-morph` |
