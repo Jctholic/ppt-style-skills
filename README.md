@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 157 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 158 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（96）](#内容展示)
+[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（97）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -177,3 +177,4 @@
 | [宋风街市·动态放大镜](./ppt-moving-magnifier/SKILL.md) | 可移动镜框、真实局部放大与说明卡切换 | `ppt-moving-magnifier` |
 | [二十四节气·四季书签抽拉](./ppt-season-bookmark-pullout/SKILL.md) | 渐变凹口书签固定，四张圆角图片逐条向右抽出 | `ppt-season-bookmark-pullout` |
 | [动物奇遇城·互动抽屉](./ppt-interactive-character-drawer/SKILL.md) | 四色标签任意点选、字窗与人物抽拉和原路返回 | `ppt-interactive-character-drawer` |
+| [李白·将进酒曲面长卷](./ppt-poetry-highlight-scroll/SKILL.md) | 上下宣纸弧形遮罩、竖排诗词匀速滚过固定高亮窗 | `ppt-poetry-highlight-scroll` |
