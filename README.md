@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 141 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 142 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（29）](#目录) · [内容展示（83）](#内容展示)
+[封面（29）](#封面) · [目录（30）](#目录) · [内容展示（83）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -73,6 +73,7 @@
 | [年度工作总结·动态导航栏](./ppt-folder-nav-morph/SKILL.md) | 文件夹式固定框架、梯度高亮与内容整组平滑右移 | `ppt-folder-nav-morph` |
 | [科技蓝·四款高级目录](./ppt-tech-blue-four-agendas/SKILL.md) | 圆弧图标、镂空数字倒影、斜向笔刷、半透磨砂 | `ppt-tech-blue-four-agendas` |
 | [最美中国行·交互导航](./ppt-glow-tab-travel-navigation/SKILL.md) | 六站发光圆形按钮、移动箭头与图文同步展开 | `ppt-glow-tab-travel-navigation` |
+| [紫蓝双色·叠圆动态目录](./ppt-stacked-circle-agenda/SKILL.md) | 五层叠圆带阴影从左向右展开，编号与文字同步平移 | `ppt-stacked-circle-agenda` |
 
 ## 内容展示
 
