@@ -9,9 +9,9 @@ description: >-
 
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
-共 141 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 142 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（29）](#目录) · [内容展示（83）](#内容展示)
+[封面（29）](#封面) · [目录（29）](#目录) · [内容展示（84）](#内容展示)
 
 ## 封面
 
@@ -156,6 +156,7 @@ description: >-
 | [年度风景点](../ppt-isometric-photo-conveyor/SKILL.md) | 三排等距浮板反向斜滚与返程 | `ppt-isometric-photo-conveyor` |
 | [长安夜话](../ppt-hexagon-gallery-morph/SKILL.md) | 六面透视图卡、环绕转场与自动归位 | `ppt-hexagon-gallery-morph` |
 | [合照聚光·逐人介绍](../ppt-team-spotlight-morph/SKILL.md) | 固定合照与圆角亮窗平滑横移 | `ppt-team-spotlight-morph` |
+| [一张合照·人物镜头缩放](../ppt-group-photo-camera-zoom/SKILL.md) | 同一合照镜头推近和横移、四角取景框与半透明人物信息卡 | `ppt-group-photo-camera-zoom` |
 | [我们的旅行画布](../ppt-isometric-gallery-zoom/SKILL.md) | 立体图卡点选放大与文字上浮 | `ppt-isometric-gallery-zoom` |
 | [企业荣誉](../ppt-certificate-shelf-scroll/SKILL.md) | 双层证书展台反向滚动 | `ppt-certificate-shelf-scroll` |
 | [搜索框逐行显现](../ppt-search-bar-line-reveal/SKILL.md) | 标题栏淡入、半透明面板向下展开，正文逐行擦入 | `ppt-search-bar-line-reveal` |
