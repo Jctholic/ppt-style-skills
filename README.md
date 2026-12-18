@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 159 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 160 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（98）](#内容展示)
+[封面（30）](#封面) · [目录（31）](#目录) · [内容展示（99）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -179,3 +179,4 @@
 | [动物奇遇城·互动抽屉](./ppt-interactive-character-drawer/SKILL.md) | 四色标签任意点选、字窗与人物抽拉和原路返回 | `ppt-interactive-character-drawer` |
 | [李白·将进酒曲面长卷](./ppt-poetry-highlight-scroll/SKILL.md) | 上下宣纸弧形遮罩、竖排诗词匀速滚过固定高亮窗 | `ppt-poetry-highlight-scroll` |
 | [非遗四川·四分圆环](./ppt-four-sector-heritage-wheel/SKILL.md) | 黑底圆环放大、四扇区逆时针轮转、背景换色与图文横移 | `ppt-four-sector-heritage-wheel` |
+| [杜甫·开口自我介绍微课](./ppt-speaking-poet-microclass/SKILL.md) | 有声人物口型视频、竖排身份文字与语音同步逐列字幕 | `ppt-speaking-poet-microclass` |
