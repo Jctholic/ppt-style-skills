@@ -1,8 +1,8 @@
 # PPT 美化风格库
 
-共 145 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
+共 146 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
-[封面（29）](#封面) · [目录（30）](#目录) · [内容展示（86）](#内容展示)
+[封面（29）](#封面) · [目录（30）](#目录) · [内容展示（87）](#内容展示)
 
 [打开风格选择索引](./ppt-style-library/SKILL.md)
 
@@ -165,3 +165,4 @@
 | [世界六站·杂志式多图轮播](./ppt-magazine-carousel/SKILL.md) | 圆形缩略图滚动放大、五条光窗错动、背景与文案同步更换 | `ppt-magazine-carousel` |
 | [年度营收·高级圆柱数据对比](./ppt-native-cylinder-comparison/SKILL.md) | 原生蓝绿圆柱簇状图、圆角面板与自动同步 KPI | `ppt-native-cylinder-comparison` |
 | [农产品产出·圆柱增长与数字滚轮](./ppt-cylinder-reel-progress/SKILL.md) | 渐变圆柱逐根生长、双位数字滚动及五阶段说明同步切换 | `ppt-cylinder-reel-progress` |
+| [一张合照·人物镜头缩放](./ppt-group-photo-camera-zoom/SKILL.md) | 同一合照镜头推近和横移、四角取景框与半透明人物信息卡 | `ppt-group-photo-camera-zoom` |
