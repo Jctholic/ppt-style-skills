@@ -1,0 +1,12 @@
+{
+  "title": ["Color in", "motion"],
+  "kicker": "STUDIO WORKSHOP",
+  "subtitle": "How light changes the colors we see",
+  "leaves": 13,
+  "spread_deg": 162,
+  "duration_ms": 1450,
+  "direction": "clockwise",
+  "background": "211631",
+  "foreground": "FFF5E7",
+  "palette": ["9856E5", "DE457E", "F66247", "FF9A34", "FFE280"]
+}

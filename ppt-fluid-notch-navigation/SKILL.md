@@ -5,7 +5,7 @@ description: Create a clickable five-section PowerPoint navigation with a blue f
 
 # 流体凹槽式交互导航（P0072）
 
-Use the exact approved five-slide, 16:9 editable [template](assets/template.pptx). Reference: [豚胖胖的PPT · P0072](https://xhslink.com/o/AuHRdiHUMaj). In slideshow, each of the five PART tabs is clickable from every slide. Selecting a tab slides the concave slot to its row over 0.5 s and reveals that page's content.
+For five sections, start from a copy of the 16:9 editable [template](assets/template.pptx). Reference: [豚胖胖的PPT · P0072](https://xhslink.com/o/AuHRdiHUMaj). In slideshow, each of the five PART tabs is clickable from every slide. Selecting a tab slides the concave slot to its row over 0.5 s and reveals that page's content.
 
 ## Image sources
 

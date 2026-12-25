@@ -1,0 +1,12 @@
+{
+  "title": ["潮汐色谱"],
+  "kicker": "海岸观察课",
+  "subtitle": "从清晨到日落，海水有哪些颜色？",
+  "leaves": 6,
+  "spread_deg": 112,
+  "duration_ms": 2100,
+  "direction": "counterclockwise",
+  "background": "F5F2E7",
+  "foreground": "143C47",
+  "palette": ["94D8C7", "29958E", "11476B"]
+}

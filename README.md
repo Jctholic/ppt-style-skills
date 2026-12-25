@@ -14,6 +14,12 @@
 
 除另有标注的素材外，原有示例配图由仓库作者使用 AI 生成。分享模板时请保留备注里的署名和随附的字体许可。换图后，请按新素材的实际出处更新备注。
 
+## 动画技能如何复用
+
+[折扇参数生成器](./ppt-folding-fan-morph/scripts/fan.py)可以调整扇片数量、展开角度、方向、颜色、图片和时长。两套纯色配置可在没有原课件和配图的情况下独立生成可编辑的演示文稿。[观看两种展开效果](./examples/fan/README.md)。
+
+开发新技能时，分别记录参考作品、技术实现、示例设计和测试结果。[制作与分发流程](./docs/skill-development.md)说明如何清点依赖、保留署名和单独打包工具。仓库全量下载包含示例素材，具体用途与分发范围需逐项核对。
+
 ## 英文案例与动画预览
 
 | [产品发布复盘 · Launch review](./examples/en/launch-review.pptx) | [森林侦探 · Forest detectives](./examples/en/forest-detectives.pptx) | [赛前阵容 · Matchday lineup](./examples/en/matchday-lineup.pptx) |
@@ -49,7 +55,7 @@
 | [四季字窗](./ppt-seasonal-glyph-window/SKILL.md) | 春夏秋冬汉字透景 | `ppt-seasonal-glyph-window` |
 | [携手并进 共创辉煌](./ppt-radial-photo-zoom/SKILL.md) | 照片循环飞出 | `ppt-radial-photo-zoom` |
 | [奔赴山海，不负热爱](./ppt-mountain-parallax-morph/SKILL.md) | 山巅视差开场 | `ppt-mountain-parallax-morph` |
-| [荷塘清趣](./ppt-folding-fan-morph/SKILL.md) | 单折扇同轴展开 | `ppt-folding-fan-morph` |
+| [同轴折扇展开](./ppt-folding-fan-morph/SKILL.md) | 按片数、角度、方向、配色、图片与时长生成双页折扇 | `ppt-folding-fan-morph` |
 | [赋美东方](./ppt-gold-notched-windows/SKILL.md) | 缺角金边窗与底图推近 | `ppt-gold-notched-windows` |
 | [知寒栖花](./ppt-quatrefoil-pan-cover/SKILL.md) | 四叶镂空花窗与底图匀速右移 | `ppt-quatrefoil-pan-cover` |
 | [花影琉璃](./ppt-bloomlight-glass-cover/SKILL.md) | 五条玻璃上下交错飞入，拼成连续花影 | `ppt-bloomlight-glass-cover` |

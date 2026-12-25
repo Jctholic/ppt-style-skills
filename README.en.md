@@ -52,6 +52,12 @@ Download the repository or open it in a coding assistant that can read local fil
 
 Tell the assistant your audience, speaking time, language and playback environment. Specify any limits on clicks, motion or software. Read the selected guide before running its scripts. A script may update just one part of a deck or check an existing file.
 
+## Build a reusable effect
+
+Try the [folding fan generator](./ppt-folding-fan-morph/references/parameters.en.md). Change the leaf count, angle, direction, colors, artwork and duration. [Compare two simulated openings](./examples/fan/README.md) made without a template or source artwork.
+
+The [development guide](./docs/skill-development.en.md) explains how to document references, test the implementation and package the generator separately from example decks. Review rights for the material and distribution you intend.
+
 ## Images and credits
 
 The three English examples use AI-generated artwork. Keep source notes and any bundled font licenses with the relevant files. Some other designs use credited photography. See the [city photo credits](./ppt-compass-city-morph/assets/PHOTO-CREDITS.md) and the [source and tutorial register in Chinese](./SOURCES.md) for individual records.

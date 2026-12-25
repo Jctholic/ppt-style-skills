@@ -45,7 +45,7 @@ description: >-
 | [四季字窗](../ppt-seasonal-glyph-window/SKILL.md) | 春夏秋冬汉字透景 | `ppt-seasonal-glyph-window` |
 | [携手并进 共创辉煌](../ppt-radial-photo-zoom/SKILL.md) | 照片循环飞出 | `ppt-radial-photo-zoom` |
 | [奔赴山海，不负热爱](../ppt-mountain-parallax-morph/SKILL.md) | 山巅视差开场 | `ppt-mountain-parallax-morph` |
-| [荷塘清趣](../ppt-folding-fan-morph/SKILL.md) | 单折扇同轴展开 | `ppt-folding-fan-morph` |
+| [同轴折扇展开](../ppt-folding-fan-morph/SKILL.md) | 按片数、角度、方向、配色、图片与时长生成双页折扇 | `ppt-folding-fan-morph` |
 | [赋美东方](../ppt-gold-notched-windows/SKILL.md) | 缺角金边窗与底图推近 | `ppt-gold-notched-windows` |
 | [知寒栖花](../ppt-quatrefoil-pan-cover/SKILL.md) | 四叶镂空花窗与底图匀速右移 | `ppt-quatrefoil-pan-cover` |
 | [花影琉璃](../ppt-bloomlight-glass-cover/SKILL.md) | 五条玻璃上下交错飞入，拼成连续花影 | `ppt-bloomlight-glass-cover` |
@@ -206,7 +206,11 @@ description: >-
 
 新增风格时，在本索引、仓库 README 和[英文目录](../docs/skills.en.md)的对应分类中各添加一行，同步更新中英文首页和目录的数量。英文目录需注明可用的模板、脚本或校验工具。每个风格在每份目录中只列一次。
 
-参考演示只用于核对版式、动作和时长。配图请使用自制或获准分发的独立素材。分享前查看[配图来源与参考教程](../SOURCES.md)，换图后同步更新备注中的署名。
+## 参考作品与技能开发
+
+收到参考演示时，先描述对象如何运动、哪些几何关系必须保持，再根据受众和内容设计画面、文字与节奏。区分技术参数和原作的画面及动作编排。以[同轴折扇的独立生成器](../ppt-folding-fan-morph/references/parameters.en.md)为例，先在无参考素材的条件下验证参数变化，再测试有使用依据的配图。
+
+制作或发布新技能时，按[制作与分发流程](../docs/skill-development.md)记录人的具体贡献、AI 辅助范围、测试环境与待核实事项。分享前查看[配图来源与参考教程](../SOURCES.md)，换图后同步更新备注中的署名。打包时分别列出工具、模板和预览，不默认授予商业许可。
 
 默认用 PPT 原生对象动画和平滑切换制作动效。仅在用户明确要求时嵌入视频。
 

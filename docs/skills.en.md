@@ -36,7 +36,7 @@ Most guides are in Chinese. To use one with an AI assistant, give it the skill f
 | [Four seasons](../ppt-seasonal-glyph-window/SKILL.md) | Reveal each landscape through a Chinese character. | Guide only |
 | [Photo cascade](../ppt-radial-photo-zoom/SKILL.md) | Send photographs forward in a repeating sequence. | Guide only |
 | [Mountain summit](../ppt-mountain-parallax-morph/SKILL.md) | Move the foreground and background at different speeds. | Guide only |
-| [Lotus fan](../ppt-folding-fan-morph/SKILL.md) | Unfold a fan around one fixed pivot. | [PPTX](../ppt-folding-fan-morph/assets/lotus-fan-template.pptx) · [Scripts](../ppt-folding-fan-morph/scripts/) |
+| [Folding fan](../ppt-folding-fan-morph/SKILL.md) | Set the leaf count, angle, direction, colors, picture and duration. [See the generator](../ppt-folding-fan-morph/references/parameters.en.md). | [PPTX](../ppt-folding-fan-morph/assets/lotus-fan-template.pptx) · [Scripts](../ppt-folding-fan-morph/scripts/) |
 | [Golden windows](../ppt-gold-notched-windows/SKILL.md) | Zoom into a continuous scene behind notched frames. | [PPTX](../ppt-gold-notched-windows/assets/gold-window-template.pptx) · [Checks](../ppt-gold-notched-windows/scripts/) |
 | [Winter blossoms](../ppt-quatrefoil-pan-cover/SKILL.md) | Pan flowers behind a stationary four-lobed window. | [PPTX](../ppt-quatrefoil-pan-cover/assets/cover.pptx) · [Scripts](../ppt-quatrefoil-pan-cover/scripts/) |
 | [Bloomlight](../ppt-bloomlight-glass-cover/SKILL.md) | Bring five glass strips together to form one picture. | [PPTX](../ppt-bloomlight-glass-cover/assets/cover.pptx) · [Scripts](../ppt-bloomlight-glass-cover/scripts/) |
