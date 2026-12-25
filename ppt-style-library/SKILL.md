@@ -7,6 +7,8 @@ description: >-
 ---
 # PPT 美化风格库
 
+[English overview](../README.en.md) · [Browse all 170 skills in English](../docs/skills.en.md) · [Editable English examples](../examples/en/README.md)
+
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
 **PPT Muse — AI Presentation Design & Animation Studio**
@@ -202,7 +204,7 @@ description: >-
 | [舞台聚光灯·人物轮播](../ppt-stage-spotlight-character-carousel/SKILL.md) | 候场人物逐一放大变亮进入固定聚光圈，资料同步切换 | `ppt-stage-spotlight-character-carousel` |
 | [年度荣誉·透视图文滚动轮播](../ppt-perspective-awards-scroll/SKILL.md) | 倾斜白边照片与倒影、图文同步20秒匀速左移 | `ppt-perspective-awards-scroll` |
 
-新增风格时，在本索引和仓库 README 的对应分类中各添加一行，同步更新数量。每个风格只列一次。
+新增风格时，在本索引、仓库 README 和[英文目录](../docs/skills.en.md)的对应分类中各添加一行，同步更新中英文首页和目录的数量。英文目录需注明可用的模板、脚本或校验工具。每个风格在每份目录中只列一次。
 
 参考演示只用于核对版式、动作和时长。配图请使用自制或获准分发的独立素材。分享前查看[配图来源与参考教程](../SOURCES.md)，换图后同步更新备注中的署名。
 

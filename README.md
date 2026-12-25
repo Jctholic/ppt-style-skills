@@ -1,5 +1,7 @@
 # PPT 美化风格库
 
+**[English](./README.en.md)** · [All 170 skills in English](./docs/skills.en.md) · [English PowerPoint examples](./examples/en/README.md)
+
 **PPT Muse — AI Presentation Design & Animation Studio**
 
 *Turn ordinary slides into extraordinary experiences.*
@@ -11,6 +13,15 @@
 [打开风格选择索引](./ppt-style-library/SKILL.md) · [查看配图来源与参考教程](./SOURCES.md)
 
 除另有标注的素材外，原有示例配图由仓库作者使用 AI 生成。分享模板时请保留备注里的署名和随附的字体许可。换图后，请按新素材的实际出处更新备注。
+
+## 英文案例与动画预览
+
+| [产品发布复盘 · Launch review](./examples/en/launch-review.pptx) | [森林侦探 · Forest detectives](./examples/en/forest-detectives.pptx) | [赛前阵容 · Matchday lineup](./examples/en/matchday-lineup.pptx) |
+| --- | --- | --- |
+| [![单击后编号右滑，四个议题依次出现](./examples/en/previews/launch-review.gif)](./examples/en/launch-review.pptx) | [![亮窗依次移向五位森林队员](./examples/en/previews/forest-detectives.gif)](./examples/en/forest-detectives.pptx) | [![五位球员按顺序点亮，数据淡入](./examples/en/previews/matchday-lineup.gif)](./examples/en/matchday-lineup.pptx) |
+| 单击逐项揭示会议议程 | 看图回答英语问题，参考答案在备注中 | 自动播放球员介绍，最后一页停留 |
+
+点击图片打开英文可编辑 PPTX。GIF 根据幻灯片分层渲染和动画参数模拟，放映效果以目标软件为准。[查看静态图、英文操作说明和示例提示词](./examples/en/README.md)。
 
 ## 封面
 
