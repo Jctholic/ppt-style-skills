@@ -1,0 +1,95 @@
+{
+  "example": true,
+  "scenario": "academic",
+  "language": "en",
+  "topic": "How often did the river gauge report?",
+  "audience": "Hydrologists reviewing a measurement protocol",
+  "goal": "Separate reporting coverage from any claim about rainfall.",
+  "seconds": 720,
+  "max_slides": 10,
+  "motion_budget": 1,
+  "allow_morph": true,
+  "mode": "linear",
+  "design": "White field, dark navy text, fixed axes, explicit units and source IDs at the bottom of every figure.",
+  "sources": {
+    "protocol": "Fictional methods exercise. One gauge with 12 scheduled monthly uploads per year, 2017 through 2024.",
+    "log": "Synthetic annual counts of successful uploads. 2017–2024 respectively 8, 8, 9, 8, 10, 11, 10 and 11.",
+    "design": "Proposed follow-up protocol with three gauges and an independent field log."
+  },
+  "sections": {
+    "question": {
+      "headline": "What did the gauge actually record?",
+      "takeaway": "Estimate the share of scheduled monthly uploads that reached the archive.",
+      "refs": [
+        "protocol"
+      ],
+      "cue": "Define an upload before introducing the measure."
+    },
+    "context": {
+      "headline": "Eight years of records",
+      "takeaway": "Coverage varied across eight annual reporting windows from 2017 through 2024.",
+      "refs": [
+        "log"
+      ],
+      "cue": "Reveal the annual counts and pause. Keep one short label per date.",
+      "intent": "timeline",
+      "facts": {
+        "items": [
+          "8/12",
+          "8/12",
+          "9/12",
+          "8/12",
+          "10/12",
+          "11/12",
+          "10/12",
+          "11/12"
+        ],
+        "years": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "panorama": false
+      }
+    },
+    "methods": {
+      "headline": "Use scheduled uploads as the denominator",
+      "takeaway": "Count successes out of 48 scheduled uploads in each four-year period for one gauge.",
+      "refs": [
+        "protocol",
+        "log"
+      ],
+      "cue": "Describe the equal windows. The annual counts do not identify which months were missing."
+    },
+    "results": {
+      "headline": "Coverage rose from 33/48 to 42/48",
+      "takeaway": "The difference is 9 successful uploads per 48 scheduled, or 18.75 percentage points.",
+      "refs": [
+        "log"
+      ],
+      "cue": "Show the raw counts. These are complete synthetic records, with no population interval estimated.",
+      "intent": "evidence"
+    },
+    "limits": {
+      "headline": "The record cannot explain the change",
+      "takeaway": "One gauge cannot identify a regional trend. Missing uploads tell us nothing directly about rainfall.",
+      "refs": [
+        "protocol"
+      ],
+      "cue": "Separate a change in recording from a change in weather."
+    },
+    "implication": {
+      "headline": "Check a second source",
+      "takeaway": "Compare the next reporting window at three gauges with an independent field log.",
+      "refs": [
+        "design"
+      ],
+      "cue": "Ask which discrepancies would trigger a field check."
+    }
+  }
+}

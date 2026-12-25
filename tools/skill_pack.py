@@ -14,7 +14,7 @@ EXTENSIONS = {".md", ".py", ".json", ".js", ".mjs", ".txt"}
 
 def folders():
     return {p.parent.name: p.parent for p in sorted(ROOT.glob("ppt-*/SKILL.md"))
-            if p.parent.name != "ppt-style-library"}
+            if p.parent.name not in {"ppt-style-library", "ppt-muse"}}
 
 
 def payload(folder):

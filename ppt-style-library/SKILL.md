@@ -9,6 +9,8 @@ description: >-
 
 [English overview](../README.en.md) · [Browse all 170 skills in English](../docs/skills.en.md) · [Editable English examples](../examples/en/README.md)
 
+整套演示的选型、时间预算与组合请优先使用 [ppt-muse 总控技能](../ppt-muse/)。单页或指定风格继续使用本索引。
+
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
 **PPT Muse — AI Presentation Design & Animation Studio**

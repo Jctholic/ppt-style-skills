@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT Muse"
+  short_description: "Plan a full presentation and select compatible slide effects."
+  default_prompt: "Use $ppt-muse to plan my presentation for the intended audience, assign time and select compatible slide skills."

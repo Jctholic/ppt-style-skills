@@ -8,6 +8,14 @@ PPT Muse is a collection of PowerPoint design guides, editable templates and scr
 
 **Try a deck in English.** Open a PPTX link below, download the file and start the slide show from slide 1. The three examples use native PowerPoint effects. You can edit them without running code.
 
+## Plan a complete presentation
+
+[Open the PPT Muse planner](./ppt-muse/) · [Compare five storyboards](./examples/muse/README.md) · [Download a six-slide talk](./examples/muse/color-talk.pptx)
+
+> Use $ppt-muse to plan a five-minute demo for dispatch leads. Follow one order from hold to release. Limit the deck to nine slides and give me a version for a room where I cannot click through the screen.
+
+The assistant turns your materials into a timed outline with source references, physical slide numbers and fallback layouts. Search covers 170 styles. Fifteen have explicit rules for automatic selection. The assembly pilot combines a generated fan opening with editable speaking slides.
+
 ## Three ways to use motion
 
 ### Run a product launch review

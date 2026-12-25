@@ -1,0 +1,75 @@
+{
+  "example": true,
+  "scenario": "saas-demo",
+  "language": "en",
+  "topic": "Resolve a delivery exception",
+  "audience": "Dispatch leads evaluating a shared operations inbox",
+  "goal": "Have a dispatcher run one test case and confirm the audit trail.",
+  "seconds": 300,
+  "max_slides": 9,
+  "motion_budget": 1,
+  "allow_morph": true,
+  "mode": "interactive",
+  "design": "Use a single anonymized order record, large labels and a stable overview. Keep account identifiers synthetic.",
+  "sources": {
+    "ticket": "Sandbox order D-42 with a missing loading-bay code.",
+    "screen": "Mock 16:9 JPEG specification with four aligned hotspots assumed for planning. No screenshot is distributed.",
+    "log": "Sample audit entry for D-42. Casey verified the bay and released the hold at 09:14.",
+    "trial": "Training workspace checklist. Use a dispatcher role and synthetic orders only."
+  },
+  "sections": {
+    "task": {
+      "headline": "Order D-42 is on hold",
+      "takeaway": "Dispatch needs to confirm a bay code before the driver can leave.",
+      "refs": [
+        "ticket"
+      ],
+      "cue": "Ask which record the dispatcher would open first."
+    },
+    "friction": {
+      "headline": "The note is in a different inbox",
+      "takeaway": "The order is on hold while the bay code sits in an unassigned message.",
+      "refs": [
+        "ticket"
+      ],
+      "cue": "Point to the order ID shared by both records."
+    },
+    "walkthrough": {
+      "headline": "Follow one order through four controls",
+      "takeaway": "Find D-42, claim the message, confirm the bay and release the hold.",
+      "refs": [
+        "screen",
+        "ticket"
+      ],
+      "cue": "Open each detail, return to the overview, then use Continue to show the audit entry.",
+      "intent": "inspect",
+      "facts": {
+        "items": [
+          "Order",
+          "Owner",
+          "Bay",
+          "Release"
+        ],
+        "images": 1,
+        "image_type": "jpeg-16:9",
+        "aligned": true
+      }
+    },
+    "proof": {
+      "headline": "Check the recorded change",
+      "takeaway": "The entry for D-42 shows Casey released the hold at 09:14 after confirming the bay.",
+      "refs": [
+        "log"
+      ],
+      "cue": "Ask the viewer to read back the owner and time."
+    },
+    "next": {
+      "headline": "Run a second case in the sandbox",
+      "takeaway": "Use the dispatcher role to resolve a synthetic order and locate its audit entry.",
+      "refs": [
+        "trial"
+      ],
+      "cue": "Hand control to the viewer."
+    }
+  }
+}
