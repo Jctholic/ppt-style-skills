@@ -9,6 +9,10 @@ description: >-
 
 用户指定风格时，按名称或调用名查找对应的 SKILL.md。未指定时，先确定页面用途，再结合图文数量和放映环境选择。若有多个合适的风格，推荐一到两种并简述理由。
 
+**PPT Muse — AI Presentation Design & Animation Studio**
+
+*Turn ordinary slides into extraordinary experiences.*
+
 共 170 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
 [封面（30）](#封面) · [目录（31）](#目录) · [内容展示（109）](#内容展示)

@@ -1,5 +1,9 @@
 # PPT 美化风格库
 
+**PPT Muse — AI Presentation Design & Animation Studio**
+
+*Turn ordinary slides into extraordinary experiences.*
+
 共 170 个风格 Skill，按主要用途归类。封面突出总标题，通常不放章节编号。目录包括总览和用大编号逐页引出章节的分章目录。图文讲解、互动与相册归入内容展示。点击名称可查看制作步骤。
 
 [封面（30）](#封面) · [目录（31）](#目录) · [内容展示（109）](#内容展示)
