@@ -26,3 +26,5 @@ description: Create or adapt a PowerPoint carousel of six editable picture faces
 更换照片后检查：六张图各有一次完整正面，顺序正确；右侧入场、左侧离场；后层没有跳到正面上方；完整一圈后停在首图。截图和文件结构验证不能替代桌面放映。
 
 参考：[豚胖胖的PPT · 3D 图片立体滚动展示](https://xhslink.com/o/8Was7I0rzZX)。示例图像为原创生成的古装场景。
+
+教程演示了六面图组的透视与归位。换成自己的系列图片时，请在六个正面位置分别检查主体是否完整。

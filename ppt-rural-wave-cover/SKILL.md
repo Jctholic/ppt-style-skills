@@ -39,3 +39,5 @@ python scripts/customize.py --photo landscape.jpg --content content.json --outpu
 - 确认照片是独立可替换的图片、自定义曲线与两个渐变丝带均为原生可编辑形状，文字无溢出或遮挡。核对照片与丝带交界没有白缝、两条曲线连续自然。原教程只有静态制作过程，无须强行添加动画。
 
 参考：豚胖胖的PPT P0019，https://xhslink.com/o/u52wQ2gn6k 。示例照片是原创生成的乡村风景，不指代真实拍摄地点。
+
+教程演示了双波带裁图与渐变叠放。介绍具体乡村时，请换成能核实拍摄地点的照片。

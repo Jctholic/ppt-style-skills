@@ -24,3 +24,5 @@ description: Create or adapt a four-part PowerPoint agenda with an off-edge quar
 `python3 scripts/check_template.py assets/orbit-roll-agenda.pptx` 检查模板的四个停点、三次平滑、每次逆时针 90° 与目录条上移。适配后另外放映检查：轮心不偏、编号与中线标题一致、相邻标题一起移动、无平滑时明确告知播放限制。
 
 动效参考：[豚胖胖的PPT · P0128](https://xhslink.com/o/7ItP4TMyI8E)。
+
+教程演示了编号沿轨道滚动的节奏。替换章节名后，请检查编号经过轨道两端时有没有遮住标题。

@@ -5,7 +5,11 @@ description: 制作或复用四段半屏图文罗盘式平滑切换 PPT；连续
 
 # 四城罗盘变形过渡
 
-参考：豚胖胖的 PPT，P0048，https://xhslink.com/o/1ceuSxSxHFB。模板为经用户确认的四页原生 PPTX，不是嵌入视频。优先复制 [assets/template.pptx](assets/template.pptx) 后换内容；示例照片授权见 [assets/PHOTO-CREDITS.md](assets/PHOTO-CREDITS.md)。
+参考：豚胖胖的 PPT，P0048，https://xhslink.com/o/1ceuSxSxHFB。模板为经用户确认的四页原生 PPTX，不是嵌入视频。优先复制 [assets/template.pptx](assets/template.pptx) 后换内容。
+
+## 配图来源
+
+分发时请一并保留[四张照片的署名表](assets/PHOTO-CREDITS.md)和幻灯片备注中的作者、原图链接、许可版本与裁切说明。北京照片采用 CC BY-SA 3.0，其余三张采用 CC BY-SA 4.0。替换其中任何一张时，请同步更新相应记录。
 
 ## 结构与动效
 

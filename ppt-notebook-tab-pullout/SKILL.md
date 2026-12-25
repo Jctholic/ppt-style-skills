@@ -5,9 +5,9 @@ description: Create a classroom or micro-lesson PowerPoint styled as an open rul
 
 # 记事本抽拉标签（P0065）
 
-Start from the exact approved [7-slide editable template](assets/template.pptx). [Reference: 豚胖胖的PPT P0065](https://xhslink.com/o/6zOkls2JoEm).
+Start from the [7-slide editable template](assets/template.pptx). [Reference: 豚胖胖的PPT P0065](https://xhslink.com/o/6zOkls2JoEm).
 
-The lavender cloth cover, ivory ruled pages, dark center binding rings and six distinct colored tab freeforms are native editable shapes. The sample uses an English classroom theme with fictional characters and short discussion questions. The essential effect is that each tab begins behind the paper, slides outward, then its corresponding note types on. Detail pages pull out the selected tab followed by an opposing entrance of the left picture/name and right explanatory text.
+The lavender cloth cover, ivory ruled pages, dark center binding rings and six distinct colored tab freeforms are native editable shapes. The six AI-generated woodland portraits accompany short English reading exercises. Each explorer has a tab, a brief story and a discussion question. The essential effect is that each tab begins behind the paper, slides outward, then its corresponding note types on. Detail pages pull out the selected tab followed by an opposing entrance of the left picture/name and right explanatory text.
 
 ## Customize
 
@@ -26,4 +26,4 @@ The lavender cloth cover, ivory ruled pages, dark center binding rings and six d
 - After each movement, the corresponding editable note appears letter-by-letter (0.02 s per character). Use a single slideshow main sequence with automatic offsets, not six simultaneous entrances or video. Start the next tab only after the preceding letter sequence has had time to finish.
 - Detail pages keep the other five tabs tucked. The selected tab moves first; then its left portrait/name group and right text group enter in opposite horizontal directions simultaneously, with native entrance animation. No page bitmap flattening or static snapshots as the only effect.
 - Preserve existing shape IDs and timing targets during replacement. To test static endpoint layout, move a copy of the tab groups to their final positions; do not replace the real animated file with the static copy.
-- In WPS/PowerPoint Slide Show, verify starting state, each of the six sequential reveals, final completeness, then a detail page. Structural XML and LibreOffice import recognized six motion paths and six by-letter iterations in the sample; actual WPS playback was not independently tested. The user accepted the delivered PPT.
+- In WPS/PowerPoint Slide Show, verify starting state, each of the six sequential reveals, final completeness, then a detail page. The overview uses six motion paths and six by-letter iterations. Verify playback in your target application.

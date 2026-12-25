@@ -1,0 +1,85 @@
+{
+  "example": true,
+  "scenario": "executive",
+  "language": "en",
+  "topic": "Approve one more service shift?",
+  "audience": "Regional operations committee",
+  "goal": "Decide whether to fund a four-week evening shift pilot.",
+  "seconds": 360,
+  "max_slides": 6,
+  "motion_budget": 1,
+  "allow_morph": true,
+  "mode": "linear",
+  "design": "Use restrained navy and teal. Label each axis in CNY 10,000 and show the decision on the first slide.",
+  "sources": {
+    "request": "Illustrative proposal. One region, four weeks, CNY 30,000 cost ceiling.",
+    "finance": "Fictional quarterly revenue ledger in CNY 10,000. 2024 and 2025, same regional scope.",
+    "queue": "Synthetic queue review. Evening tickets increased from 90 to 120 in comparable weeks.",
+    "owner": "Draft pilot plan. Operations lead Lin to review unresolved tickets on 30 June."
+  },
+  "sections": {
+    "decision": {
+      "headline": "Approve a four-week pilot",
+      "takeaway": "Test one evening shift in the region with a CNY 30,000 cost ceiling.",
+      "refs": [
+        "request"
+      ],
+      "cue": "Ask for a decision on the pilot only."
+    },
+    "performance": {
+      "headline": "Annual revenue rose by 10%",
+      "takeaway": "Revenue increased from CNY 10 million in 2024 to CNY 11 million in 2025.",
+      "refs": [
+        "finance"
+      ],
+      "cue": "Compare the quarterly bars. Keep the scale and currency visible.",
+      "intent": "quarters",
+      "facts": {
+        "unit": "CNY_10k",
+        "metric": "revenue",
+        "series": {
+          "previous_year": 2024,
+          "current_year": 2025,
+          "previous": [
+            200,
+            240,
+            260,
+            300
+          ],
+          "current": [
+            220,
+            250,
+            280,
+            350
+          ]
+        }
+      }
+    },
+    "drivers": {
+      "headline": "Thirty more evening tickets",
+      "takeaway": "The queue rose from 90 to 120 in comparable weeks. The cause remains open.",
+      "refs": [
+        "queue"
+      ],
+      "cue": "Ask whether arrival time or handling time has changed.",
+      "intent": "compare"
+    },
+    "options": {
+      "headline": "Compare the pilot with current staffing",
+      "takeaway": "Keeping current hours adds no shift cost. The pilot caps new spend but may leave demand unchanged.",
+      "refs": [
+        "request"
+      ],
+      "cue": "Keep cost, risk and measurement period side by side.",
+      "intent": "compare"
+    },
+    "owner": {
+      "headline": "Lin reports on 30 June",
+      "takeaway": "Review unresolved evening tickets and total shift cost before deciding whether to extend.",
+      "refs": [
+        "owner"
+      ],
+      "cue": "Record the decision and review date."
+    }
+  }
+}

@@ -73,8 +73,8 @@ def main():
             notes=E.fromstring(fs[key])
             for t in notes.iter('{*}t'):
                 if t.text:
-                    t.text=t.text.replace('图片为虚构动物团队示意。','原模板配图为虚构动物团队，当前合照已替换。')
-                    t.text=t.text.replace('示例角色及职责均为虚构，资料可编辑。','人物资料已按本次输入更新。')
+                    t.text=t.text.replace('模板合照由 AI 生成，展示虚构的森林考察队。','原模板配图为虚构动物团队，当前合照已替换。')
+                    t.text=t.text.replace('角色与故事均为虚构。','人物资料已按本次输入更新。')
             fs[key]=E.tostring(notes,encoding='UTF-8',standalone=True,xml_declaration=True)
     args.output.parent.mkdir(parents=True,exist_ok=True)
     with ZipFile(args.output,'w',ZIP_DEFLATED) as z:

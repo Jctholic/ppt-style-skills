@@ -7,6 +7,9 @@ description: Create a lightweight dynamic four-part PowerPoint agenda using five
 
 Use the exact accepted [editable four-slide template](assets/template.pptx). [Reference: 豚胖胖的PPT P0052](https://xhslink.com/o/6RM31EsBopE). Slides 1–2 demonstrate purple; slides 3–4 demonstrate blue. Each pair has a brief automatic off-canvas start followed by an editable expanded agenda. Keep a single pair when using the design inside another deck.
 
+The linked tutorial illustrates the circle positions and entrance timing. For a new deck, verify the label positions in both color variants.
+
+
 ## Customize
 
 Use the actual four section names; avoid generic business labels unless appropriate. Edit both start and end states consistently. To batch-change titles and optionally colors, use `python scripts/replace_agenda.py config.json new.pptx` (Python and lxml).

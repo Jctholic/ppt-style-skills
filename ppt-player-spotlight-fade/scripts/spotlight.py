@@ -87,7 +87,13 @@ def replace(z, slot, photo, out):
     imgs = {media(slot, True):png(base),media(slot, False):png(dim)}
     with ZipFile(out, 'x', ZIP_DEFLATED) as dst:
         for nm in z.namelist():
-            dst.writestr(nm, imgs[nm] if nm in imgs else z.read(nm))
+            content = imgs[nm] if nm in imgs else z.read(nm)
+            if nm.startswith('ppt/notesSlides/notesSlide'):
+                content = content.replace(
+                    '模板球员和无队徽的青金色球衣由 AI 生成。'.encode(),
+                    '原模板的球员由 AI 生成。已替换部分或全部人像，请补充新图来源。'.encode())
+                content = content.replace('当前只点亮一名虚构球员'.encode(), '当前只点亮一名球员'.encode())
+            dst.writestr(nm, content)
     with ZipFile(out) as done:
         check(done)
 

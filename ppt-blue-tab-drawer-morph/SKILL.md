@@ -22,3 +22,5 @@ description: Create or adapt a five-chapter PowerPoint agenda where overlapping 
 可用 `python3 scripts/check_template.py assets/blue-tab-drawer-agenda.pptx` 核对每次只有一个抽页位置变化、五个组的标识跨页稳定。实际播放另检查封面标题被遮住、正文与侧签同步移动、已打开的侧签始终保留。
 
 动效参考：[豚胖胖的PPT · P0124](https://xhslink.com/o/A5C8uW2Eh8e)。
+
+教程演示了渐变标签的抽拉与换位。换章节名后，请检查收起和抽出两种状态下的文字宽度。

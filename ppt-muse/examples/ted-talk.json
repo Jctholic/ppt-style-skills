@@ -1,0 +1,62 @@
+{
+  "example": true,
+  "scenario": "ted-talk",
+  "language": "en",
+  "topic": "When color needs a name",
+  "audience": "A mixed audience of designers and community organizers",
+  "goal": "Encourage every speaker to label a color-coded choice before presenting it.",
+  "seconds": 300,
+  "max_slides": 6,
+  "motion_budget": 1,
+  "allow_morph": true,
+  "mode": "linear",
+  "design": "Deep plum background, ivory type and a warm fan of violet, coral and gold. Keep the question visible.",
+  "sources": {
+    "exercise": "Original workshop exercise. The color fan uses native geometry and no external artwork.",
+    "revision": "Proposed revision of two imaginary event badges."
+  },
+  "sections": {
+    "opening": {
+      "headline": "Gold or violet?",
+      "takeaway": "Pick a color for a first-time guest.",
+      "refs": [
+        "exercise"
+      ],
+      "cue": "Ask people to choose silently. Click once to open the fan and let them reconsider.",
+      "intent": "fan"
+    },
+    "tension": {
+      "headline": "Two guests, two guesses",
+      "takeaway": "One guest chooses gold. Another picks violet. The host has given neither of them a key.",
+      "refs": [
+        "exercise"
+      ],
+      "cue": "Invite two different readings. These guests are imagined."
+    },
+    "idea": {
+      "headline": "Give the color a job",
+      "takeaway": "Write the action beside the color so a new guest can decide where to go.",
+      "refs": [
+        "revision"
+      ],
+      "cue": "Read the action aloud before naming its color."
+    },
+    "demonstration": {
+      "headline": "Try it without gold",
+      "takeaway": "The words “Check in” still give directions when the gold lettering turns white.",
+      "refs": [
+        "revision"
+      ],
+      "cue": "Advance from gold to white and ask the room to read the instruction."
+    },
+    "return": {
+      "headline": "What will you label next?",
+      "takeaway": "Before your next event, add one plain instruction to a color-coded choice.",
+      "refs": [
+        "exercise",
+        "revision"
+      ],
+      "cue": "Return to the first question and take one example from the room."
+    }
+  }
+}

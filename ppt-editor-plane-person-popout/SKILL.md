@@ -7,6 +7,10 @@ description: Recreate the editable native Morph effect of a person rising out of
 
 参考：[领导从 PPT 里面立起来了](https://xhslink.com/o/2EbEZCvvAZa)（感觉鹿 PPT）。适合人物介绍、主题汇报和课堂角色出场。
 
+## 配图来源
+
+模板备注将人物与田野标为 AI 生成素材。编辑器界面由脚本模拟，工具栏和缩略图只用于演示透视效果。
+
 ## 关键状态
 
 16:9（1280×720）。两页、一次点击完成：
@@ -17,7 +21,7 @@ description: Recreate the editable native Morph effect of a person rising out of
 
 ## 复用模板
 
-`assets/template.pptx` 为用户确认版的轻量化模板。示例人物、场景是 AI 生成的虚构素材，编辑器为模拟界面；不代表任何真实领导或机构。
+`assets/template.pptx` 为用户确认版的轻量化模板。示例人物与机构均为虚构。
 
 ```bash
 pip install pillow numpy lxml

@@ -7,6 +7,9 @@ description: Create a native Morph PPT laptop-screen pop-out effect, with a stat
 
 参考：[PPT 裸眼3D狮子如何突破屏幕束缚](https://xhslink.com/o/9g2tN9tdqk6)（豚胖胖的PPT）。适用于动物、人物、产品出屏展示；不是实际 3D 摄影或视频。
 
+教程演示了主体与屏幕边框的前后关系。模板备注将狮子和草原标为 AI 生成插图。
+
+
 ## 关键机制
 
 两页 16:9（1280×720 为布局基准），相同笔记本、屏幕背景及大面积浅淡环境底图保持不动。

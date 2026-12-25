@@ -1,0 +1,16 @@
+{
+  "fan": {
+    "title": ["Gold or", "violet?"],
+    "kicker": "THE WELCOME DESK",
+    "subtitle": "Pick a color for a first-time guest.",
+    "leaves": 13, "spread_deg": 162, "duration_ms": 1450,
+    "background": "211631", "foreground": "FFF5E7",
+    "palette": ["9856E5","DE457E","F66247","FF9A34","FFE280"]
+  },
+  "illustrations": {
+    "tension": {"words":["GOLD","VIOLET"], "colors":["FFE280","C2A0FF"]},
+    "idea": {"words":["CHECK IN"], "colors":["FFE280"]},
+    "demonstration": {"words":["CHECK IN"], "colors":["FFF5E7"]},
+    "return": {"words":["START HERE"], "colors":["FFE280"]}
+  }
+}

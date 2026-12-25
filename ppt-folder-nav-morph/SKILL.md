@@ -7,7 +7,10 @@ description: 制作类似文件夹的固定白色框架和蓝色动态导航栏 
 
 优先复用 [assets/template.pptx](assets/template.pptx)，其中是已确认的 16:9、5 页流畅版（空框架起始页 + 四个章节状态）。文字、数据示例图形、鱼骨图、时间轴均由原生可编辑对象组成。数据为版式示例，不是实际业务统计。
 
-参考视频：[PPT 动态导航栏](https://xhslink.com/o/3r4PCejii8L)。
+参考视频：[豚胖胖的 PPT 动态导航栏](https://xhslink.com/o/3r4PCejii8L)。
+
+教程演示了文件夹标签和正文的切换方向。新标题要在高亮和未选中两种状态下都能完整显示。
+
 
 ## 构图
 

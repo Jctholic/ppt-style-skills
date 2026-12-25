@@ -5,7 +5,11 @@ description: 制作复古电视照片轮播动画 PPT，用带旋钮的黄色电
 
 # 六一儿童节 · 复古电视照片轮播
 
-参考豚胖胖的PPT P0044，https://xhslink.com/o/3YvoIvvjVzT。优先使用已通过用户放映确认的 [assets/template.pptx](assets/template.pptx)。示意照片为生成的虚构人物，边缘插画为透明 PNG，标题正文、复古电视及照片均为独立可编辑对象。示例使用嵌入的 Ma Shan Zheng 字体，授权见 [FONT-LICENSE](assets/FONT-LICENSE.txt)。
+参考豚胖胖的PPT P0044，https://xhslink.com/o/3YvoIvvjVzT。优先使用已通过用户放映确认的 [assets/template.pptx](assets/template.pptx)。边缘插画为透明 PNG，标题正文、复古电视及照片均为独立可编辑对象。示例使用嵌入的 Ma Shan Zheng 字体，授权见 [FONT-LICENSE](assets/FONT-LICENSE.txt)。
+
+## 配图来源
+
+模板说明和备注均将五张儿童活动图标为生成的虚构场景。若改用真实儿童照片，请先核对公开展示和分发范围，并更新备注。
 
 ## 布局与动画
 

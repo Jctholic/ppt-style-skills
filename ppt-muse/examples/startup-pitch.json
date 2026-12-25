@@ -1,0 +1,100 @@
+{
+  "example": true,
+  "scenario": "startup-pitch",
+  "language": "en",
+  "topic": "A second life for field sensors",
+  "audience": "Seed investors in agricultural hardware",
+  "goal": "Secure a diligence meeting about a paid repair trial at two farms.",
+  "seconds": 420,
+  "max_slides": 13,
+  "motion_budget": 2,
+  "allow_morph": true,
+  "mode": "linear",
+  "design": "Off-white background, graphite diagrams and a single green accent. Use the same part numbers throughout.",
+  "sources": {
+    "visit": "Illustrative farm visit log, April. Four trial sites, 18 swaps, 11 returned units with a single damaged part.",
+    "kit": "Concept kit list. Three proposed transparent product images, one per module.",
+    "trial": "Simulated 30-day return log and trial pricing, April. Six trial kits installed, four serviced on site and two returned. Proposed seasonal fee USD 120 including a return label.",
+    "staff": "Four fictional roles and planned cutout portraits. Obtain approved headshots before production.",
+    "ask": "Draft pilot scope for discussion, two sites over eight weeks."
+  },
+  "sections": {
+    "thesis": {
+      "headline": "Keep a working sensor in the field",
+      "takeaway": "A grower can swap one failed module while the rest of the sensor stays installed.",
+      "refs": [
+        "kit"
+      ],
+      "cue": "Show the sensor in use before introducing the kit."
+    },
+    "problem": {
+      "headline": "Eleven returns had one damaged part",
+      "takeaway": "Four trial sites shipped back 18 whole units in April. Eleven had damage to a single part.",
+      "refs": [
+        "visit"
+      ],
+      "cue": "Show 11 of 18 as a count. Avoid generalizing beyond the trial.",
+      "intent": "evidence"
+    },
+    "solution": {
+      "headline": "Three parts can be replaced on site",
+      "takeaway": "The grower checks the seal, power pack and probe in that order.",
+      "refs": [
+        "kit"
+      ],
+      "cue": "Expand the seal first. Keep each part in its original column.",
+      "intent": "products",
+      "facts": {
+        "items": [
+          "Seal",
+          "Power pack",
+          "Probe"
+        ],
+        "cutouts": 3
+      }
+    },
+    "evidence": {
+      "headline": "Four of six kits stayed on site",
+      "takeaway": "During the 30-day trial, crews serviced four of the six installations without shipping a unit.",
+      "refs": [
+        "trial"
+      ],
+      "cue": "Clarify that the remaining two were returned. Do not infer savings.",
+      "intent": "evidence"
+    },
+    "model": {
+      "headline": "A farm pays for a season of support",
+      "takeaway": "Test a seasonal fee of USD 120 per kit, including a return label.",
+      "refs": [
+        "trial"
+      ],
+      "cue": "Describe this as a proposed price."
+    },
+    "team": {
+      "headline": "Who handles a failed repair?",
+      "takeaway": "Mina owns field support, Luis hardware, Jo supply and Amira the grower relationship.",
+      "refs": [
+        "staff"
+      ],
+      "cue": "Introduce each handoff and identify the escalation owner.",
+      "intent": "team",
+      "facts": {
+        "items": [
+          "Mina",
+          "Luis",
+          "Jo",
+          "Amira"
+        ],
+        "portraits": 4
+      }
+    },
+    "ask": {
+      "headline": "Review a paid two-farm trial",
+      "takeaway": "Meet next week to review the eight-week protocol and the proportion of repairs completed in the field.",
+      "refs": [
+        "ask"
+      ],
+      "cue": "Ask who should join the diligence call."
+    }
+  }
+}

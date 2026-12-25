@@ -102,7 +102,8 @@ def customize(src, out, config, base):
             if k.startswith('ppt/notesSlides/notesSlide') and k.endswith('.xml'):
                 note=E.fromstring(files[k])
                 for t in xp(note,'//a:t'):
-                    if t.text and 'AI' in t.text:t.text='原模板素材说明：'+t.text
+                    if t.text and t.text.startswith('模板中的森林考察队'):
+                        t.text='已替换部分或全部角色素材，请按实际图源更新署名。'
                 files[k]=E.tostring(note,encoding='UTF-8',xml_declaration=True,standalone=True)
     with ZipFile(out,'x',ZIP_DEFLATED) as z:
         for n,b in files.items(): z.writestr(n,b)

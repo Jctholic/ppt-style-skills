@@ -1,0 +1,16 @@
+{
+  "skill": "ppt-folding-fan-morph",
+  "reference": "Tun Pang Pang (豚胖胖的 PPT), P0146, https://xhslink.com/o/4ww7O1HLZDg. Reference for the folding effect. The tutorial is excluded.",
+  "implementation": "Generate native geometry, one common pivot and two matched slide states from JSON. No existing deck or artwork is loaded by the two color presets.",
+  "contributions": "The maintainer proposed a reusable fan with configurable leaves, angle, color, image and duration. AI assisted with code, layout, example copy, documentation and tests. Record further human revisions in version control.",
+  "tests": "python3 -B -m unittest discover -s tests -v. Geometric checks, synthetic image input with Pillow, negative cases and package structure. Desktop playback has not been verified.",
+  "rights_review": "No commercial clearance or copyright ownership determination. Review the intended distribution and any user-supplied media separately.",
+  "include": [
+    "SKILL.md",
+    "references/parameters.en.md",
+    "presets/afterglow.json",
+    "presets/tide.json",
+    "scripts/fan.py",
+    "tests/test_fan.py"
+  ]
+}

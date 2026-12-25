@@ -28,3 +28,5 @@ python3 scripts/chevron_layers.py check 成品.pptx
 验收时检查双手和球边没有草地晕边、三张独立图片没有挪位或变形、文字投影清楚，再核对原生运动组和动画参数。若只有文件结构检查或 LibreOffice 导入，不要声称已在 WPS 或 PowerPoint 放映实测。交付 PPTX；预览图按需另附。
 
 版式参考：豚胖胖的PPT《PPT人物图片不够宽？V型来救场》，[小红书](https://xhslink.com/o/65cm7JhVQOd)。
+
+教程演示了V 型裁切和人物破框的层次。换人像时，请从同一幅获授权的运动场景制作窗口、人物和道具三层。

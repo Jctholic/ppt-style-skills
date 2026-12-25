@@ -104,7 +104,7 @@ def main():
         if key.startswith("ppt/notesSlides/notesSlide") and key.endswith(".xml"):
             notes=ET.fromstring(files[key])
             for t in notes.iter("{*}t"):
-                if t.text=='原创示意插画与人物素材。' and (args.poster or args.portraits):
+                if t.text=='模板中的森林海报与四位考察队员由 AI 生成。' and (args.poster or args.portraits):
                     t.text='原模板为示意插画，部分或全部素材已替换。'
             files[key]=ET.tostring(notes,encoding="UTF-8",xml_declaration=True,standalone=True)
     args.output.parent.mkdir(parents=True,exist_ok=True)

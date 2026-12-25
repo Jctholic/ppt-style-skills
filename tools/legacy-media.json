@@ -1,0 +1,28 @@
+{
+  "commit": "4a141400224647fa35ec297a1c917e074b615f53",
+  "templates": {
+    "ppt-counter-slide-timeline/assets/template.pptx": {
+      "ppt/media/image.png": "af07f4b2de3e55eef81f1a71009076f5a89c4915ae3facaed8f1564755b3cb1d",
+      "ppt/media/image2.png": "15ccbc22c25d3e9744377cc8131b301165b3dce29e8ef93927807c6f2eec429f",
+      "ppt/media/image3.png": "f30213379a62236b4d21362904b5b6ac42088460a93b7f59fc96253753941ca9",
+      "ppt/media/image4.png": "eef71f2de863a38e9dfb2963fd2f652c499dac916d3371a0283511e42a1c37ab",
+      "ppt/media/image5.png": "5d7444d75e03ded196a89e9633d5cd5559f718e2675cfd2179e2565983a67f3c"
+    },
+    "ppt-search-bar-line-reveal/assets/template.pptx": {
+      "ppt/media/image.png": "f3e6e4e871237134666103cf597a1a3399b91f2a62ce36d2025fe3746a39d451",
+      "ppt/media/image2.png": "55ed06a746e72a4115ccec478c853cbdebf0d911fe30a3f9014ac80ebb9caadd",
+      "ppt/media/image3.png": "9f443e0531ae96a4cc849ddee7c7a97fc8b18cf12fa83ce54a68818a83260ac9",
+      "ppt/media/image4.png": "b246638a2707006c88d3b8350876074e7a1ced0554ba7b6fbe715f517d9e303e"
+    },
+    "ppt-blue-orange-slide-agenda/assets/template.pptx": {
+      "ppt/media/image.png": "ab2e3a2c792a2e9823c025def2e6eeab48e59b5c57a293288048174de78845df"
+    },
+    "ppt-lantern-pop-agenda/assets/template.pptx": {
+      "ppt/media/image.png": "92cfbde9cb81362e371b20a76cac12065a20631bf19c70d94726855fccd48da7",
+      "ppt/media/image2.png": "ff2014b29ee36058447f292da9b9e867eea2dc875a088c883644892302bf54b2"
+    },
+    "ppt-moonbridge-agenda/assets/template.pptx": {
+      "ppt/media/image.png": "b7616af8719d0e936d0a9b16ff97c68b86c0f76f59600ca6fe94d9896bb806c1"
+    }
+  }
+}

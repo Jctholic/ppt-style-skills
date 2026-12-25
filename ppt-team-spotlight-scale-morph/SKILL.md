@@ -7,6 +7,9 @@ description: Make a four-member team introduction PPT with fixed soft window-lig
 
 参考：[PPT 团队人物介绍超酷排版](https://xhslink.com/o/Ra6GL0Y9nM)（感觉鹿PPT）。适合项目团队、教师团体、人物阵容、公司管理人员介绍。
 
+教程演示了放大、聚光与灰度切换的配合。模板中的四位成员为 AI 生成的虚构人物，示例简历仅供排版使用。
+
+
 ## 关键版式与动效
 
 16:9，布局基准 1280×720。背景使用干净的浅银灰窗影，自始至终固定。四张透明半身肖像横向排列，底部齐平 (y=720)，中心约 x=166、457、795、1107，四位成员均保持在画面内。

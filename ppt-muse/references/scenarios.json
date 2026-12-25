@@ -1,0 +1,55 @@
+{
+  "startup-pitch": {
+    "name": "Startup Pitch Deck", "zh": "创业融资路演", "audience_type": "decision",
+    "sections": [
+      ["thesis", 10, "What changes for a specific customer?", "哪一类客户会得到什么改变？"],
+      ["problem", 15, "What does the current workaround cost?", "现有做法的具体代价是什么？"],
+      ["solution", 21, "Show one customer task from start to finish.", "用一个真实任务展示解决方案。"],
+      ["evidence", 24, "What have customers actually done? Give dates and denominators.", "客户实际做了什么？补充时间范围和分母。"],
+      ["model", 12, "Who pays, for what and how often?", "谁为什么付费，付费周期如何？"],
+      ["team", 9, "Which team capability reduces the biggest risk?", "团队的哪项能力能降低关键风险？"],
+      ["ask", 9, "Connect the ask to a measurable next milestone.", "把所需支持和可衡量的里程碑联系起来。"]
+    ]
+  },
+  "saas-demo": {
+    "name": "SaaS Product Demo", "zh": "软件产品演示", "audience_type": "practitioner",
+    "sections": [
+      ["task", 12, "What is the user trying to finish?", "用户想完成什么任务？"],
+      ["friction", 13, "Where does the current process stall?", "现有流程卡在哪里？"],
+      ["walkthrough", 40, "Follow one input through the product to its output.", "跟随一条输入走到输出，标清演示步骤。"],
+      ["proof", 20, "What can the user verify on the result screen?", "用户能从结果页核对什么？"],
+      ["next", 15, "What should the viewer try and what access is needed?", "下一步试用什么？需要哪些权限？"]
+    ]
+  },
+  "ted-talk": {
+    "name": "TED-style Talk", "zh": "观点型公众演讲", "audience_type": "general",
+    "sections": [
+      ["opening", 17, "Start with an observed moment or a concrete question.", "从可观察的瞬间或具体问题开场。"],
+      ["tension", 19, "Which familiar assumption does the scene challenge?", "这个场景挑战了哪种常见看法？"],
+      ["idea", 22, "State one idea in plain language.", "用通俗的话说明一个核心观点。"],
+      ["demonstration", 27, "Let the audience test that idea against an example.", "让听众用一个例子检验观点。"],
+      ["return", 15, "Return to the opening and offer one action.", "回应开场，给出一项行动。"]
+    ]
+  },
+  "academic": {
+    "name": "Academic Presentation", "zh": "学术报告", "audience_type": "expert",
+    "sections": [
+      ["question", 12, "What question remains unanswered?", "研究要回答哪个具体问题？"],
+      ["context", 13, "Which prior work or observation motivates it?", "哪项前人研究或观察引出了问题？"],
+      ["methods", 21, "Define the sample, method and comparison.", "给出样本、方法与对照条件。"],
+      ["results", 27, "Report the estimate, unit, uncertainty and figure source.", "呈现结果、单位、不确定性与图表出处。"],
+      ["limits", 15, "Where does the inference stop?", "结论受哪些条件限制？"],
+      ["implication", 12, "What follows, and what is the next test?", "结论意味着什么？下一步怎样验证？"]
+    ]
+  },
+  "executive": {
+    "name": "Executive Report", "zh": "管理层汇报", "audience_type": "decision",
+    "sections": [
+      ["decision", 17, "What decision is needed today?", "本次会议要作出什么决定？"],
+      ["performance", 26, "Compare actuals with a relevant baseline and state the units.", "用同口径基线比较结果，并注明单位。"],
+      ["drivers", 18, "Separate observed changes from explanations.", "哪些变化已经观察到，哪些解释仍需验证？"],
+      ["options", 21, "Compare options, costs and risks on the same basis.", "用同一标准比较选项、成本和风险。"],
+      ["owner", 18, "Name an owner, deadline and follow-up measure.", "落实责任人、截止日期和复查指标。"]
+    ]
+  }
+}
