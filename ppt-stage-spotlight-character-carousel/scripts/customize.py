@@ -52,8 +52,8 @@ def main():
    for t in note.xpath('.//a:t',namespaces=N):
     if t.text and t.text.startswith('本页当前角色：') and 'name' in members[i]:
      t.text='本页当前角色：'+members[i]['name']
-    if media and t.text and 'AI 生成示意图' in t.text:
-     t.text='原模板说明：'+t.text+' 请另行核对替换素材的授权。'
+    if media and t.text and t.text.startswith('模板中的六位森林考察队员'):
+     t.text='已替换部分或全部角色素材，请按实际图源更新署名。'
    files[nk]=E.tostring(note,encoding='UTF-8',xml_declaration=True,standalone=True)
  a.output.parent.mkdir(parents=True,exist_ok=True)
  with ZipFile(a.output,'x',ZIP_DEFLATED) as z:

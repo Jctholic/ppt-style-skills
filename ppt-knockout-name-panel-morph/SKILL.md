@@ -7,6 +7,9 @@ description: Create editable character or personal profile slides with a fixed f
 
 适合角色、运动员、团队成员和嘉宾的单人亮相。灵感：P0012（豚胖胖的 PPT，https://xhslink.com/o/3dNw9IbVAE8）。公开示例是原创虚构运动员，不包含游戏官方图片。
 
+教程演示了姓名镂空和面板抽拉。真实人物的姓名、肖像和简介请按同一份经确认的资料替换。
+
+
 ## 视觉与动效
 
 - 16:9（坐标以 1280 × 720 为基准），底层固定一张清晰全幅人物照。脸部宜位于左侧 42–514 区间，确保面板打开时通过姓名看到人物，而非空白背景。

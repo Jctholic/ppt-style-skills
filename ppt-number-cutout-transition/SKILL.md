@@ -13,3 +13,7 @@ description: 制作可编辑的照片镂空大数字 PPT 章节页。适合目�
 - 标题摆在左侧暗部，保留可编辑文本框。放映进入本页即播放：大数字先从左飞入（0.48 秒），0.38 秒时中文标题和英文副题同时从左飞入（各 0.44 秒）。满版底图和黑色渐变不动；这是页内入场，不需要额外的平滑切换。
 - 模板可用 `python scripts/number_cutout.py replace template.pptx result.pptx --slide 2 --photo photo.jpg` 换图。它一次换掉数字和底图共用的媒体，保留图形、文字与动效。先裁构图再换图，具体见 [制作与验收](references/build-and-qa.md)。
 - 用 `python scripts/number_cutout.py check result.pptx` 检查原生结构，再渲染逐页核对终帧套合和文字，并在目标 PowerPoint 或 WPS 从头放映，核对数字先动、双语标题随后入场。静态预览和导入检查不能代替实播。
+
+## 配图来源
+
+仓库作者使用 AI 生成了数字窗口和背景中的概念图。版式参考[豚胖胖的 PPT，P0144](https://xhslink.com/o/uJb6KcEjIV)。

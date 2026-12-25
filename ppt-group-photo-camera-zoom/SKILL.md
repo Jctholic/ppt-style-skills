@@ -5,9 +5,9 @@ description: Create a cinematic editable PowerPoint team or character introducti
 
 # 一张合照的镜头缩放人物介绍（P0070）
 
-Use the exact approved [six-slide PPTX template](assets/template.pptx). [Reference video: 豚胖胖的PPT P0070](https://xhslink.com/o/53VpysWIMWM).
+Use the editable [six-slide PPTX template](assets/template.pptx). [Reference video: 豚胖胖的PPT P0070](https://xhslink.com/o/53VpysWIMWM).
 
-Start with the complete 16:9 photograph. Each click smoothly enlarges and moves the same photograph to the next person. A white four-corner viewfinder highlights that person's upper body, while a translucent chamfered profile card travels to a clear part of the slide. Text remains editable. The template contains fictional animal characters and demonstration descriptions.
+Start with the complete 16:9 photograph. Each click smoothly enlarges and moves the same photograph to the next person. A white four-corner viewfinder highlights that person's upper body, while a translucent chamfered profile card travels to a clear part of the slide. Text remains editable. The AI-generated group portrait shows five fictional woodland explorers. The camera follows the red panda, kingfisher, koala, hedgehog and otter, in that order.
 
 ## Reuse with one new photo
 
@@ -31,4 +31,4 @@ Run `python scripts/replace_people.py group.jpg people.json new.pptx` (requires 
 - The same editable four-corner bracket and translucent six-sided card travel between focus states. Preserve identity on each slide. New profile text uses distinct per-person names, allowing it to change while background/marks/card move.
 - The card is native white fill at 85% opacity; place it to the side of the selected body. Use restrained type and color that remain legible over the photo.
 - Native Morph by object, 850 ms, advance on click; fallback fade in viewers without Morph. No embedded video or frame-by-frame bitmap duplication.
-- Test overview → focus, each neighboring camera movement, and the last hold in the target app. Confirm the correct face remains inside the four-corner frame, the photo pans instead of flashing, and the card doesn't cover the face. Static renders and structural checks do not prove WPS playback. The supplied example was accepted by the requester; do not assert independent WPS testing unless done.
+- Test overview → focus, each neighboring camera movement, and the last hold in the target app. Confirm the correct face remains inside the four-corner frame, the photo pans instead of flashing, and the card doesn't cover the face. Static renders and structural checks do not prove WPS playback. Report WPS playback only after testing it.

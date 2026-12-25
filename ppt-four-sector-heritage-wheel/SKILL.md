@@ -46,3 +46,5 @@ python scripts/customize.py --photos opera.jpg embroidery.jpg painting.jpg lante
 - 加载后检查五页，确认底部活动图为正向且清晰、侧边无漏缝、标题与说明不遮挡。只保存四个共享照片媒体，避免逐帧多页模拟。放映测试尤其检查 WPS 中旋转方向和流畅度；不要将静态渲染当成 WPS 实测。
 
 参考：豚胖胖的PPT P0015（https://xhslink.com/o/CsSzYdeJ8O）。确认版使用原创生成的非遗视觉示例，不指代实际馆藏或特定表演。文化介绍可参考中国非物质文化遗产网 https://www.ihchina.cn/project_details/29448 。
+
+教程演示了四分圆环的旋转和图像朝向。介绍具体传承项目时，请另注明图片所示的地点和活动。

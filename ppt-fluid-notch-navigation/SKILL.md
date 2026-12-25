@@ -7,6 +7,10 @@ description: Create a clickable five-section PowerPoint navigation with a blue f
 
 Use the exact approved five-slide, 16:9 editable [template](assets/template.pptx). Reference: [豚胖胖的PPT · P0072](https://xhslink.com/o/AuHRdiHUMaj). In slideshow, each of the five PART tabs is clickable from every slide. Selecting a tab slides the concave slot to its row over 0.5 s and reveals that page's content.
 
+## Image sources
+
+The repository author used AI to generate both embedded illustrations. The label script only updates text.
+
 ## Adapt the template
 
 1. Open a copy of the template. Preserve the five slide order and the left-side moving field, icons, label objects and transparent hyperlink rectangles. Replace the right-side title, text, images and diagrams with the actual content; the examples are fictional demonstration data, not source facts.

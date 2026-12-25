@@ -5,7 +5,11 @@ description: 制作四栏渐变卡片逐张向上抽拉的原生平滑切换 PPT
 
 # 四色卡片抽拉 · 珍稀鸟类
 
-参考豚胖胖的PPT P0046（https://xhslink.com/o/3yN7NSqGccU）。直接复制用户已确认的 [assets/template.pptx](assets/template.pptx) 是最可靠的起点。示例照片和鸟类透明插图为生成素材，属视觉示意而非科学鉴定图；原教程的 3D 鸟模型替换为可编辑的二维透明 PNG。
+参考豚胖胖的PPT P0046（https://xhslink.com/o/3yN7NSqGccU）。直接复制用户已确认的 [assets/template.pptx](assets/template.pptx) 是最可靠的起点。模板用可编辑的二维透明 PNG 展示鸟类。
+
+## 配图来源
+
+模板内含一张背景和四幅透明鸟类插画。原说明将这些图像标为生成素材，课堂讲解物种特征时请另查可靠的鉴定资料。
 
 ## 结构与关键运动
 

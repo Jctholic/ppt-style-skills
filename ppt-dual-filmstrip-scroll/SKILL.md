@@ -5,7 +5,11 @@ description: 复用或制作双排横向胶片滚动相册动画 PPT，上下各
 
 # 共度时光 · 双向胶片滚动
 
-参考：豚胖胖的PPT P0047，https://xhslink.com/o/6jkqhTmZxJB。优先复制 [assets/template.pptx](assets/template.pptx)，该精修样例已经用户确认。两页配色分别为白色胶片轨道/红橙渐变背景、黑色胶片轨道/金橙背景。照片为生成示意，字体 Ma Shan Zheng 按 [SIL OFL](assets/FONT-LICENSE.txt) 嵌入。
+参考：豚胖胖的PPT P0047，https://xhslink.com/o/6jkqhTmZxJB。优先复制 [assets/template.pptx](assets/template.pptx)，该精修样例已经用户确认。两页配色分别为白色胶片轨道/红橙渐变背景、黑色胶片轨道/金橙背景。字体 Ma Shan Zheng 按 [SIL OFL](assets/FONT-LICENSE.txt) 嵌入。
+
+## 配图来源
+
+据模板备注，两种胶片配色共用 20 张生成的旅行示意图。替换照片后请在 credits 中填写新图来源，保留随附的字体许可。
 
 ## 结构和动效
 

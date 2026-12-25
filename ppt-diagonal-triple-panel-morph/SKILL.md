@@ -7,6 +7,9 @@ description: Create a cinematic Chinese-style diagonal triple-panel presentation
 
 参考：[PPT 极限切换动画](https://xhslink.com/o/84Kc2VTarya)（感觉鹿PPT）。适用国风文化、章节过渡、图文展示以及有两个主题配色的内容页。
 
+教程演示了斜切画面的跨页换位。示例服饰为生成插画。讲解具体文物时，请用有馆藏出处的图片。
+
+
 ## 结构和动效
 
 16:9，1280×720 基准。三块原生平行四边形使用同一斜率：上端相对下端右移 170px，形状之间斜边精准衔接。背景白色，题板深色，说明板米白，插画为真实斜切裁剪，不用矩形遮盖整页。

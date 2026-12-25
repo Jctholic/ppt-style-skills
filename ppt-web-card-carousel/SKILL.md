@@ -5,7 +5,11 @@ description: Build an editable web-style PowerPoint carousel with six looped des
 
 # 网页式多图交互轮播
 
-Use the exact approved six-slide [template](assets/template.pptx). [Reference from 豚胖胖的PPT](https://xhslink.com/o/77rlZKoBZkE). Each slide presents one topic, a prominent portrait card and two preview cards. The arrows cycle forward/backward, the six dots jump directly, and clicking a preview selects it. Example landscapes are AI-generated illustrative images, not location photography.
+Use the exact approved six-slide [template](assets/template.pptx). [Reference from 豚胖胖的PPT](https://xhslink.com/o/77rlZKoBZkE). Each slide presents one topic, a prominent portrait card and two preview cards. The arrows cycle forward/backward, the six dots jump directly, and clicking a preview selects it.
+
+## Image sources
+
+The template notes identify the six landscapes as AI illustrations. Each scene appears as a background and a portrait card. Replace both versions together and update the photo credits.
 
 ## Adapt the template
 

@@ -4,7 +4,9 @@
 
 [封面（30）](#封面) · [目录（31）](#目录) · [内容展示（109）](#内容展示)
 
-[打开风格选择索引](./ppt-style-library/SKILL.md)
+[打开风格选择索引](./ppt-style-library/SKILL.md) · [查看配图来源与参考教程](./SOURCES.md)
+
+除另有标注的素材外，原有示例配图由仓库作者使用 AI 生成。分享模板时请保留备注里的署名和随附的字体许可。换图后，请按新素材的实际出处更新备注。
 
 ## 封面
 
@@ -176,12 +178,12 @@
 | [六一儿童节·复古电视轮播](./ppt-retro-tv-photo-carousel/SKILL.md) | 照片旋转退出、缩略图放大入电视，背景随图变色 | `ppt-retro-tv-photo-carousel` |
 | [宋风街市·动态放大镜](./ppt-moving-magnifier/SKILL.md) | 可移动镜框、真实局部放大与说明卡切换 | `ppt-moving-magnifier` |
 | [二十四节气·四季书签抽拉](./ppt-season-bookmark-pullout/SKILL.md) | 渐变凹口书签固定，四张圆角图片逐条向右抽出 | `ppt-season-bookmark-pullout` |
-| [动物奇遇城·互动抽屉](./ppt-interactive-character-drawer/SKILL.md) | 四色标签任意点选、字窗与人物抽拉和原路返回 | `ppt-interactive-character-drawer` |
+| [森林考察队·互动抽屉](./ppt-interactive-character-drawer/SKILL.md) | 四色标签任意点选、字窗与人物抽拉和原路返回 | `ppt-interactive-character-drawer` |
 | [李白·将进酒曲面长卷](./ppt-poetry-highlight-scroll/SKILL.md) | 上下宣纸弧形遮罩、竖排诗词匀速滚过固定高亮窗 | `ppt-poetry-highlight-scroll` |
 | [非遗四川·四分圆环](./ppt-four-sector-heritage-wheel/SKILL.md) | 黑底圆环放大、四扇区逆时针轮转、背景换色与图文横移 | `ppt-four-sector-heritage-wheel` |
 | [杜甫·开口自我介绍微课](./ppt-speaking-poet-microclass/SKILL.md) | 仅在明确要求嵌入视频时使用，人物口型与竖排字幕同步 | `ppt-speaking-poet-microclass` |
 | [人物介绍·姓名镂空抽拉](./ppt-knockout-name-panel-morph/SKILL.md) | 固定全幅人物照，黑板真镂空姓名与资料整体滑入收回 | `ppt-knockout-name-panel-morph` |
-| [哪吒·火轮指针人物轮播](./ppt-flame-pointer-character-carousel/SKILL.md) | 指针顺时针转动、选中头像放大、人物及文字纵向同步切换 | `ppt-flame-pointer-character-carousel` |
+| [森林考察队·火轮指针人物轮播](./ppt-flame-pointer-character-carousel/SKILL.md) | 指针顺时针转动、选中头像放大、人物及文字纵向同步切换 | `ppt-flame-pointer-character-carousel` |
 | [裸眼3D·主体突破笔记本屏幕](./ppt-laptop-screen-popout/SKILL.md) | 固定电脑屏框与景色，透明主体放大越框、图文显现 | `ppt-laptop-screen-popout` |
 | [活页绘本·双页卷曲翻页](./ppt-ringbinder-calendar-pagecurl/SKILL.md) | 金属环扣、绘本日历及原生双页卷曲转场 | `ppt-ringbinder-calendar-pagecurl` |
 | [古风曲面·华丽人物出场](./ppt-ancient-curve-character-reveal/SKILL.md) | 双曲面遮罩分离、古画渐显、人物与片名联动入场 | `ppt-ancient-curve-character-reveal` |

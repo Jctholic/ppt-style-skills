@@ -43,8 +43,8 @@ def replace_images(parts, paths):
         if notes in parts:
             root = ET.fromstring(parts[notes])
             for text in root.iter('{*}t'):
-                if '录屏' in (text.text or ''):
-                    text.text = '本页背景为时间轴主题配图。'
+                if (text.text or '').startswith('模板中的历史场景'):
+                    text.text = '本页含替换后的时间轴配图，请按实际来源更新署名。'
             parts[notes] = ET.tostring(root,encoding='UTF-8',xml_declaration=True)
 
 def main():

@@ -66,13 +66,17 @@ def main():
                     next(pic.iter('{*}cNvPr')).set('name',f'第{i}页{key}')
                 else:
                     cli.error(f'Unknown field: {key}')
-            if i == '2' and changed:
+            if i == '2' and (changed or row.get('背景')):
                 notes = 'ppt/notesSlides/notesSlide2.xml'
                 nr = ET.fromstring(src.read(notes))
                 for sp in nr.iter('{*}sp'):
                     if sp.find('.//{*}ph[@type="body"]') is not None:
                         for t in sp.iter('{*}t'):
-                            t.text = ''
+                            if t.text == '模板中的客轮为 AI 生成的历史场景示意图。':
+                                if row.get('背景'):
+                                    t.text = '本页背景已替换，请补充新图片的来源。'
+                            elif changed:
+                                t.text = ''
                 changes[notes] = ET.tostring(nr,encoding='UTF-8',xml_declaration=True)
             changes[f'ppt/slides/slide{i}.xml'] = ET.tostring(root,encoding='UTF-8',xml_declaration=True)
         with ZipFile(args.output,'x') as dst:

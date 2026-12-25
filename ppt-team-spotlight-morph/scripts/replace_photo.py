@@ -27,8 +27,13 @@ def replace_photo(template, photo, output):
         try:
             with ZipFile(scratch, "w") as result:
                 for entry in original.infolist():
-                    result.writestr(entry, data.getvalue() if entry.filename in targets
-                                    else original.read(entry))
+                    content = data.getvalue() if entry.filename in targets else original.read(entry)
+                    if entry.filename.startswith("ppt/notesSlides/notesSlide"):
+                        content = content.replace(
+                            "模板合照由 AI 生成，角色均为虚构".encode(),
+                            "合照已替换，请补充新图片的来源".encode(),
+                        )
+                    result.writestr(entry, content)
             os.replace(scratch, output)
         finally:
             scratch.unlink(missing_ok=True)

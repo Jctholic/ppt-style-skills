@@ -7,6 +7,10 @@ description: 制作 P0081 风格的可编辑蓝绿圆柱数据对比 PPT，左�
 
 [参考教程](https://xhslink.com/o/Uwkqpr6ODt)。`assets/template.pptx` 为确认版，16:9 单页约 32 KB，内嵌工作簿，可右键编辑数据；轻量原生淡入，不嵌视频。示例营收数据并非真实公司业绩。
 
+## 配图来源
+
+仓库作者使用 AI 生成了蓝色和绿色两张圆柱填充图。图表内嵌的图片与 [blue-cylinder.png](assets/blue-cylinder.png) 和 [green-cylinder.png](assets/green-cylinder.png) 一一对应。
+
 ## 使用模板
 
 保留样式可直接在 PPT/WPS 中编辑图表数据，再更新左侧 KPI。为了避免数字不同步，可运行脚本（Python 3、lxml、openpyxl）：

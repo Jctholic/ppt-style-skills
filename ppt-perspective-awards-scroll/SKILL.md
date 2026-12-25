@@ -7,6 +7,9 @@ description: Show many event, award or team photos on one slide as a continuousl
 
 参考：[活动图片太多 PPT 一页怎么排](https://xhslink.com/o/6eT2Z9VyenO)（感觉鹿 PPT）。适用于活动回顾、颁奖现场、校园作品展等多图介绍。
 
+教程演示了透视图卡与倒影的滚动方式。模板备注将颁奖画面标为 AI 生成的虚构场景。展示实际活动时请换成获准使用的现场照片。
+
+
 ## 关键版式与动效
 
 - 16:9（1280×720），固定红色舞台背景、左上交错双字标题、年份和三行引言。

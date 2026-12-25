@@ -7,6 +7,10 @@ description: Create or adapt an editable PowerPoint photo wall with three parall
 
 用于在一页展示一批照片。照片做成等距浮板，沿三条平行斜道运行；上、下两排向右下，中排向左上。画面左下标题固定。与整墙一次性飞入的 `ppt-curved-photo-wall-fly-in` 不同，本效果的重点是三排反向移动和原路返回。
 
+## 配图来源
+
+据模板备注，三排照片浮板使用生成的示意图。替换 30 个图片位时，使用自己拍摄或获准分发的照片。
+
 ## 改用自己的照片
 
 - 复制 [可编辑模板](assets/scenic-photo-conveyor.pptx)。展开选择窗格中的三个轨道组，用「更改图片」逐个替换其中的照片，保留组对象和原始图片边界，不要打散后重新组合。旅行照片为示意素材。
