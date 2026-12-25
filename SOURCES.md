@@ -10,6 +10,14 @@
 
 [折扇生成器](./ppt-folding-fan-morph/technical-package.json)的两份预设只用原生扇片和色标。下表中的荷塘与白鹤属于此前的模板示例，独立技术包不含这套插画和旧模板。
 
+## 教程参考与旧素材核查
+
+教程署名说明哪些作品启发了技能。部分旧模板仍保留具体构图、位置或动作顺序，发布前需逐例对照原作。未完成此项核查的模板不应列作已获商业许可的成品。作者对未标注配图的 AI 生成说明只涉及配图来源。
+
+[旧版](https://github.com/Jctholic/ppt-style-skills/tree/4a141400224647fa35ec297a1c917e074b615f53)的世界历史时间轴、搜索框逐行显现、蓝橙滑动目录、马年灯笼弹出目录和月漫云桥明确提到使用教程画面。现已重做背景和相关画面。搜索框另有两个来源未单列的旧图标，现已改为可编辑路径。
+
+在仓库根目录运行 `python3 tools/check_media.py`，可复查所有 PPTX 包内媒体与这五份旧模板中 13 个文件的 SHA-256。添加 `--csv 新文件.csv` 可导出清单。匹配检测覆盖未在页面显示的媒体，无法识别重新编码、二次裁切或相近的构图，也不判断授权。检查对象是当前文件，旧提交仍保留历史版本。
+
 ## 作者补充确认的配图（16 项）
 
 仓库作者确认，原先未标注来源的示例配图均由本人使用 AI 生成。下表列出本次补充说明的模板。表中只记录图片来源，字体、诗文和参考教程另按各自的署名记录处理。
@@ -40,7 +48,7 @@
 | 技能 | 本次更新 | 模板 |
 | --- | --- | --- |
 | [世界历史时间轴](./ppt-counter-slide-timeline/SKILL.md) | 五幅历史场景，按时间轴顺序重新拼接 | [template.pptx](./ppt-counter-slide-timeline/assets/template.pptx) |
-| [搜索框逐行显现](./ppt-search-bar-line-reveal/SKILL.md) | 庐山瀑布与客轮插画，保留史料链接 | [template.pptx](./ppt-search-bar-line-reveal/assets/template.pptx) |
+| [搜索框逐行显现](./ppt-search-bar-line-reveal/SKILL.md) | 庐山瀑布与客轮插画，两个图标改为原生可编辑路径，保留史料链接 | [template.pptx](./ppt-search-bar-line-reveal/assets/template.pptx) |
 | [火轮指针·人物轮播](./ppt-flame-pointer-character-carousel/SKILL.md) | 四位考察队员、头像与人物简介 | [template.pptx](./ppt-flame-pointer-character-carousel/assets/template.pptx) |
 | [一张合照的镜头缩放人物介绍（P0070）](./ppt-group-photo-camera-zoom/SKILL.md) | 五人合照、镜头焦点和信息卡 | [template.pptx](./ppt-group-photo-camera-zoom/assets/template.pptx) |
 | [森林考察队｜交互式抽屉](./ppt-interactive-character-drawer/SKILL.md) | 林地海报、四张透明角色图及对应文案 | [template.pptx](./ppt-interactive-character-drawer/assets/template.pptx) |
